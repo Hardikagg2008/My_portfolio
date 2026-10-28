@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hardik Aggarwal | S.H.I.E.L.D. Avengers Initiative Dossier</title>
+  <meta name="description" content="Portfolio of Hardik Aggarwal - Tech Cadet at Newton School of Technology, ADYPU. Aspiring Software Developer, AI/ML Specialist, and Confident Orator styled in the iconic 2012 Avengers S.H.I.E.L.D. theme.">
+  <meta name="keywords" content="Hardik Aggarwal, Portfolio, Newton School of Technology, ADYPU, Python, C++, Git, AI, Software Developer, Public Speaking, Avengers, SHIELD">
+  <meta name="author" content="Hardik Aggarwal">
+
+  <!-- Open Graph / Meta -->
+  <meta property="og:title" content="Hardik Aggarwal | S.H.I.E.L.D. Avengers Initiative Portfolio">
+  <meta property="og:description" content="Official candidate dossier of Hardik Aggarwal. Tech Cadet @ NST ADYPU, Python & C++ Developer, Orator.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Orbitron for Sci-Fi HUD headers, Rajdhani for tactical telemetry, Inter for crisp reading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@500;700;800;900&family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-clearance="7">
+  <!-- Dynamic Tesseract Energy Canvas Background -->
+  <canvas id="tesseract-canvas"></canvas>
+  <div class="hud-scanlines" aria-hidden="true"></div>
+  <div class="hud-vignette" aria-hidden="true"></div>
+
+  <!-- Audio Synthesizer Status / Shockwave Container -->
+  <div id="assemble-shockwave" class="assemble-shockwave" aria-hidden="true"></div>
+
+  <!-- S.H.I.E.L.D. Helicarrier Command Top HUD -->
+  <header class="shield-hud-nav" id="hud-nav">
+    <div class="hud-top-telemetry">
+      <div class="telemetry-item live-pulse">
+        <span class="status-dot"></span>
+        <span class="mono-label">S.H.I.E.L.D. HELICARRIER // CMD-01</span>
+      </div>
+      <div class="telemetry-item hide-mobile">
+        <span class="mono-dim">FREQ:</span>
+        <span class="mono-val">104.7 MHz ENCRYPTED</span>
+      </div>
+      <div class="telemetry-item hide-mobile">
+        <span class="mono-dim">BASE LOC:</span>
+        <span class="mono-val">PUNE, IN [NST x ADYPU]</span>
+      </div>
+      <div class="telemetry-item">
+        <span class="mono-dim">PROJECT:</span>
+        <span class="mono-val highlight-cyan">AVENGERS INITIATIVE</span>
+      </div>
+    </div>
+
+    <nav class="hud-main-bar">
+      <!-- S.H.I.E.L.D. Insignia & Brand -->
+      <a href="#hero" class="shield-brand" id="brand-logo" aria-label="Hardik Aggarwal Portfolio Home">
+        <div class="shield-eagle-icon">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="46" stroke="currentColor" stroke-width="3" stroke-dasharray="6 3"/>
+            <path d="M50 14L28 32V60L50 86L72 60V32L50 14Z" stroke="currentColor" stroke-width="2.5" fill="rgba(0, 229, 255, 0.08)"/>
+            <path d="M50 24L36 36V54L50 72L64 54V36L50 24Z" fill="currentColor" opacity="0.3"/>
+            <!-- Eagle Silhouette wings -->
+            <path d="M50 32L32 44L40 46L26 56L44 56L50 68L56 56L74 56L60 46L68 44L50 32Z" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">HARDIK AGGARWAL</span>
+          <span class="brand-sub">DOSSIER #HA-NST26</span>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <ul class="hud-nav-links" id="nav-links">
+        <li><a href="#dossier" class="nav-link"><span class="nav-idx">01</span> DOSSIER</a></li>
+        <li><a href="#arsenal" class="nav-link"><span class="nav-idx">02</span> TECH ARSENAL</a></li>
+        <li><a href="#superpowers" class="nav-link"><span class="nav-idx">03</span> SUPERPOWERS</a></li>
+        <li><a href="#endgame" class="nav-link"><span class="nav-idx">04</span> ENDGAME VISION</a></li>
+        <li><a href="#transmission" class="nav-link"><span class="nav-idx">05</span> COMM LINK</a></li>
+      </ul>
+
+      <!-- HUD Controls: Clearance Toggle, Audio Synth, Assemble Button -->
+      <div class="hud-actions">
+        <!-- Audio Synth Toggle -->
+        <button id="sfx-toggle" class="hud-btn sfx-btn" title="Toggle Stark HUD Audio Synthesizer" aria-label="Toggle Audio SFX">
+          <svg class="audio-on-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          </svg>
+          <span class="btn-text hide-mobile">AUDIO SFX</span>
+        </button>
+
+        <!-- Clearance Level Switcher -->
+        <div class="clearance-dropdown-wrap">
+          <button id="clearance-btn" class="hud-btn clearance-btn" aria-haspopup="true" aria-expanded="false">
+            <span class="clearance-badge">LVL <span id="current-lvl-text">7</span></span>
+            <span class="btn-text hide-mobile">CLEARANCE</span>
+          </button>
+          <div class="clearance-menu" id="clearance-menu">
+            <div class="clearance-menu-title">SECURITY PROTOCOL</div>
+            <button class="clearance-opt" data-lvl="1">
+              <span class="opt-lvl">LEVEL 1</span>
+              <span class="opt-desc">CADET ACCESS</span>
+            </button>
+            <button class="clearance-opt" data-lvl="4">
+              <span class="opt-lvl">LEVEL 4</span>
+              <span class="opt-desc">FIELD AGENT</span>
+            </button>
+            <button class="clearance-opt active" data-lvl="7">
+              <span class="opt-lvl">LEVEL 7</span>
+              <span class="opt-desc">DIRECTOR FURY</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Assemble Emergency Trigger -->
+        <button id="assemble-btn" class="hud-btn assemble-cta" title="Trigger Avengers Assemble Shockwave">
+          <span class="arc-pulse-dot"></span>
+          <span>ASSEMBLE</span>
+        </button>
+
+        <!-- Mobile Menu Hamburger -->
+        <button id="mobile-toggle" class="mobile-toggle" aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="hero" class="hero-section">
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <!-- Hero Left: Tactical Text & Dossier Briefing -->
+        <div class="hero-content">
+          <!-- Terminal Boot Line -->
+          <div class="terminal-banner">
+            <span class="terminal-prompt">$</span>
+            <span class="terminal-typewriter" id="typewriter-text">ACCESSING AVENGERS INITIATIVE CADET ARCHIVE...</span>
+          </div>
+
+          <!-- Main Name & Callout -->
+          <div class="hero-title-group">
+            <div class="protocol-badge">
+              <span class="protocol-tag">DIRECTIVE: PROTOCOL 2012</span>
+              <span class="protocol-code">DOSSIER // AGENT #HA-01</span>
+            </div>
+            <h1 class="hero-name">
+              <span class="glitch-name" data-text="HARDIK AGGARWAL">HARDIK AGGARWAL</span>
+            </h1>
+            <p class="hero-designation">
+              TECH CADET <span class="divider">//</span> NEWTON SCHOOL OF TECHNOLOGY, ADYPU
+            </p>
+          </div>
+
+          <!-- Nick Fury Quote Card -->
+          <blockquote class="fury-quote-card">
+            <div class="quote-arc-glow"></div>
+            <div class="quote-header">
+              <span class="quote-source">NICK FURY // S.H.I.E.L.D. ARCHIVE</span>
+              <span class="quote-phase">PHASE 1 INITIATIVE</span>
+            </div>
+            <p class="quote-body">
+              "There was an idea, to bring together a group of remarkable people, to see if we could become something more. To see if they could work together when we needed them to."
+            </p>
+            <div class="quote-footer">
+              <span class="mono-dim">STATUS:</span>
+              <span class="candidate-status">CANDIDATE IN ACTIVE TRAINING & ACCELERATION</span>
+            </div>
+          </blockquote>
+
+          <!-- Hero Action Buttons -->
+          <div class="hero-cta-group">
+            <a href="#arsenal" class="hud-primary-btn" id="explore-arsenal-btn">
+              <span class="btn-glow"></span>
+              <span class="btn-content">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+                INSPECT ARSENAL
+              </span>
+            </a>
+            <a href="#dossier" class="hud-secondary-btn" id="view-dossier-btn">
+              <span class="btn-content">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                  <polyline points="10 9 9 9 8 9"></polyline>
+                </svg>
+                VIEW FULL DOSSIER
+              </span>
+            </a>
+          </div>
+
+          <!-- Quick Metrics Bar -->
+          <div class="hero-quick-metrics">
+            <div class="metric-block">
+              <div class="metric-num">04+</div>
+              <div class="metric-lbl">CORE ARSENALS IN TRAINING</div>
+            </div>
+            <div class="metric-block">
+              <div class="metric-num">ADYPU</div>
+              <div class="metric-lbl">NST PUNE HQ HEADQUARTERS</div>
+            </div>
+            <div class="metric-block">
+              <div class="metric-num">L-7</div>
+              <div class="metric-lbl">TACTICAL CLASSIFICATION</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right: Interactive 3D Stark Hologram ID Card -->
+        <div class="hero-card-col">
+          <div class="card-3d-wrap" id="card-3d-wrap">
+            <div class="shield-id-card" id="shield-card">
+              <!-- Holographic Sheen Layer -->
+              <div class="card-hologram-sheen"></div>
+              <div class="card-corner tl"></div>
+              <div class="card-corner tr"></div>
+              <div class="card-corner bl"></div>
+              <div class="card-corner br"></div>
+
+              <!-- Top Bar of ID -->
+              <div class="id-top-bar">
+                <div class="id-shield-seal">
+                  <svg viewBox="0 0 32 32" fill="none">
+                    <circle cx="16" cy="16" r="14" stroke="#00e5ff" stroke-width="1.5"/>
+                    <path d="M16 6L8 12V20L16 26L24 20V12L16 6Z" fill="rgba(0, 229, 255, 0.2)" stroke="#00e5ff" stroke-width="1"/>
+                    <circle cx="16" cy="16" r="3" fill="#00e5ff"/>
+                  </svg>
+                  <span>S.H.I.E.L.D. SECURE DOSSIER</span>
+                </div>
+                <div class="id-clearance-stamp">LEVEL 7</div>
+              </div>
+
+              <!-- Arc Reactor Visual / Hologram Centerpiece -->
+              <div class="card-avatar-wrap">
+                <div class="arc-reactor-core">
+                  <div class="arc-ring-outer"></div>
+                  <div class="arc-ring-mid"></div>
+                  <div class="arc-ring-inner">
+                    <div class="arc-node n1"></div>
+                    <div class="arc-node n2"></div>
+                    <div class="arc-node n3"></div>
+                    <div class="arc-node n4"></div>
+                    <div class="arc-node n5"></div>
+                    <div class="arc-node n6"></div>
+                    <div class="arc-node n7"></div>
+                    <div class="arc-node n8"></div>
+                  </div>
+                  <div class="arc-core-center">
+                    <span class="arc-initials">HA</span>
+                  </div>
+                </div>
+                <div class="avatar-hud-ring"></div>
+              </div>
+
+              <!-- Agent Information Display -->
+              <div class="id-details">
+                <div class="id-name-title">
+                  <h3>HARDIK AGGARWAL</h3>
+                  <p class="id-code">IDENTIFIER: AGT-HA-2026-PUNE</p>
+                </div>
+
+                <div class="id-info-grid">
+                  <div class="info-cell">
+                    <span class="cell-k">BASE ACADEMY</span>
+                    <span class="cell-v">Newton School of Tech (Pune)</span>
+                  </div>
+                  <div class="info-cell">
+                    <span class="cell-k">UNIVERSITY</span>
+                    <span class="cell-v">ADYPU Pune</span>
+                  </div>
+                  <div class="info-cell">
+                    <span class="cell-k">PRIMARY MISSIONS</span>
+                    <span class="cell-v">Python &bull; C++ &bull; Systems &bull; AI</span>
+                  </div>
+                  <div class="info-cell">
+                    <span class="cell-k">COMBAT TRAITS</span>
+                    <span class="cell-v">Oratory &bull; Public Speaking</span>
+                  </div>
+                </div>
+
+                <!-- Live Diagnostics Barcode -->
+                <div class="id-barcode-row">
+                  <div class="id-barcode" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                  <div class="id-chip-graphic">
+                    <span class="chip-dot"></span>
+                    <span>ENCRYPTED CHIP</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Floating Interactive Helper -->
+              <div class="card-interactive-hint">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="14" height="14">
+                  <path d="M15 15l6 6m-11-4a7 7 0 110-14 7 7 0 010 14z"></path>
+                </svg>
+                <span>3D STARK HOLO-PANEL &bull; INTERACTIVE TILT</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 1: DOSSIER (ABOUT HARDIK) ==================== -->
+    <section id="dossier" class="dossier-section section-padding">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-hud-header">
+          <div class="header-stamp">S.H.I.E.L.D. FILE // EYES ONLY</div>
+          <h2 class="section-title">
+            <span class="title-sub">CLASSIFIED PROFILE</span>
+            THE AGENT DOSSIER
+          </h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="dossier-grid">
+          <!-- Left Column: Confidential File Card -->
+          <div class="dossier-file-card hud-panel">
+            <div class="panel-scanner-line" aria-hidden="true"></div>
+            
+            <div class="file-header-meta">
+              <span class="file-tag red-tag">PROJECT PEGASUS CADET</span>
+              <span class="file-num">FILE REF: #NST-2026-HA</span>
+            </div>
+
+            <h3 class="dossier-subhead">BACKGROUND & BASE OF OPERATIONS</h3>
+            <p class="dossier-bio">
+              Stationed at the prestigious <strong>Newton School of Technology, Pune</strong> (in partnership with <strong>ADYPU - Ajeenkya DY Patil University</strong>), Agent <strong>Hardik Aggarwal</strong> is undergoing intensive training across computational systems, modern programming paradigms, and artificial intelligence fundamentals.
+            </p>
+            <p class="dossier-bio">
+              Just as Tony Stark engineered the Mark VI in a crucible of relentless iteration, Hardik approaches technology with continuous discipline: forging skills in <strong>Python</strong>, <strong>C++</strong>, distributed version management with <strong>Git & GitHub</strong>, and the evolving frontier of <strong>Systems & AI Essentials</strong>.
+            </p>
+
+            <div class="dossier-quote-box">
+              <span class="quote-mark">"</span>
+              <p>Every legend starts with the first protocol. Working relentlessly on every front—code, speech, and systems—to assemble the future.</p>
+            </div>
+
+            <!-- College / Academy Highlight -->
+            <div class="academy-badge-card">
+              <div class="academy-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <div class="academy-info">
+                <h4>Newton School of Technology, Pune &bull; ADYPU</h4>
+                <p>Computer Science & Next-Gen Engineering Cadre &bull; Active Cohort</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Tactical Attributes & Live Diagnostics -->
+          <div class="dossier-telemetry-col">
+            <!-- Telemetry Box 1: Core Readouts -->
+            <div class="hud-panel telemetry-panel">
+              <h3 class="panel-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                </svg>
+                TACTICAL READINESS INDEX
+              </h3>
+              
+              <div class="meter-group">
+                <div class="meter-row">
+                  <div class="meter-info">
+                    <span class="meter-name">LEARNING VELOCITY</span>
+                    <span class="meter-val">EXPONENTIAL</span>
+                  </div>
+                  <div class="hud-bar"><div class="hud-bar-fill" style="width: 92%;"></div></div>
+                </div>
+
+                <div class="meter-row">
+                  <div class="meter-info">
+                    <span class="meter-name">ORATORY & PUBLIC SPEAKING</span>
+                    <span class="meter-val">CAPTAIN GRADE</span>
+                  </div>
+                  <div class="hud-bar"><div class="hud-bar-fill" style="width: 95%;"></div></div>
+                </div>
+
+                <div class="meter-row">
+                  <div class="meter-info">
+                    <span class="meter-name">ALGORITHMIC LOGIC (PYTHON & C++)</span>
+                    <span class="meter-val">ACTIVE DRILLS</span>
+                  </div>
+                  <div class="hud-bar"><div class="hud-bar-fill" style="width: 84%;"></div></div>
+                </div>
+
+                <div class="meter-row">
+                  <div class="meter-info">
+                    <span class="meter-name">AI & SYSTEMS INTEL</span>
+                    <span class="meter-val">SYNAPSE PRIMED</span>
+                  </div>
+                  <div class="hud-bar"><div class="hud-bar-fill" style="width: 88%;"></div></div>
+                </div>
+
+                <div class="meter-row">
+                  <div class="meter-info">
+                    <span class="meter-name">UNWAVERING CONFIDENCE BUILDING</span>
+                    <span class="meter-val">DAILY ITERATION</span>
+                  </div>
+                  <div class="hud-bar"><div class="hud-bar-fill" style="width: 90%;"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Telemetry Box 2: Avengers Parallels -->
+            <div class="hud-panel parallels-panel">
+              <h3 class="panel-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polygon points="12 6 12 12 16 14"></polygon>
+                </svg>
+                THE 2012 PROTOCOL MATRIX
+              </h3>
+              <div class="parallels-grid">
+                <div class="parallel-chip">
+                  <div class="chip-avenger">IRON MAN</div>
+                  <div class="chip-skill">Systems & AI Vision</div>
+                  <p class="chip-note">Engineering smart architectures from first principles.</p>
+                </div>
+                <div class="parallel-chip">
+                  <div class="chip-avenger">CAPTAIN AMERICA</div>
+                  <div class="chip-skill">Oratory & Public Speaking</div>
+                  <p class="chip-note">Rallying, clear communication, and commanding presence.</p>
+                </div>
+                <div class="parallel-chip">
+                  <div class="chip-avenger">HAWKEYE / WIDOW</div>
+                  <div class="chip-skill">Git & GitHub Precision</div>
+                  <p class="chip-note">Flawless version tracking, branch hygiene, and teamwork.</p>
+                </div>
+                <div class="parallel-chip">
+                  <div class="chip-avenger">THOR & HULK</div>
+                  <div class="chip-skill">C++ & Python Raw Power</div>
+                  <p class="chip-note">High compute efficiency and heavy computational lifting.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 2: TECH ARSENAL (CURRENT SKILLS) ==================== -->
+    <section id="arsenal" class="arsenal-section section-padding">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-hud-header">
+          <div class="header-stamp">STARK LABS // TACTICAL SUITE</div>
+          <h2 class="section-title">
+            <span class="title-sub">ACTIVE INVENTORY</span>
+            THE TECH ARSENAL
+          </h2>
+          <p class="section-lead">
+            Current capabilities actively forged, refined, and deployed in high-intensity training modules.
+          </p>
+          <div class="header-line"></div>
+        </div>
+
+        <!-- Skills Grid: 4 Core Capabilities -->
+        <div class="arsenal-grid">
+          <!-- Arsenal 1: Python -->
+          <article class="arsenal-card hud-panel" data-tech="python">
+            <div class="card-glow-edge"></div>
+            <div class="card-top">
+              <div class="tech-badge-icon python-color">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2C6.48 2 6 4 6 6v2h6v2H4c-2 0-2 2-2 4v4c0 2 .48 4 6 4h2v-2c0-2 .48-2 2-2h4c2 0 2-.48 2-2v-4c0-2-.48-4-6-4H8V6c0-2 .48-2 4-2h4c2 0 2 .48 2 2v2h2V6c0-2-.48-4-6-4h-2z"></path>
+                </svg>
+              </div>
+              <span class="tech-code">MOD: PY-3.12</span>
+            </div>
+            
+            <h3 class="tech-title">Python</h3>
+            <span class="tech-tagline">Primary Computational Language &bull; Scripting &bull; Automation</span>
+            
+            <p class="tech-desc">
+              Currently delving deep into Python’s syntax, object models, data structures, and script automation. The core backbone for machine learning models, quick prototype construction, and algorithmic problem-solving.
+            </p>
+
+            <div class="tech-metrics">
+              <div class="tech-status-line">
+                <span class="status-indicator active"></span>
+                <span>STATUS: ACTIVELY LEARNING & CODING DAILY</span>
+              </div>
+              <div class="tech-keywords">
+                <span>OOP</span>
+                <span>Data Structures</span>
+                <span>Scripting</span>
+                <span>AI Pipelines</span>
+              </div>
+            </div>
+
+            <div class="card-action">
+              <button class="terminal-trigger-btn" data-module="python">
+                <span>VIEW DIAGNOSTIC PROTOCOL</span> &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Arsenal 2: C++ -->
+          <article class="arsenal-card hud-panel" data-tech="cpp">
+            <div class="card-glow-edge"></div>
+            <div class="card-top">
+              <div class="tech-badge-icon cpp-color">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"></polygon>
+                  <line x1="12" y1="22" x2="12" y2="15.5"></line>
+                  <polyline points="22 8.5 12 15.5 2 8.5"></polyline>
+                </svg>
+              </div>
+              <span class="tech-code">MOD: CPP-20</span>
+            </div>
+            
+            <h3 class="tech-title">C++</h3>
+            <span class="tech-tagline">High-Velocity Systems &bull; Memory Optimization &bull; Algorithms</span>
+            
+            <p class="tech-desc">
+              Harnessing low-level performance, memory pointers, type safety, and computational efficiency. Engineering robust logical constructs that demand maximum speed, low overhead, and deterministic execution.
+            </p>
+
+            <div class="tech-metrics">
+              <div class="tech-status-line">
+                <span class="status-indicator active"></span>
+                <span>STATUS: ACTIVELY LEARNING & BUILDING ROBUST LOGIC</span>
+              </div>
+              <div class="tech-keywords">
+                <span>Pointers</span>
+                <span>Memory Efficiency</span>
+                <span>STL</span>
+                <span>Fast Execution</span>
+              </div>
+            </div>
+
+            <div class="card-action">
+              <button class="terminal-trigger-btn" data-module="cpp">
+                <span>VIEW DIAGNOSTIC PROTOCOL</span> &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Arsenal 3: Git & GitHub -->
+          <article class="arsenal-card hud-panel" data-tech="git">
+            <div class="card-glow-edge"></div>
+            <div class="card-top">
+              <div class="tech-badge-icon git-color">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="18" cy="18" r="3"></circle>
+                  <circle cx="6" cy="6" r="3"></circle>
+                  <path d="M18 9a9 9 0 0 1-9 9"></path>
+                  <circle cx="6" cy="18" r="3"></circle>
+                  <line x1="6" y1="9" x2="6" y2="15"></line>
+                </svg>
+              </div>
+              <span class="tech-code">MOD: GIT-HUB</span>
+            </div>
+            
+            <h3 class="tech-title">Git & GitHub</h3>
+            <span class="tech-tagline">Version Defense &bull; Distributed Repositories &bull; Team Sync</span>
+            
+            <p class="tech-desc">
+              Managing source code lineages, branch isolation, conflict resolution, and collaborative workflow architectures. Ensuring zero mission degradation through clean commits and continuous version hygiene.
+            </p>
+
+            <div class="tech-metrics">
+              <div class="tech-status-line">
+                <span class="status-indicator active"></span>
+                <span>STATUS: ACTIVE REPOSITORIES & COMMIT WORKFLOWS</span>
+              </div>
+              <div class="tech-keywords">
+                <span>Branching</span>
+                <span>Merging</span>
+                <span>Remote Sync</span>
+                <span>Collaboration</span>
+              </div>
+            </div>
+
+            <div class="card-action">
+              <button class="terminal-trigger-btn" data-module="git">
+                <span>VIEW DIAGNOSTIC PROTOCOL</span> &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Arsenal 4: Systems & AI Essentials -->
+          <article class="arsenal-card hud-panel" data-tech="ai">
+            <div class="card-glow-edge"></div>
+            <div class="card-top">
+              <div class="tech-badge-icon ai-color">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </div>
+              <span class="tech-code">MOD: SYS-AI-01</span>
+            </div>
+            
+            <h3 class="tech-title">Systems & AI Essentials</h3>
+            <span class="tech-tagline">Neural Foundations &bull; Computing Matrix &bull; Cognitive Tech</span>
+            
+            <p class="tech-desc">
+              Analyzing computing architecture, operating systems synergy, hardware abstractions, and modern AI essentials. Cultivating the conceptual bedrock for generative intelligence, model reasoning, and cognitive pipelines.
+            </p>
+
+            <div class="tech-metrics">
+              <div class="tech-status-line">
+                <span class="status-indicator active"></span>
+                <span>STATUS: ARCHITECTURE & NEURAL CONCEPTS DRILL</span>
+              </div>
+              <div class="tech-keywords">
+                <span>OS Concepts</span>
+                <span>AI Foundations</span>
+                <span>Neural Basics</span>
+                <span>Compute Flow</span>
+              </div>
+            </div>
+
+            <div class="card-action">
+              <button class="terminal-trigger-btn" data-module="ai">
+                <span>VIEW DIAGNOSTIC PROTOCOL</span> &rarr;
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Interactive Stark Terminal / Live Code Simulator -->
+        <div class="stark-live-terminal hud-panel" id="stark-terminal">
+          <div class="terminal-header">
+            <div class="terminal-traffic-lights">
+              <span class="tl-dot red"></span>
+              <span class="tl-dot yellow"></span>
+              <span class="tl-dot green"></span>
+            </div>
+            <div class="terminal-title">
+              <span class="stark-badge">STARK-OS // JARVIS TERMINAL</span>
+              <span class="terminal-module-label" id="terminal-module-display">MODULE: PYTHON_TRAINING_CYCLE.PY</span>
+            </div>
+            <div class="terminal-actions">
+              <button class="terminal-btn-small" id="run-code-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="12" height="12"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                EXECUTE SIMULATION
+              </button>
+              <button class="terminal-btn-small" id="clear-term-btn">CLEAR</button>
+            </div>
+          </div>
+          <div class="terminal-body">
+            <pre class="terminal-code"><code id="terminal-code-display">// [STARK HUD SYSTEM BOOT]
+// AGENT: Hardik Aggarwal | ACADEMY: Newton School of Technology Pune, ADYPU
+// COMPILER: GCC-14 & Python 3.12 Core Subsystems
+
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout &lt;&lt; ">> INITIATING HARDIK AGGARWAL CODE PROTOCOL..." &lt;&lt; endl;
+    cout &lt;&lt; ">> Skills: [Python, C++, Git, Systems & AI Essentials]" &lt;&lt; endl;
+    cout &lt;&lt; ">> Trajectory: Next-Gen Software Developer & AI Specialist" &lt;&lt; endl;
+    cout &lt;&lt; ">> Avengers Status: Ready to Assemble." &lt;&lt; endl;
+    return 0;
+}</code></pre>
+            <div class="terminal-output-area" id="terminal-output">
+              <span class="term-log-line output-success">&gt;&gt; STARK DIAGNOSTIC READY. Click "EXECUTE SIMULATION" to run compiler loop.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 3: SUPERPOWERS & FIELD TRAITS ==================== -->
+    <section id="superpowers" class="superpowers-section section-padding">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-hud-header">
+          <div class="header-stamp">TACTICAL CAPABILITIES // FIELD COMMAND</div>
+          <h2 class="section-title">
+            <span class="title-sub">BEYOND CODE</span>
+            SUPERPOWERS & TACTICAL ABILITIES
+          </h2>
+          <p class="section-lead">
+            Great heroes are not defined solely by their suit or weapon—they are defined by their voice, resolve, and character.
+          </p>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="superpowers-grid">
+          <!-- Superpower 1: Public Speaking -->
+          <div class="power-card hud-panel">
+            <div class="power-icon-circle gold-accent">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                <line x1="12" y1="19" x2="12" y2="23"></line>
+                <line x1="8" y1="23" x2="16" y2="23"></line>
+              </svg>
+            </div>
+            <div class="power-level">FIELD STRENGTH // TACTICAL LEADERSHIP</div>
+            <h3 class="power-name">Public Speaking & Orating</h3>
+            <p class="power-desc">
+              Like Captain America rallying the team on the streets of New York, Hardik possesses the innate ability to stand before an audience, command attention, articulate complex visions, and deliver presentations with poise, clarity, and authentic conviction.
+            </p>
+            <ul class="power-bullets">
+              <li>Stage presence & audience engagement</li>
+              <li>Clear articulation of intricate technical concepts</li>
+              <li>Compelling storytelling and vocal modulation</li>
+              <li>Natural persuasive leadership and confidence</li>
+            </ul>
+          </div>
+
+          <!-- Superpower 2: Continuous Evolution Protocol -->
+          <div class="power-card hud-panel">
+            <div class="power-icon-circle cyan-accent">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 14 14"></polyline>
+              </svg>
+            </div>
+            <div class="power-level">GROWTH PROTOCOL // RELENTLESS ITERATION</div>
+            <h3 class="power-name">The Continuous Evolution Mindset</h3>
+            <p class="power-desc">
+              <em>"Of course, currently working on everything listed above."</em> Hardik does not rely on static skillsets. Every single day is an opportunity to push code boundaries, practice speeches, refine C++ logic, and dissect emerging AI architectures.
+            </p>
+            <ul class="power-bullets">
+              <li>Daily code commits and problem-solving drills</li>
+              <li>Constant self-critique and feedback integration</li>
+              <li>Curiosity-driven experimentation with new tools</li>
+              <li>Refusal to settle for "average" competence</li>
+            </ul>
+          </div>
+
+          <!-- Superpower 3: Inner Fortitude & Confidence -->
+          <div class="power-card hud-panel">
+            <div class="power-icon-circle blue-accent">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <div class="power-level">CHARACTER MATRIX // PSYCHOLOGICAL DEFENSE</div>
+            <h3 class="power-name">Building Unshakeable Confidence</h3>
+            <p class="power-desc">
+              True confidence isn't arrogance—it is the quiet, disciplined belief that any obstacle can be mastered through dedication. Hardik is actively engineering an unshakable mindset, ready to step up in high-stakes environments.
+            </p>
+            <ul class="power-bullets">
+              <li>Composure under pressure and deadlines</li>
+              <li>Embracing challenges as stepping stones</li>
+              <li>Open-minded collaboration and active listening</li>
+              <li>Steadfast belief in long-term mastery</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Banner: Assemble Synergy -->
+        <div class="synergy-banner hud-panel">
+          <div class="synergy-glow"></div>
+          <div class="synergy-text">
+            <h4>THE SYMBIOSIS OF TECHNICAL RIGOR & ARTICULATE SPEECH</h4>
+            <p>
+              In a world flooded with either developers who cannot speak or speakers who cannot code, Hardik unites both: the analytical precision of a software engineer and the charismatic authority of an orator.
+            </p>
+          </div>
+          <div class="synergy-action">
+            <a href="#transmission" class="hud-primary-btn">
+              <span>CONNECT WITH HARDIK</span> &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4: ENDGAME VISION & ASPIRATIONS ==================== -->
+    <section id="endgame" class="endgame-section section-padding">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-hud-header">
+          <div class="header-stamp">PROJECT VISION // TIME HORIZON: UNLIMITED</div>
+          <h2 class="section-title">
+            <span class="title-sub">THE ROAD AHEAD</span>
+            ENDGAME VISIONS & ASPIRATIONS
+          </h2>
+          <p class="section-lead">
+            <em>"What I aspire to become is a confident person and a software developer—not just a software developer, maybe also a prompt engineer or an AI/ML engineer, so that's up to time."</em>
+          </p>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="endgame-timeline">
+          <!-- Endgame Item 1: Confident Individual -->
+          <div class="timeline-row">
+            <div class="timeline-node">
+              <span class="node-ring"></span>
+              <span class="node-core"></span>
+            </div>
+            <div class="timeline-content hud-panel">
+              <div class="directive-badge">PRIME DIRECTIVE // CORE IDENTITY</div>
+              <h3 class="directive-title">A Confident, Visionary Individual</h3>
+              <p class="directive-desc">
+                Above all titles, credentials, and codebases, the primary aspiration is to become a genuinely confident, grounded, and inspiring human being. Someone who speaks with courage, listens with empathy, and faces the unknown without hesitation.
+              </p>
+              <div class="directive-status">
+                <span class="status-chip active">ACTIVE LIFETIME COMMITMENT</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Endgame Item 2: Software Developer -->
+          <div class="timeline-row">
+            <div class="timeline-node">
+              <span class="node-ring"></span>
+              <span class="node-core"></span>
+            </div>
+            <div class="timeline-content hud-panel">
+              <div class="directive-badge">ARCHITECTURAL PROTOCOL</div>
+              <h3 class="directive-title">High-Impact Software Developer</h3>
+              <p class="directive-desc">
+                Building scalable, resilient, and beautifully designed digital infrastructure. Translating complex business logic and human needs into elegant code that runs smoothly for millions of users worldwide.
+              </p>
+              <div class="directive-status">
+                <span class="status-chip">UNDER CONSTRUCTION @ NST ADYPU</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Endgame Item 3: AI / ML Engineer & Prompt Engineer -->
+          <div class="timeline-row">
+            <div class="timeline-node">
+              <span class="node-ring"></span>
+              <span class="node-core"></span>
+            </div>
+            <div class="timeline-content hud-panel">
+              <div class="directive-badge">TESSERACT COGNITIVE MATRIX</div>
+              <h3 class="directive-title">AI/ML Engineer & Prompt Specialist</h3>
+              <p class="directive-desc">
+                Harnessing neural intelligence, machine learning models, and advanced prompt engineering to steer cognitive systems. As the landscape evolves, mastering how humans and artificial general intelligence collaborate.
+              </p>
+              <div class="directive-status">
+                <span class="status-chip highlight-tesseract">"UP TO TIME // TRAJECTORY EXPANDING"</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 5: S.H.I.E.L.D. COMM LINK (CONTACT) ==================== -->
+    <section id="transmission" class="transmission-section section-padding">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-hud-header">
+          <div class="header-stamp">COMMUNICATION FREQUENCY // SATELLITE UPLINK</div>
+          <h2 class="section-title">
+            <span class="title-sub">SECURE DISPATCH</span>
+            HELICARRIER COMM LINK
+          </h2>
+          <p class="section-lead">
+            Ready to collaborate on code, host an oratory session, or discuss the next breakthrough? Transmit your encrypted dispatch.
+          </p>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="transmission-grid">
+          <!-- Transmission Form -->
+          <div class="transmission-form-panel hud-panel">
+            <div class="panel-scanner-line" aria-hidden="true"></div>
+            <div class="form-header">
+              <span class="form-status-dot"></span>
+              <span class="form-channel-name">CHANNEL 7: DIRECT DISPATCH TO HARDIK AGGARWAL</span>
+            </div>
+
+            <form id="shield-comm-form" class="shield-form" onsubmit="return false;">
+              <div class="form-group">
+                <label for="agent-name" class="hud-label">CODENAME / YOUR NAME</label>
+                <div class="input-wrap">
+                  <input type="text" id="agent-name" class="hud-input" placeholder="e.g. Director Fury / Tony Stark / Colleague" required>
+                  <span class="input-focus-border"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="agent-email" class="hud-label">COMM FREQUENCY / EMAIL ADDRESS</label>
+                <div class="input-wrap">
+                  <input type="email" id="agent-email" class="hud-input" placeholder="e.g. contact@domain.com" required>
+                  <span class="input-focus-border"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="mission-subject" class="hud-label">MISSION DIRECTIVE / SUBJECT</label>
+                <div class="input-wrap">
+                  <input type="text" id="mission-subject" class="hud-input" placeholder="e.g. Project Collaboration / Speaking Opportunity / Tech Discussion" required>
+                  <span class="input-focus-border"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="transmission-msg" class="hud-label">DISPATCH MESSAGE</label>
+                <div class="input-wrap">
+                  <textarea id="transmission-msg" rows="4" class="hud-input" placeholder="Enter encrypted transmission content here..." required></textarea>
+                  <span class="input-focus-border"></span>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" id="transmit-btn" class="hud-primary-btn full-width">
+                  <span class="btn-glow"></span>
+                  <span class="btn-content">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+                      <line x1="22" y1="2" x2="11" y2="13"></line>
+                      <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                    TRANSMIT DISPATCH
+                  </span>
+                </button>
+              </div>
+
+              <!-- Live Form Log Feedback -->
+              <div id="transmission-feedback" class="transmission-feedback" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <!-- Base Coordinates & Channels -->
+          <div class="comm-details-col">
+            <!-- Satellite Station Info -->
+            <div class="hud-panel comm-station-panel">
+              <h3 class="panel-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                BASE STATION COORDINATES
+              </h3>
+              
+              <div class="station-meta-list">
+                <div class="station-meta-item">
+                  <span class="meta-label">CADET:</span>
+                  <span class="meta-value">Hardik Aggarwal</span>
+                </div>
+                <div class="station-meta-item">
+                  <span class="meta-label">INSTITUTION:</span>
+                  <span class="meta-value">Newton School of Technology, Pune</span>
+                </div>
+                <div class="station-meta-item">
+                  <span class="meta-label">AFFILIATION:</span>
+                  <span class="meta-value">Ajeenkya DY Patil University (ADYPU)</span>
+                </div>
+                <div class="station-meta-item">
+                  <span class="meta-label">SECTOR:</span>
+                  <span class="meta-value">Pune, Maharashtra, India</span>
+                </div>
+                <div class="station-meta-item">
+                  <span class="meta-label">CLEARANCE:</span>
+                  <span class="meta-value highlight-cyan">LEVEL 7 AUTHORIZED</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tactical Uplink Links -->
+            <div class="hud-panel uplinks-panel">
+              <h3 class="panel-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+                  <circle cx="18" cy="5" r="3"></circle>
+                  <circle cx="6" cy="12" r="3"></circle>
+                  <circle cx="18" cy="19" r="3"></circle>
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                </svg>
+                DIRECT FREQUENCIES
+              </h3>
+
+              <div class="uplink-links">
+                <!-- GitHub -->
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="uplink-item">
+                  <div class="uplink-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                  </div>
+                  <div class="uplink-text">
+                    <span class="uplink-name">GITHUB REPOSITORY</span>
+                    <span class="uplink-meta">Commit Timelines & Code Archetypes</span>
+                  </div>
+                  <span class="uplink-arrow">&rarr;</span>
+                </a>
+
+                <!-- LinkedIn -->
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="uplink-item">
+                  <div class="uplink-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                      <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                  </div>
+                  <div class="uplink-text">
+                    <span class="uplink-name">LINKEDIN NETWORK</span>
+                    <span class="uplink-meta">Professional Alliance & Academic Updates</span>
+                  </div>
+                  <span class="uplink-arrow">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="shield-footer">
+    <div class="container footer-container">
+      <div class="footer-left">
+        <div class="footer-shield-brand">
+          <span class="footer-shield-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </span>
+          <span class="footer-title">HARDIK AGGARWAL // AVENGERS INITIATIVE</span>
+        </div>
+        <p class="footer-desc">
+          Computer Science & AI Cadet &bull; Newton School of Technology, Pune x ADYPU.
+          Crafted with pure HTML, CSS & Stark HUD JavaScript. Inspired by Marvel's <em>The Avengers (2012)</em>.
+        </p>
+      </div>
+
+      <div class="footer-right">
+        <div class="footer-telemetry">
+          <span class="mono-dim">STATUS:</span>
+          <span class="status-online">DEFENSE SYSTEMS NOMINAL</span>
+        </div>
+        <div class="footer-copyright">
+          &copy; 2026 Hardik Aggarwal. All protocols initialized.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
