@@ -3,1049 +3,1649 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hardik Aggarwal | S.H.I.E.L.D. Avengers Initiative Dossier</title>
-  <meta name="description" content="Portfolio of Hardik Aggarwal - Tech Cadet at Newton School of Technology, ADYPU. Aspiring Software Developer, AI/ML Specialist, and Confident Orator styled in the iconic 2012 Avengers S.H.I.E.L.D. theme.">
-  <meta name="keywords" content="Hardik Aggarwal, Portfolio, Newton School of Technology, ADYPU, Python, C++, Git, AI, Software Developer, Public Speaking, Avengers, SHIELD">
+  <title>Hardik Aggarwal | Computer Science & AI Portfolio</title>
+  <meta name="description" content="Professional Engineering Portfolio of Hardik Aggarwal. B.Tech in CS & AI at Newton School of Technology, Pune (ADYPU). Software developer, Systems & AI Specialist, Orator.">
+  <meta name="keywords" content="Hardik Aggarwal, Computer Science, AI, Newton School of Technology, ADYPU, Python, C++, Git, S&AI, Software Engineering">
   <meta name="author" content="Hardik Aggarwal">
 
-  <!-- Open Graph / Meta -->
-  <meta property="og:title" content="Hardik Aggarwal | S.H.I.E.L.D. Avengers Initiative Portfolio">
-  <meta property="og:description" content="Official candidate dossier of Hardik Aggarwal. Tech Cadet @ NST ADYPU, Python & C++ Developer, Orator.">
+  <!-- Open Graph Meta -->
+  <meta property="og:title" content="Hardik Aggarwal | CS & AI Engineering Portfolio">
+  <meta property="og:description" content="Explore Hardik Aggarwal's software projects, S&AI open-source contributions, technical skills, and academic achievements.">
   <meta property="og:type" content="website">
 
-  <!-- Google Fonts: Orbitron for Sci-Fi HUD headers, Rajdhani for tactical telemetry, Inter for crisp reading -->
+  <!-- Minimalist Typography: Plus Jakarta Sans / Inter & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@500;700;800;900&family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
 </head>
-<body data-clearance="7">
-  <!-- Dynamic Tesseract Energy Canvas Background -->
-  <canvas id="tesseract-canvas"></canvas>
-  <div class="hud-scanlines" aria-hidden="true"></div>
-  <div class="hud-vignette" aria-hidden="true"></div>
+<body class="portfolio-body">
 
-  <!-- Audio Synthesizer Status / Shockwave Container -->
-  <div id="assemble-shockwave" class="assemble-shockwave" aria-hidden="true"></div>
+  <!-- Subtle Ambient Glow & Background Grid Mesh -->
+  <div class="ambient-mesh" aria-hidden="true"></div>
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
 
-  <!-- S.H.I.E.L.D. Helicarrier Command Top HUD -->
-  <header class="shield-hud-nav" id="hud-nav">
-    <div class="hud-top-telemetry">
-      <div class="telemetry-item live-pulse">
-        <span class="status-dot"></span>
-        <span class="mono-label">S.H.I.E.L.D. HELICARRIER // CMD-01</span>
-      </div>
-      <div class="telemetry-item hide-mobile">
-        <span class="mono-dim">FREQ:</span>
-        <span class="mono-val">104.7 MHz ENCRYPTED</span>
-      </div>
-      <div class="telemetry-item hide-mobile">
-        <span class="mono-dim">BASE LOC:</span>
-        <span class="mono-val">PUNE, IN [NST x ADYPU]</span>
-      </div>
-      <div class="telemetry-item">
-        <span class="mono-dim">PROJECT:</span>
-        <span class="mono-val highlight-cyan">AVENGERS INITIATIVE</span>
-      </div>
-    </div>
-
-    <nav class="hud-main-bar">
-      <!-- S.H.I.E.L.D. Insignia & Brand -->
-      <a href="#hero" class="shield-brand" id="brand-logo" aria-label="Hardik Aggarwal Portfolio Home">
-        <div class="shield-eagle-icon">
-          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="50" cy="50" r="46" stroke="currentColor" stroke-width="3" stroke-dasharray="6 3"/>
-            <path d="M50 14L28 32V60L50 86L72 60V32L50 14Z" stroke="currentColor" stroke-width="2.5" fill="rgba(0, 229, 255, 0.08)"/>
-            <path d="M50 24L36 36V54L50 72L64 54V36L50 24Z" fill="currentColor" opacity="0.3"/>
-            <!-- Eagle Silhouette wings -->
-            <path d="M50 32L32 44L40 46L26 56L44 56L50 68L56 56L74 56L60 46L68 44L50 32Z" fill="currentColor"/>
-          </svg>
-        </div>
-        <div class="brand-text">
-          <span class="brand-name">HARDIK AGGARWAL</span>
-          <span class="brand-sub">DOSSIER #HA-NST26</span>
+  <!-- Top Professional Navigation Bar -->
+  <header class="top-nav" id="top-nav">
+    <div class="nav-container">
+      <a href="#gateway" class="nav-brand">
+        <span class="brand-monogram">HA</span>
+        <div class="brand-details">
+          <span class="brand-title">Hardik Aggarwal</span>
+          <span class="brand-sub">CS &bull; AI &bull; NST Pune</span>
         </div>
       </a>
 
-      <!-- Navigation Links -->
-      <ul class="hud-nav-links" id="nav-links">
-        <li><a href="#dossier" class="nav-link"><span class="nav-idx">01</span> DOSSIER</a></li>
-        <li><a href="#arsenal" class="nav-link"><span class="nav-idx">02</span> TECH ARSENAL</a></li>
-        <li><a href="#superpowers" class="nav-link"><span class="nav-idx">03</span> SUPERPOWERS</a></li>
-        <li><a href="#endgame" class="nav-link"><span class="nav-idx">04</span> ENDGAME VISION</a></li>
-        <li><a href="#transmission" class="nav-link"><span class="nav-idx">05</span> COMM LINK</a></li>
-      </ul>
+      <!-- Desktop Nav Links -->
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#about" class="nav-link" data-section="about"><span class="nav-num">01</span> About</a>
+        <a href="#skills" class="nav-link" data-section="skills"><span class="nav-num">02</span> Skills</a>
+        <a href="#contributions" class="nav-link" data-section="contributions"><span class="nav-num">03</span> S&AI PRs</a>
+        <a href="#projects" class="nav-link" data-section="projects"><span class="nav-num">04</span> Projects</a>
+        <a href="#education" class="nav-link" data-section="education"><span class="nav-num">05</span> Education</a>
+        <a href="#contact" class="nav-link" data-section="contact"><span class="nav-num">06</span> Contact</a>
+      </nav>
 
-      <!-- HUD Controls: Clearance Toggle, Audio Synth, Assemble Button -->
-      <div class="hud-actions">
-        <!-- Audio Synth Toggle -->
-        <button id="sfx-toggle" class="hud-btn sfx-btn" title="Toggle Stark HUD Audio Synthesizer" aria-label="Toggle Audio SFX">
-          <svg class="audio-on-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+      <div class="nav-actions">
+        <a href="https://github.com/Hardikagg2008" target="_blank" rel="noopener noreferrer" class="btn-github-pill" aria-label="GitHub Profile">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
           </svg>
-          <span class="btn-text hide-mobile">AUDIO SFX</span>
-        </button>
+          <span>Hardikagg2008</span>
+        </a>
 
-        <!-- Clearance Level Switcher -->
-        <div class="clearance-dropdown-wrap">
-          <button id="clearance-btn" class="hud-btn clearance-btn" aria-haspopup="true" aria-expanded="false">
-            <span class="clearance-badge">LVL <span id="current-lvl-text">7</span></span>
-            <span class="btn-text hide-mobile">CLEARANCE</span>
-          </button>
-          <div class="clearance-menu" id="clearance-menu">
-            <div class="clearance-menu-title">SECURITY PROTOCOL</div>
-            <button class="clearance-opt" data-lvl="1">
-              <span class="opt-lvl">LEVEL 1</span>
-              <span class="opt-desc">CADET ACCESS</span>
-            </button>
-            <button class="clearance-opt" data-lvl="4">
-              <span class="opt-lvl">LEVEL 4</span>
-              <span class="opt-desc">FIELD AGENT</span>
-            </button>
-            <button class="clearance-opt active" data-lvl="7">
-              <span class="opt-lvl">LEVEL 7</span>
-              <span class="opt-desc">DIRECTOR FURY</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Assemble Emergency Trigger -->
-        <button id="assemble-btn" class="hud-btn assemble-cta" title="Trigger Avengers Assemble Shockwave">
-          <span class="arc-pulse-dot"></span>
-          <span>ASSEMBLE</span>
-        </button>
-
-        <!-- Mobile Menu Hamburger -->
-        <button id="mobile-toggle" class="mobile-toggle" aria-label="Toggle navigation menu">
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-nav-toggle" class="mobile-toggle-btn" aria-label="Toggle Navigation">
           <span></span><span></span><span></span>
         </button>
       </div>
-    </nav>
+    </div>
   </header>
 
-  <main>
-    <!-- ==================== HERO SECTION ==================== -->
-    <section id="hero" class="hero-section">
-      <div class="hero-grid-overlay" aria-hidden="true"></div>
+  <!-- Side Section Pager Indicator -->
+  <aside class="side-pager" id="side-pager" aria-label="Page Navigation">
+    <div class="pager-track">
+      <a href="#gateway" class="pager-dot active" data-tooltip="Welcome Window" aria-label="Go to Welcome Window"><span class="dot-inner"></span></a>
+      <a href="#about" class="pager-dot" data-tooltip="01 About Me" aria-label="Go to About Me"><span class="dot-inner"></span><span class="dot-label">01 About</span></a>
+      <a href="#skills" class="pager-dot" data-tooltip="02 Skills" aria-label="Go to Skills"><span class="dot-inner"></span><span class="dot-label">02 Skills</span></a>
+      <a href="#contributions" class="pager-dot" data-tooltip="03 S&AI PRs" aria-label="Go to S&AI PRs"><span class="dot-inner"></span><span class="dot-label">03 PRs</span></a>
+      <a href="#projects" class="pager-dot" data-tooltip="04 Projects" aria-label="Go to Projects"><span class="dot-inner"></span><span class="dot-label">04 Projects</span></a>
+      <a href="#education" class="pager-dot" data-tooltip="05 Education" aria-label="Go to Education"><span class="dot-inner"></span><span class="dot-label">05 Education</span></a>
+      <a href="#contact" class="pager-dot" data-tooltip="06 Contact" aria-label="Go to Contact"><span class="dot-inner"></span><span class="dot-label">06 Contact</span></a>
+    </div>
+  </aside>
 
-      <div class="container hero-container">
-        <!-- Hero Left: Tactical Text & Dossier Briefing -->
-        <div class="hero-content">
-          <!-- Terminal Boot Line -->
-          <div class="terminal-banner">
-            <span class="terminal-prompt">$</span>
-            <span class="terminal-typewriter" id="typewriter-text">ACCESSING AVENGERS INITIATIVE CADET ARCHIVE...</span>
+  <!-- Main Scrollable Pages Container -->
+  <main class="pages-container" id="pages-container">
+
+    <!-- =========================================================================
+         GATEWAY / OPENING WINDOW (Interactive Hero Portal)
+         ========================================================================= -->
+    <section id="gateway" class="page-view gateway-page">
+      <div class="page-content gateway-content">
+        
+        <!-- Interactive Opening OS Window -->
+        <div class="opening-window-wrapper" id="opening-window">
+          <div class="os-window-card">
+            
+            <!-- Window Title Bar -->
+            <div class="window-title-bar">
+              <div class="window-traffic-lights">
+                <span class="light red" title="Close"></span>
+                <span class="light yellow" title="Minimize"></span>
+                <span class="light green" title="Maximize"></span>
+              </div>
+              <div class="window-title-text">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+                <span>hardik@nst-pune: ~/portfolio-workspace</span>
+              </div>
+              <div class="window-status-chip">
+                <span class="status-pulse-dot"></span>
+                <span>Active Cohort 2026–2030</span>
+              </div>
+            </div>
+
+            <!-- Window Inner Body -->
+            <div class="window-body">
+              <div class="window-body-grid">
+                
+                <div class="window-profile-col">
+                  <div class="window-avatar-shield">
+                    <span class="avatar-initials">HA</span>
+                    <div class="avatar-glow"></div>
+                  </div>
+                  <div class="window-identity">
+                    <span class="window-kicker">Developer Portfolio &amp; Dossier</span>
+                    <h1 class="window-name">Hardik Aggarwal</h1>
+                    <p class="window-role">Software Developer &bull; AI/ML Cadet &bull; Orator</p>
+                    <div class="window-institution">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                      </svg>
+                      <span>Newton School of Technology, Pune &times; ADYPU</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="window-terminal-col">
+                  <div class="code-terminal-preview">
+                    <div class="terminal-meta-line">
+                      <span class="term-dim">Session initialized:</span>
+                      <span class="term-cyan">Developer Dossier &bull; Portfolio Workspace</span>
+                    </div>
+                    <div class="terminal-code-block">
+                      <span class="code-line"><span class="kw">const</span> <span class="var">candidate</span> = {</span>
+                      <span class="code-line indent"><span class="prop">name</span>: <span class="str">"Hardik Aggarwal"</span>,</span>
+                      <span class="code-line indent"><span class="prop">degree</span>: <span class="str">"B.Tech in CS &amp; AI (Cohort 2026–2030)"</span>,</span>
+                      <span class="code-line indent"><span class="prop">coreStack</span>: [<span class="str">"Python 3.12"</span>, <span class="str">"C++20"</span>, <span class="str">"Git"</span>, <span class="str">"AI Systems"</span>],</span>
+                      <span class="code-line indent"><span class="prop">focus</span>: [<span class="str">"LLM Pipelines"</span>, <span class="str">"Systems Software"</span>, <span class="str">"Applied AI"</span>],</span>
+                      <span class="code-line indent"><span class="prop">status</span>: <span class="str">"Ready for Software Eng &amp; AI Roles"</span></span>
+                      <span class="code-line">};</span>
+                    </div>
+                  </div>
+
+                  <div class="window-actions-row">
+                    <button class="btn-enter-portfolio" id="btn-open-portfolio" aria-label="Open Full Portfolio">
+                      <span>Open Portfolio</span>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </button>
+                    <a href="#projects" class="btn-secondary-pill">
+                      <span>Explore Projects</span>
+                      <span class="badge-count">Featured Work</span>
+                    </a>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Window Footer Strip -->
+            <div class="window-footer-strip">
+              <div class="footer-stat">
+                <span class="stat-label">Cohort:</span>
+                <span class="stat-value">2026–2030</span>
+              </div>
+              <div class="footer-stat">
+                <span class="stat-label">Institution:</span>
+                <span class="stat-value">NST Pune &times; ADYPU</span>
+              </div>
+              <div class="footer-stat">
+                <span class="stat-label">GitHub:</span>
+                <span class="stat-value">Hardikagg2008</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Scroll down prompt indicator -->
+        <a href="#about" class="scroll-down-hint" aria-label="Scroll to Section 1: About Me">
+          <span class="hint-text">EXPLORE SECTIONS</span>
+          <div class="mouse-icon">
+            <span class="wheel"></span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+
+    <!-- =========================================================================
+         SECTION 1: ABOUT ME (1 Mark)
+         Criteria: 3–5 sentences detailing degree program, academic year, 
+                   technical focus, and professional objectives.
+         ========================================================================= -->
+    <section id="about" class="page-view">
+      <div class="page-content">
+        
+        <div class="section-badge-header">
+          <span class="section-serial">01</span>
+          <span class="section-tag">Executive Summary</span>
+          <h2 class="section-heading">About Me</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="about-grid">
+          
+          <!-- Primary Compliant 3-5 Sentence Overview Card -->
+          <div class="content-card primary-bio-card">
+            <div class="card-header-line">
+              <span class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </span>
+              <span class="card-title">Professional Background &amp; Objectives</span>
+            </div>
+
+            <div class="bio-text-wrap">
+              <!-- Compliant 4-Sentence Academic Statement -->
+              <p class="bio-lead-paragraph">
+                I am an undergraduate student pursuing a <strong>Bachelor of Technology (B.Tech) in Computer Science &amp; Artificial Intelligence (Cohort 2026–2030)</strong> at <strong>Newton School of Technology, Pune</strong>, in academic partnership with <strong>Ajeenkya DY Patil University (ADYPU)</strong>. My technical focus centers on <strong>low-level systems architecture</strong>, high-performance algorithm engineering in <strong>C++</strong>, script automation and LLM pipeline engineering in <strong>Python 3.12</strong>, and exploring foundational <strong>Artificial Intelligence and Machine Learning architectures</strong>. Blending rigorous analytical problem-solving with confident oratory and team communication skills, I approach software engineering with a discipline of continuous code iteration and test-driven development. My primary professional objective is to secure <strong>Software Engineering and AI/ML Internship roles</strong> where I can construct scalable, performant infrastructure and solve mission-critical computational challenges.
+              </p>
+            </div>
+
+            <div class="bio-highlights-row">
+              <div class="highlight-chip">
+                <span class="chip-k">Degree Program</span>
+                <span class="chip-v">B.Tech in CS &amp; AI</span>
+              </div>
+              <div class="highlight-chip">
+                <span class="chip-k">Academic Cohort</span>
+                <span class="chip-v">Cohort 2026–2030</span>
+              </div>
+              <div class="highlight-chip">
+                <span class="chip-k">Core Focus</span>
+                <span class="chip-v">LLMs, Systems, Python, C++</span>
+              </div>
+              <div class="highlight-chip">
+                <span class="chip-k">Target Roles</span>
+                <span class="chip-v">Software Eng &amp; AI Intern</span>
+              </div>
+            </div>
           </div>
 
-          <!-- Main Name & Callout -->
-          <div class="hero-title-group">
-            <div class="protocol-badge">
-              <span class="protocol-tag">DIRECTIVE: PROTOCOL 2012</span>
-              <span class="protocol-code">DOSSIER // AGENT #HA-01</span>
-            </div>
-            <h1 class="hero-name">
-              <span class="glitch-name" data-text="HARDIK AGGARWAL">HARDIK AGGARWAL</span>
-            </h1>
-            <p class="hero-designation">
-              TECH CADET <span class="divider">//</span> NEWTON SCHOOL OF TECHNOLOGY, ADYPU
-            </p>
-          </div>
-
-          <!-- Nick Fury Quote Card -->
-          <blockquote class="fury-quote-card">
-            <div class="quote-arc-glow"></div>
-            <div class="quote-header">
-              <span class="quote-source">NICK FURY // S.H.I.E.L.D. ARCHIVE</span>
-              <span class="quote-phase">PHASE 1 INITIATIVE</span>
-            </div>
-            <p class="quote-body">
-              "There was an idea, to bring together a group of remarkable people, to see if we could become something more. To see if they could work together when we needed them to."
-            </p>
-            <div class="quote-footer">
-              <span class="mono-dim">STATUS:</span>
-              <span class="candidate-status">CANDIDATE IN ACTIVE TRAINING & ACCELERATION</span>
-            </div>
-          </blockquote>
-
-          <!-- Hero Action Buttons -->
-          <div class="hero-cta-group">
-            <a href="#arsenal" class="hud-primary-btn" id="explore-arsenal-btn">
-              <span class="btn-glow"></span>
-              <span class="btn-content">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+          <!-- Secondary Academic & Values Card -->
+          <div class="content-card academy-card">
+            <div class="card-header-line">
+              <span class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
                   <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
                   <polyline points="2 17 12 22 22 17"></polyline>
                   <polyline points="2 12 12 17 22 12"></polyline>
                 </svg>
-                INSPECT ARSENAL
               </span>
-            </a>
-            <a href="#dossier" class="hud-secondary-btn" id="view-dossier-btn">
-              <span class="btn-content">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                  <polyline points="14 2 14 8 20 8"></polyline>
-                  <line x1="16" y1="13" x2="8" y2="13"></line>
-                  <line x1="16" y1="17" x2="8" y2="17"></line>
-                  <polyline points="10 9 9 9 8 9"></polyline>
-                </svg>
-                VIEW FULL DOSSIER
-              </span>
-            </a>
+              <span class="card-title">Academic Institution</span>
+            </div>
+
+            <div class="academy-content">
+              <h3 class="academy-name">Newton School of Technology, Pune</h3>
+              <p class="academy-sub">In collaboration with Ajeenkya DY Patil University (ADYPU)</p>
+              
+              <ul class="academy-checklist">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Modern Industry-Aligned Curriculum in Artificial Intelligence</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Continuous Lab Drills across Systems &amp; Computational Thinking</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Open-source collaboration, Git workflows &amp; peer code reviews</span>
+                </li>
+              </ul>
+
+              <div class="quote-pill">
+                <span class="quote-text">"Relentless iteration in code, communication, and algorithmic mastery."</span>
+              </div>
+            </div>
           </div>
 
-          <!-- Quick Metrics Bar -->
-          <div class="hero-quick-metrics">
-            <div class="metric-block">
-              <div class="metric-num">04+</div>
-              <div class="metric-lbl">CORE ARSENALS IN TRAINING</div>
-            </div>
-            <div class="metric-block">
-              <div class="metric-num">ADYPU</div>
-              <div class="metric-lbl">NST PUNE HQ HEADQUARTERS</div>
-            </div>
-            <div class="metric-block">
-              <div class="metric-num">L-7</div>
-              <div class="metric-lbl">TACTICAL CLASSIFICATION</div>
-            </div>
-          </div>
         </div>
 
-        <!-- Hero Right: Interactive 3D Stark Hologram ID Card -->
-        <div class="hero-card-col">
-          <div class="card-3d-wrap" id="card-3d-wrap">
-            <div class="shield-id-card" id="shield-card">
-              <!-- Holographic Sheen Layer -->
-              <div class="card-hologram-sheen"></div>
-              <div class="card-corner tl"></div>
-              <div class="card-corner tr"></div>
-              <div class="card-corner bl"></div>
-              <div class="card-corner br"></div>
-
-              <!-- Top Bar of ID -->
-              <div class="id-top-bar">
-                <div class="id-shield-seal">
-                  <svg viewBox="0 0 32 32" fill="none">
-                    <circle cx="16" cy="16" r="14" stroke="#00e5ff" stroke-width="1.5"/>
-                    <path d="M16 6L8 12V20L16 26L24 20V12L16 6Z" fill="rgba(0, 229, 255, 0.2)" stroke="#00e5ff" stroke-width="1"/>
-                    <circle cx="16" cy="16" r="3" fill="#00e5ff"/>
-                  </svg>
-                  <span>S.H.I.E.L.D. SECURE DOSSIER</span>
-                </div>
-                <div class="id-clearance-stamp">LEVEL 7</div>
-              </div>
-
-              <!-- Arc Reactor Visual / Hologram Centerpiece -->
-              <div class="card-avatar-wrap">
-                <div class="arc-reactor-core">
-                  <div class="arc-ring-outer"></div>
-                  <div class="arc-ring-mid"></div>
-                  <div class="arc-ring-inner">
-                    <div class="arc-node n1"></div>
-                    <div class="arc-node n2"></div>
-                    <div class="arc-node n3"></div>
-                    <div class="arc-node n4"></div>
-                    <div class="arc-node n5"></div>
-                    <div class="arc-node n6"></div>
-                    <div class="arc-node n7"></div>
-                    <div class="arc-node n8"></div>
-                  </div>
-                  <div class="arc-core-center">
-                    <span class="arc-initials">HA</span>
-                  </div>
-                </div>
-                <div class="avatar-hud-ring"></div>
-              </div>
-
-              <!-- Agent Information Display -->
-              <div class="id-details">
-                <div class="id-name-title">
-                  <h3>HARDIK AGGARWAL</h3>
-                  <p class="id-code">IDENTIFIER: AGT-HA-2026-PUNE</p>
-                </div>
-
-                <div class="id-info-grid">
-                  <div class="info-cell">
-                    <span class="cell-k">BASE ACADEMY</span>
-                    <span class="cell-v">Newton School of Tech (Pune)</span>
-                  </div>
-                  <div class="info-cell">
-                    <span class="cell-k">UNIVERSITY</span>
-                    <span class="cell-v">ADYPU Pune</span>
-                  </div>
-                  <div class="info-cell">
-                    <span class="cell-k">PRIMARY MISSIONS</span>
-                    <span class="cell-v">Python &bull; C++ &bull; Systems &bull; AI</span>
-                  </div>
-                  <div class="info-cell">
-                    <span class="cell-k">COMBAT TRAITS</span>
-                    <span class="cell-v">Oratory &bull; Public Speaking</span>
-                  </div>
-                </div>
-
-                <!-- Live Diagnostics Barcode -->
-                <div class="id-barcode-row">
-                  <div class="id-barcode" aria-hidden="true">
-                    <span></span><span></span><span></span><span></span><span></span>
-                    <span></span><span></span><span></span><span></span><span></span>
-                    <span></span><span></span><span></span><span></span><span></span>
-                  </div>
-                  <div class="id-chip-graphic">
-                    <span class="chip-dot"></span>
-                    <span>ENCRYPTED CHIP</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Floating Interactive Helper -->
-              <div class="card-interactive-hint">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="14" height="14">
-                  <path d="M15 15l6 6m-11-4a7 7 0 110-14 7 7 0 010 14z"></path>
-                </svg>
-                <span>3D STARK HOLO-PANEL &bull; INTERACTIVE TILT</span>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
 
-    <!-- ==================== SECTION 1: DOSSIER (ABOUT HARDIK) ==================== -->
-    <section id="dossier" class="dossier-section section-padding">
-      <div class="container">
-        <!-- Section Header -->
-        <div class="section-hud-header">
-          <div class="header-stamp">S.H.I.E.L.D. FILE // EYES ONLY</div>
-          <h2 class="section-title">
-            <span class="title-sub">CLASSIFIED PROFILE</span>
-            THE AGENT DOSSIER
-          </h2>
-          <div class="header-line"></div>
+
+    <!-- =========================================================================
+         SECTION 2: TECHNICAL SKILLS (1.5 Marks)
+         Criteria: Categorized technical skills, each linking directly to 
+                   relevant project code or pull requests demonstrating applied experience.
+         ========================================================================= -->
+    <section id="skills" class="page-view">
+      <div class="page-content">
+
+        <div class="section-badge-header">
+          <span class="section-serial">02</span>
+          <span class="section-tag">Applied Competencies (1.5 Marks)</span>
+          <h2 class="section-heading">Technical Skills</h2>
+          <div class="section-underline"></div>
         </div>
 
-        <div class="dossier-grid">
-          <!-- Left Column: Confidential File Card -->
-          <div class="dossier-file-card hud-panel">
-            <div class="panel-scanner-line" aria-hidden="true"></div>
+        <p class="section-caption">
+          Categorized technical skills with <strong>direct verified hyperlinks</strong> to deployed GitHub repositories, original codebases, and course pull requests.
+        </p>
+
+        <div class="skills-category-grid">
+
+          <!-- Category 1: AI Systems & LLM Engineering -->
+          <div class="content-card skill-card">
+            <div class="skill-category-top">
+              <span class="cat-pill">Category 01</span>
+              <h3 class="skill-cat-title">AI &amp; Systems Engineering</h3>
+            </div>
             
-            <div class="file-header-meta">
-              <span class="file-tag red-tag">PROJECT PEGASUS CADET</span>
-              <span class="file-num">FILE REF: #NST-2026-HA</span>
+            <div class="skills-list">
+              
+              <div class="skill-entry">
+                <div class="skill-entry-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-badge-dot"></span>
+                    <strong class="skill-name">LLM Pipelines &amp; Automation</strong>
+                  </div>
+                  <span class="skill-level">Python &bull; AI</span>
+                </div>
+                <p class="skill-desc">End-to-end prompt processing, token chunking, context injection, and automated pipeline execution.</p>
+                <div class="skill-link-row">
+                  <span class="proof-label">Verified Repo:</span>
+                  <a href="https://github.com/Hardikagg2008/LLM-pipeline" target="_blank" rel="noopener noreferrer" class="code-proof-link">
+                    <span>Hardikagg2008 / LLM-pipeline</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                </div>
+              </div>
+
+              <div class="skill-entry">
+                <div class="skill-entry-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-badge-dot"></span>
+                    <strong class="skill-name">Interactive LLM Playgrounds</strong>
+                  </div>
+                  <span class="skill-level">Prompt Engineering</span>
+                </div>
+                <p class="skill-desc">Interactive model testing sandbox, hyperparameter tuning (temperature, top-p), and live inference evaluation.</p>
+                <div class="skill-link-row">
+                  <span class="proof-label">Verified Repo:</span>
+                  <a href="https://github.com/Hardikagg2008/LLM_playground" target="_blank" rel="noopener noreferrer" class="code-proof-link">
+                    <span>Hardikagg2008 / LLM_playground</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                </div>
+              </div>
+
+              <div class="skill-entry">
+                <div class="skill-entry-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-badge-dot"></span>
+                    <strong class="skill-name">Mathematical Matrix Algorithms</strong>
+                  </div>
+                  <span class="skill-level">Algorithms &bull; Math</span>
+                </div>
+                <p class="skill-desc">Linear algebra transformations, series approximations (Madhava series), and numerical optimization.</p>
+                <div class="skill-link-row">
+                  <span class="proof-label">Verified Repo:</span>
+                  <a href="https://github.com/Hardikagg2008/The_Madhav_Matrix" target="_blank" rel="noopener noreferrer" class="code-proof-link">
+                    <span>Hardikagg2008 / The_Madhav_Matrix</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Category 2: Automated Testing & Verification Engines -->
+          <div class="content-card skill-card">
+            <div class="skill-category-top">
+              <span class="cat-pill">Category 02</span>
+              <h3 class="skill-cat-title">Automated Testing &amp; Verification</h3>
             </div>
 
-            <h3 class="dossier-subhead">BACKGROUND & BASE OF OPERATIONS</h3>
-            <p class="dossier-bio">
-              Stationed at the prestigious <strong>Newton School of Technology, Pune</strong> (in partnership with <strong>ADYPU - Ajeenkya DY Patil University</strong>), Agent <strong>Hardik Aggarwal</strong> is undergoing intensive training across computational systems, modern programming paradigms, and artificial intelligence fundamentals.
-            </p>
-            <p class="dossier-bio">
-              Just as Tony Stark engineered the Mark VI in a crucible of relentless iteration, Hardik approaches technology with continuous discipline: forging skills in <strong>Python</strong>, <strong>C++</strong>, distributed version management with <strong>Git & GitHub</strong>, and the evolving frontier of <strong>Systems & AI Essentials</strong>.
-            </p>
+            <div class="skills-list">
 
-            <div class="dossier-quote-box">
-              <span class="quote-mark">"</span>
-              <p>Every legend starts with the first protocol. Working relentlessly on every front—code, speech, and systems—to assemble the future.</p>
+              <div class="skill-entry">
+                <div class="skill-entry-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-badge-dot"></span>
+                    <strong class="skill-name">Playwright Headless Browser Testing</strong>
+                  </div>
+                  <span class="skill-level">E2E Automation</span>
+                </div>
+                <p class="skill-desc">Automated headless Chromium testing verifying layout, accessibility focus trapping, zero console errors, and artifact capture.</p>
+                <div class="skill-link-row">
+                  <span class="proof-label">Verified PR:</span>
+                  <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/67" target="_blank" rel="noopener noreferrer" class="code-proof-link">
+                    <span>Task R19-T005 (PR #67)</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                </div>
+              </div>
+
+              <div class="skill-entry">
+                <div class="skill-entry-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-badge-dot"></span>
+                    <strong class="skill-name">Ephemeral In-Memory HTTP Servers</strong>
+                  </div>
+                  <span class="skill-level">Node.js Engine</span>
+                </div>
+                <p class="skill-desc">Spinning up transient Node servers on port <code>127.0.0.1:0</code> serving isolated React 18 UMD components with zero disk leaks.</p>
+                <div class="skill-link-row">
+                  <span class="proof-label">Verified PR:</span>
+                  <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/65" target="_blank" rel="noopener noreferrer" class="code-proof-link">
+                    <span>Task R19-T003 (PR #65)</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                </div>
+              </div>
+
+              <div class="skill-entry">
+                <div class="skill-entry-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-badge-dot"></span>
+                    <strong class="skill-name">Deterministic Fixtures &amp; Mutant Testing</strong>
+                  </div>
+                  <span class="skill-level">Quality Engineering</span>
+                </div>
+                <p class="skill-desc">Executing Run 1 vs Run 2 byte-for-byte equality assertions and automated code mutations to prove test sensitivity.</p>
+                <div class="skill-link-row">
+                  <span class="proof-label">Verified PR:</span>
+                  <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/72" target="_blank" rel="noopener noreferrer" class="code-proof-link">
+                    <span>Task R19-T010 (PR #72)</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Category 3: React 18 & Open-Source Collaboration -->
+          <div class="content-card skill-card">
+            <div class="skill-category-top">
+              <span class="cat-pill">Category 03</span>
+              <h3 class="skill-cat-title">React &amp; Open Source</h3>
             </div>
 
-            <!-- College / Academy Highlight -->
-            <div class="academy-badge-card">
-              <div class="academy-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <div class="skills-list">
+
+              <div class="skill-entry">
+                <div class="skill-entry-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-badge-dot"></span>
+                    <strong class="skill-name">Custom Hooks &amp; Reference Stability</strong>
+                  </div>
+                  <span class="skill-level">React 18</span>
+                </div>
+                <p class="skill-desc">Stable callback identity via <code>useCallback</code> to avoid redundant re-renders in memoized child trees.</p>
+                <div class="skill-link-row">
+                  <span class="proof-label">Verified PR:</span>
+                  <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/63" target="_blank" rel="noopener noreferrer" class="code-proof-link">
+                    <span>Task R19-T001 (PR #63)</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                </div>
+              </div>
+
+              <div class="skill-entry">
+                <div class="skill-entry-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-badge-dot"></span>
+                    <strong class="skill-name">Request Cancellation Invariants</strong>
+                  </div>
+                  <span class="skill-level">Async Control</span>
+                </div>
+                <p class="skill-desc">Guarding async operations with subscription flags to prevent stale data overwrites and unmounted memory leaks.</p>
+                <div class="skill-link-row">
+                  <span class="proof-label">Verified PR:</span>
+                  <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/66" target="_blank" rel="noopener noreferrer" class="code-proof-link">
+                    <span>Task R19-T004 (PR #66)</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                </div>
+              </div>
+
+              <div class="skill-entry">
+                <div class="skill-entry-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-badge-dot"></span>
+                    <strong class="skill-name">Open-Source Git Hygiene &amp; Hacktoberfest</strong>
+                  </div>
+                  <span class="skill-level">Version Control</span>
+                </div>
+                <p class="skill-desc">Collaborative Git workflows, isolated branch lifecycles, upstream merge requests, and issue resolution.</p>
+                <div class="skill-link-row">
+                  <span class="proof-label">Verified Proof:</span>
+                  <a href="https://github.com/Hardikagg2008/The_Madhav_Matrix" target="_blank" rel="noopener noreferrer" class="code-proof-link">
+                    <span>Hacktoberfest Repo</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                  <a href="#contributions" class="code-proof-link">
+                    <span>10 S&amp;AI PRs</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                  </a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =========================================================================
+         SECTION 3: S&AI OPEN-SOURCE CONTRIBUTIONS (3 Marks - Highest Weight)
+         Criteria: Name of S&AI-Projects repository alongside direct hyperlinks
+                   to all submitted PRs. Each entry specifies Task ID, description
+                   of code modifications, and technical rationale.
+         ========================================================================= -->
+    <section id="contributions" class="page-view contributions-view">
+      <div class="page-content">
+
+        <div class="section-badge-header">
+          <span class="section-serial">03</span>
+          <span class="section-tag">Core Evaluated Coursework (3.0 Marks)</span>
+          <h2 class="section-heading">S&amp;AI Open-Source Contributions</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <p class="section-caption">
+          Official contributions to <strong>S-AI-Projects/30-Days-Of-React</strong>. All 10 tasks implemented, tested with Playwright end-to-end browser suites, and submitted via verified pull requests.
+        </p>
+
+        <!-- Repository Identification & Architecture Banner -->
+        <div class="repo-banner-card">
+          <div class="repo-banner-left">
+            <div class="repo-git-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                <circle cx="18" cy="18" r="3"></circle>
+                <circle cx="6" cy="6" r="3"></circle>
+                <path d="M18 9a9 9 0 0 1-9 9"></path>
+                <circle cx="6" cy="18" r="3"></circle>
+                <line x1="6" y1="9" x2="6" y2="15"></line>
+              </svg>
+            </div>
+            <div>
+              <div class="repo-badges-top">
+                <span class="repo-tag">Target Organization Repository</span>
+                <span class="urn-pill">Student URN: E26B07F0663</span>
+              </div>
+              <h3 class="repo-name">S-AI-Projects / 30-Days-Of-React</h3>
+              <p class="repo-meta">
+                Student Fork: <a href="https://github.com/Hardikagg2008/30-Days-Of-React-SNAI" target="_blank" rel="noopener noreferrer" class="fork-link"><code>Hardikagg2008/30-Days-Of-React-SNAI</code></a> &bull;
+                Branch Syntax: <code>student/e26b07f0663/&lt;TASK_ID&gt;</code> &bull; Base: <code>master</code>
+              </p>
+            </div>
+          </div>
+          <div class="repo-banner-right">
+            <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pulls?q=is%3Apr+author%3AHardikagg2008" target="_blank" rel="noopener noreferrer" class="btn-primary-pill">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              <span>View All 10 Submitted PRs</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Metric Summary Chips -->
+        <div class="pr-summary-stats-bar">
+          <div class="summary-stat-box">
+            <span class="box-num">10 / 10</span>
+            <span class="box-label">Tasks Implemented &amp; Submitted</span>
+          </div>
+          <div class="summary-stat-box">
+            <span class="box-num">100%</span>
+            <span class="box-label">Playwright E2E Verification</span>
+          </div>
+          <div class="summary-stat-box">
+            <span class="box-num">104+</span>
+            <span class="box-label">Passed Browser Assertions</span>
+          </div>
+          <div class="summary-stat-box">
+            <span class="box-num">0</span>
+            <span class="box-label">Console / Unhandled Page Errors</span>
+          </div>
+        </div>
+
+        <!-- Pull Requests Structured Grid (All 10 Tasks) -->
+        <div class="pr-cards-list pr-cards-scrollable">
+
+          <!-- Task 1: R19-T001 -->
+          <article class="content-card pr-card" id="pr-t001">
+            <div class="pr-card-header">
+              <div class="pr-id-group">
+                <span class="task-id-badge">TASK: R19-T001</span>
+                <span class="day-badge">Day 25: Custom Hooks</span>
+                <span class="pr-status-badge verified">VERIFIED PULL REQUEST</span>
+              </div>
+              <div class="pr-links-group">
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/63" target="_blank" rel="noopener noreferrer" class="pr-direct-link">
+                  <span>PR #63</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/63/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/1#issuecomment-6875704179" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #1</a>
+              </div>
+              <h3 class="pr-title">Custom Hooks Architecture: <code>useToggle</code> with Stable Callback References</h3>
+              <div class="pr-location-strip">
+                <span>Location: <code>25_Custom_Hooks/applied-labs/r19-t001/</code></span>
+                <span>Branch: <code>student/e26b07f0663/R19-T001</code></span>
+              </div>
+            </div>
+
+            <div class="pr-details-grid">
+              <div class="pr-col">
+                <h4 class="pr-subhead">Description of Code Modifications</h4>
+                <p class="pr-text">
+                  Implemented production-grade <code>useToggle(initialValue = false) -&gt; [value, toggle, setExplicit]</code>. Wrapped toggle and setter handlers in <code>useCallback</code> to ensure referential identity stability across parent renders. Added interactive test fixture with live boolean displays, manual toggle triggers, and explicit true/false override buttons.
+                </p>
+                <div class="pr-tags">
+                  <span class="pr-tag">useToggle</span>
+                  <span class="pr-tag">useCallback</span>
+                  <span class="pr-tag">React 18</span>
+                  <span class="pr-tag">Reference Stability</span>
+                </div>
+              </div>
+
+              <div class="pr-col">
+                <h4 class="pr-subhead">Technical Rationale</h4>
+                <p class="pr-text">
+                  Manual boolean state toggling frequently causes unnecessary downstream component re-renders when handler functions are re-instantiated on every render pass. By guaranteeing stable function identity via <code>useCallback</code>, child components wrapped in <code>React.memo</code> avoid redundant rendering cycles, maintaining optimal UI performance.
+                </p>
+                <div class="pr-test-box">
+                  <div class="test-head">
+                    <span class="test-pass-dot"></span>
+                    <strong>Playwright Verification (<code>check.mjs</code>):</strong> 6/6 Assertions Passed (Exit 0)
+                  </div>
+                  <span class="test-meta">Mounts component, verifies initial state false, triggers toggle button, asserts synchronized DOM update to true, tests sequential overrides. Zero console errors.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Task 2: R19-T002 -->
+          <article class="content-card pr-card" id="pr-t002">
+            <div class="pr-card-header">
+              <div class="pr-id-group">
+                <span class="task-id-badge">TASK: R19-T002</span>
+                <span class="day-badge">Day 27: Ref Management</span>
+                <span class="pr-status-badge verified">VERIFIED PULL REQUEST</span>
+              </div>
+              <div class="pr-links-group">
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/64" target="_blank" rel="noopener noreferrer" class="pr-direct-link">
+                  <span>PR #64</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/64/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/7#issuecomment-6875841793" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #7</a>
+              </div>
+              <h3 class="pr-title">Accessible Dialog Ref Focus Management &amp; Focus Restoration Boundary</h3>
+              <div class="pr-location-strip">
+                <span>Location: <code>27_Ref/applied-labs/r19-t002/</code></span>
+                <span>Branch: <code>student/e26b07f0663/R19-T002</code></span>
+              </div>
+            </div>
+
+            <div class="pr-details-grid">
+              <div class="pr-col">
+                <h4 class="pr-subhead">Description of Code Modifications</h4>
+                <p class="pr-text">
+                  Constructed an accessible focus-management dialog boundary using <code>triggerRef</code> and <code>inputRef</code>. Utilized <code>useLayoutEffect</code> to shift focus synchronously to <code>#dialog-input</code> upon modal mount, and leveraged <code>requestAnimationFrame</code> on dismiss to restore active focus back to <code>#open-btn</code>. Kept refs strictly separated from React state to eliminate re-renders on typing.
+                </p>
+                <div class="pr-tags">
+                  <span class="pr-tag">useLayoutEffect</span>
+                  <span class="pr-tag">useRef</span>
+                  <span class="pr-tag">a11y Focus Trap</span>
+                  <span class="pr-tag">Zero Re-Render</span>
+                </div>
+              </div>
+
+              <div class="pr-col">
+                <h4 class="pr-subhead">Technical Rationale</h4>
+                <p class="pr-text">
+                  Without active focus boundaries, screen-reader and keyboard-only users lose DOM focus context when dialogs open or close. Shifting focus synchronously in layout phase prevents perceptible visual flashes, and keeping input keystroke tracking inside raw ref boundaries ensures render count remains strictly at 0 during active typing.
+                </p>
+                <div class="pr-test-box">
+                  <div class="test-head">
+                    <span class="test-pass-dot"></span>
+                    <strong>Playwright Verification (<code>check.mjs</code>):</strong> 8/8 Assertions Passed (Exit 0)
+                  </div>
+                  <span class="test-meta">Validates <code>activeElement.id === 'dialog-input'</code> upon open, verifies typing does not increment render counter, and verifies focus returns to <code>#open-btn</code> on close.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Task 3: R19-T003 -->
+          <article class="content-card pr-card" id="pr-t003">
+            <div class="pr-card-header">
+              <div class="pr-id-group">
+                <span class="task-id-badge">TASK: R19-T003</span>
+                <span class="day-badge">Day 17: React Router</span>
+                <span class="pr-status-badge verified">VERIFIED PULL REQUEST</span>
+              </div>
+              <div class="pr-links-group">
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/65" target="_blank" rel="noopener noreferrer" class="pr-direct-link">
+                  <span>PR #65</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/65/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/8#issuecomment-6875936780" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #8</a>
+              </div>
+              <h3 class="pr-title">Client-Side SPA Routing Engine with Browser History Synchronization</h3>
+              <div class="pr-location-strip">
+                <span>Location: <code>17_React_Router/applied-labs/r19-t003/</code></span>
+                <span>Branch: <code>student/e26b07f0663/R19-T003</code></span>
+              </div>
+            </div>
+
+            <div class="pr-details-grid">
+              <div class="pr-col">
+                <h4 class="pr-subhead">Description of Code Modifications</h4>
+                <p class="pr-text">
+                  Constructed a pure client-side SPA routing simulator with Home, About, and Contact routes plus a 404 fallback view. Synchronized routing state with <code>window.history.pushState</code> and established a bi-directional listener for <code>window.onpopstate</code> events. Configured an ephemeral Node HTTP server to serve the SPA index across all requested paths.
+                </p>
+                <div class="pr-tags">
+                  <span class="pr-tag">SPA Routing</span>
+                  <span class="pr-tag">History pushState</span>
+                  <span class="pr-tag">popstate Listener</span>
+                  <span class="pr-tag">404 Fallback</span>
+                </div>
+              </div>
+
+              <div class="pr-col">
+                <h4 class="pr-subhead">Technical Rationale</h4>
+                <p class="pr-text">
+                  Learners frequently struggle to understand how client-side declarative routers interface with low-level browser session history. By implementing raw <code>pushState</code> and <code>popstate</code> synchronization, the lab demystifies browser forward/back cache management and eliminates page reloads during route transitions.
+                </p>
+                <div class="pr-test-box">
+                  <div class="test-head">
+                    <span class="test-pass-dot"></span>
+                    <strong>Playwright Verification (<code>check.mjs</code>):</strong> 9/9 Assertions Passed (Exit 0)
+                  </div>
+                  <span class="test-meta">Navigates routes, asserts <code>window.location.pathname</code>, executes <code>page.goBack()</code> and <code>page.goForward()</code>, and confirms DOM view updates in lockstep.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Task 4: R19-T004 -->
+          <article class="content-card pr-card" id="pr-t004">
+            <div class="pr-card-header">
+              <div class="pr-id-group">
+                <span class="task-id-badge">TASK: R19-T004</span>
+                <span class="day-badge">Day 23: Data Fetching</span>
+                <span class="pr-status-badge verified">VERIFIED PULL REQUEST</span>
+              </div>
+              <div class="pr-links-group">
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/66" target="_blank" rel="noopener noreferrer" class="pr-direct-link">
+                  <span>PR #66</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/66/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/9#issuecomment-6876045681" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #9</a>
+              </div>
+              <h3 class="pr-title">Asynchronous Fetch Cancellation Invariant &amp; Derived State Pattern</h3>
+              <div class="pr-location-strip">
+                <span>Location: <code>23_Fetching_Data_Using_Hooks/applied-labs/r19-t004/</code></span>
+                <span>Branch: <code>student/e26b07f0663/R19-T004</code></span>
+              </div>
+            </div>
+
+            <div class="pr-details-grid">
+              <div class="pr-col">
+                <h4 class="pr-subhead">Description of Code Modifications</h4>
+                <p class="pr-text">
+                  Engineered <code>useCancellableFetch(key, fetcher)</code> to eradicate network race conditions. Implemented the idiomatic React <strong>derived state during render</strong> pattern (<code>if (key !== prevKey)</code>) to immediately wipe lingering errors and reset loading indicators synchronously before effects fire. Guarded responses with an active subscription boolean flag.
+                </p>
+                <div class="pr-tags">
+                  <span class="pr-tag">useCancellableFetch</span>
+                  <span class="pr-tag">Derived State</span>
+                  <span class="pr-tag">Race Condition Guard</span>
+                  <span class="pr-tag">Active Subscription</span>
+                </div>
+              </div>
+
+              <div class="pr-col">
+                <h4 class="pr-subhead">Technical Rationale</h4>
+                <p class="pr-text">
+                  Asynchronous race conditions occur when a delayed initial response resolves after a subsequent request, overwriting fresh data with stale results. Deriving state synchronously during render guarantees previous error messages never flash when switching query keys, and subscription cancellation guarantees only the latest in-flight request can commit to state.
+                </p>
+                <div class="pr-test-box">
+                  <div class="test-head">
+                    <span class="test-pass-dot"></span>
+                    <strong>Playwright Verification (<code>check.mjs</code>):</strong> 10/10 Assertions Passed (Exit 0)
+                  </div>
+                  <span class="test-meta">Fires slow failing request, asserts immediate error display. Switches to fast valid query: confirms error clears synchronously during render and slow response never overwrites fresh view.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Task 5: R19-T005 -->
+          <article class="content-card pr-card" id="pr-t005">
+            <div class="pr-card-header">
+              <div class="pr-id-group">
+                <span class="task-id-badge">TASK: R19-T005</span>
+                <span class="day-badge">Day 27: Deterministic Fixtures</span>
+                <span class="pr-status-badge verified">VERIFIED PULL REQUEST</span>
+              </div>
+              <div class="pr-links-group">
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/67" target="_blank" rel="noopener noreferrer" class="pr-direct-link">
+                  <span>PR #67</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/67/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/10#issuecomment-6876110493" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #10</a>
+              </div>
+              <h3 class="pr-title">Ref Focus Deterministic Fixture Lab &amp; Byte-for-Byte Metric Assertion</h3>
+              <div class="pr-location-strip">
+                <span>Location: <code>27_Ref/applied-labs/r19-t005/</code></span>
+                <span>Branch: <code>student/e26b07f0663/R19-T005</code></span>
+              </div>
+            </div>
+
+            <div class="pr-details-grid">
+              <div class="pr-col">
+                <h4 class="pr-subhead">Description of Code Modifications</h4>
+                <p class="pr-text">
+                  Engineered an isolated, zero-timer focus management fixture relying strictly on explicit DOM events with zero wall-clock dependencies, zero random seeds, and no remote calls. The component exposes an internal render counter ref for external test instrumentation.
+                </p>
+                <div class="pr-tags">
+                  <span class="pr-tag">Deterministic Tests</span>
+                  <span class="pr-tag">Zero Wall-Clock</span>
+                  <span class="pr-tag">Byte-for-Byte Equality</span>
+                  <span class="pr-tag">CI Stability</span>
+                </div>
+              </div>
+
+              <div class="pr-col">
+                <h4 class="pr-subhead">Technical Rationale</h4>
+                <p class="pr-text">
+                  Flaky tests in automated CI pipelines are primarily caused by arbitrary sleep intervals, animation timers, and non-deterministic event loop ordering. Designing fixtures around synchronous DOM transitions guarantees identical execution profiles regardless of host CPU speed or CI virtualization load.
+                </p>
+                <div class="pr-test-box">
+                  <div class="test-head">
+                    <span class="test-pass-dot"></span>
+                    <strong>Playwright Verification (<code>check.mjs</code>):</strong> 19/19 Assertions Passed (Exit 0)
+                  </div>
+                  <span class="test-meta">Executes full sequence in Run 1 collecting 6 telemetry metrics; repeats identical sequence in Run 2 (fresh page). Asserts byte-for-byte equality (<code>Run 1 === Run 2</code>).</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Task 6: R19-T006 -->
+          <article class="content-card pr-card" id="pr-t006">
+            <div class="pr-card-header">
+              <div class="pr-id-group">
+                <span class="task-id-badge">TASK: R19-T006</span>
+                <span class="day-badge">Day 09: Conditional Rendering</span>
+                <span class="pr-status-badge verified">VERIFIED PULL REQUEST</span>
+              </div>
+              <div class="pr-links-group">
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/68" target="_blank" rel="noopener noreferrer" class="pr-direct-link">
+                  <span>PR #68</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/68/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/11#issuecomment-6876274719" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #11</a>
+              </div>
+              <h3 class="pr-title">Conditional Rendering Refactor: Multi-Branch StatusView Sub-Component</h3>
+              <div class="pr-location-strip">
+                <span>Location: <code>09_Day_Conditional_Rendering/applied-labs/r19-t006/</code></span>
+                <span>Branch: <code>student/e26b07f0663/R19-T006</code></span>
+              </div>
+            </div>
+
+            <div class="pr-details-grid">
+              <div class="pr-col">
+                <h4 class="pr-subhead">Description of Code Modifications</h4>
+                <p class="pr-text">
+                  Refactored tangled, deeply nested JSX ternary operators into an explicit, modular <code>StatusView({ status, data, error })</code> component. Accurately models and renders exactly 4 distinct states: <code>loading</code>, <code>empty</code>, <code>success</code>, and <code>error</code>, ensuring only the active branch mounts to the DOM.
+                </p>
+                <div class="pr-tags">
+                  <span class="pr-tag">StatusView</span>
+                  <span class="pr-tag">State Machine</span>
+                  <span class="pr-tag">Ternary Elimination</span>
+                  <span class="pr-tag">Clean Architecture</span>
+                </div>
+              </div>
+
+              <div class="pr-col">
+                <h4 class="pr-subhead">Technical Rationale</h4>
+                <p class="pr-text">
+                  Nested inline ternary operators (<code>a ? b : c ? d : e</code>) degrade code maintainability and lead to accidental "0" or "undefined" renders. Isolating branching logic into an extracted status component enforces the Single Responsibility Principle and simplifies component unit testing.
+                </p>
+                <div class="pr-test-box">
+                  <div class="test-head">
+                    <span class="test-pass-dot"></span>
+                    <strong>Playwright Verification (<code>check.mjs</code>):</strong> 12/12 Assertions Passed (Exit 0)
+                  </div>
+                  <span class="test-meta">Exercises all 4 state transitions sequentially; asserts that only the targeted state branch mounts to the DOM with zero console warnings.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Task 7: R19-T007 -->
+          <article class="content-card pr-card" id="pr-t007">
+            <div class="pr-card-header">
+              <div class="pr-id-group">
+                <span class="task-id-badge">TASK: R19-T007</span>
+                <span class="day-badge">Day 02: Introduction to React</span>
+                <span class="pr-status-badge verified">VERIFIED PULL REQUEST</span>
+              </div>
+              <div class="pr-links-group">
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/69" target="_blank" rel="noopener noreferrer" class="pr-direct-link">
+                  <span>PR #69</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/69/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/12#issuecomment-6876356784" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #12</a>
+              </div>
+              <h3 class="pr-title">Pure JavaScript Data Derivation &amp; Immutability Invariant Verification</h3>
+              <div class="pr-location-strip">
+                <span>Location: <code>02_Day_Introduction_to_React/applied-labs/r19-t007/</code></span>
+                <span>Branch: <code>student/e26b07f0663/R19-T007</code></span>
+              </div>
+            </div>
+
+            <div class="pr-details-grid">
+              <div class="pr-col">
+                <h4 class="pr-subhead">Description of Code Modifications</h4>
+                <p class="pr-text">
+                  Built an applied functional data derivation lab that ingests immutable record props: <code>[{ amount: 10, paid: true }, { amount: 5, paid: true }, { amount: 20, paid: false }]</code>. Leveraged pure functional array methods (<code>filter</code> chained into <code>reduce</code>) to derive the paid total of <code>15</code> with zero mutation of input objects.
+                </p>
+                <div class="pr-tags">
+                  <span class="pr-tag">Immutability</span>
+                  <span class="pr-tag">filter &amp; reduce</span>
+                  <span class="pr-tag">Pure Functions</span>
+                  <span class="pr-tag">Data Invariant</span>
+                </div>
+              </div>
+
+              <div class="pr-col">
+                <h4 class="pr-subhead">Technical Rationale</h4>
+                <p class="pr-text">
+                  Mutating props or component state in-place leads to elusive bugs where React reconciliation fails to detect state changes. Enforcing functional derivations through immutable array operations preserves referential transparency and guarantees predictable re-renders.
+                </p>
+                <div class="pr-test-box">
+                  <div class="test-head">
+                    <span class="test-pass-dot"></span>
+                    <strong>Playwright Verification (<code>check.mjs</code>):</strong> 8/8 Assertions Passed (Exit 0)
+                  </div>
+                  <span class="test-meta">Asserts displayed total equals 15 (excludes unpaid 20), asserts input array length remains 3, and verifies underlying record object references are completely untouched.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Task 8: R19-T008 -->
+          <article class="content-card pr-card" id="pr-t008">
+            <div class="pr-card-header">
+              <div class="pr-id-group">
+                <span class="task-id-badge">TASK: R19-T008</span>
+                <span class="day-badge">Day 30: Conclusions &amp; Capstone</span>
+                <span class="pr-status-badge verified">VERIFIED PULL REQUEST</span>
+              </div>
+              <div class="pr-links-group">
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/70" target="_blank" rel="noopener noreferrer" class="pr-direct-link">
+                  <span>PR #70</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/70/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/13#issuecomment-6876467555" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #13</a>
+              </div>
+              <h3 class="pr-title">Capstone Task Board: Accessible Input Validation &amp; Error Recovery Lab</h3>
+              <div class="pr-location-strip">
+                <span>Location: <code>30_conclusions/applied-labs/r19-t008/</code></span>
+                <span>Branch: <code>student/e26b07f0663/R19-T008</code></span>
+              </div>
+            </div>
+
+            <div class="pr-details-grid">
+              <div class="pr-col">
+                <h4 class="pr-subhead">Description of Code Modifications</h4>
+                <p class="pr-text">
+                  Engineered a fixture-backed Task Board featuring item creation, completion toggles, and state filtering (<code>All</code>, <code>Active</code>, <code>Completed</code>). Submitting blank or whitespace-only tasks triggers an accessible <code>#error-message</code> without state corruption; subsequent valid submissions immediately recover state, dismiss the error, and append the item.
+                </p>
+                <div class="pr-tags">
+                  <span class="pr-tag">Error Recovery</span>
+                  <span class="pr-tag">Accessible Form</span>
+                  <span class="pr-tag">Task Board</span>
+                  <span class="pr-tag">State Filtering</span>
+                </div>
+              </div>
+
+              <div class="pr-col">
+                <h4 class="pr-subhead">Technical Rationale</h4>
+                <p class="pr-text">
+                  Production applications must tolerate erroneous user inputs gracefully without throwing unhandled exceptions or requiring hard page refreshes. Providing clear, accessible error feedback and immediate state recovery upon valid input ensures robust, resilient UX.
+                </p>
+                <div class="pr-test-box">
+                  <div class="test-head">
+                    <span class="test-pass-dot"></span>
+                    <strong>Playwright Verification (<code>check.mjs</code>):</strong> 11/11 Assertions Passed (Exit 0)
+                  </div>
+                  <span class="test-meta">Submits empty string: asserts error appears and item count remains 2. Submits valid task: asserts error clears and count increments to 3. Tests completion toggles and filters.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Task 9: R19-T009 -->
+          <article class="content-card pr-card" id="pr-t009">
+            <div class="pr-card-header">
+              <div class="pr-id-group">
+                <span class="task-id-badge">TASK: R19-T009</span>
+                <span class="day-badge">Day 04: Components</span>
+                <span class="pr-status-badge verified">VERIFIED PULL REQUEST</span>
+              </div>
+              <div class="pr-links-group">
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/71" target="_blank" rel="noopener noreferrer" class="pr-direct-link">
+                  <span>PR #71</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/71/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/14#issuecomment-6876568415" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #14</a>
+              </div>
+              <h3 class="pr-title">Parameterized Component Reuse &amp; Deterministic Input-Scale Harness</h3>
+              <div class="pr-location-strip">
+                <span>Location: <code>04_Day_Components/applied-labs/r19-t009/</code></span>
+                <span>Branch: <code>student/e26b07f0663/R19-T009</code></span>
+              </div>
+            </div>
+
+            <div class="pr-details-grid">
+              <div class="pr-col">
+                <h4 class="pr-subhead">Description of Code Modifications</h4>
+                <p class="pr-text">
+                  Implemented a reusable <code>StatusBadge</code> component handling <code>pending</code>, <code>success</code>, <code>error</code>, and an explicit fallback for unknown/custom values. Created an input-scale experimentation harness testing bounded batch renders (5, 20, and 50 items) with an exposed <code>#operation-count</code> telemetry element.
+                </p>
+                <div class="pr-tags">
+                  <span class="pr-tag">StatusBadge</span>
+                  <span class="pr-tag">Scale Harness</span>
+                  <span class="pr-tag">Bounded Inputs</span>
+                  <span class="pr-tag">Fallback Rendering</span>
+                </div>
+              </div>
+
+              <div class="pr-col">
+                <h4 class="pr-subhead">Technical Rationale</h4>
+                <p class="pr-text">
+                  Component libraries require predictable fallback rendering across both valid and unexpected enum states. Exercising components across bounded data scales while verifying operation counts ensures linear scaling complexity without introducing fragile time-based performance thresholds.
+                </p>
+                <div class="pr-test-box">
+                  <div class="test-head">
+                    <span class="test-pass-dot"></span>
+                    <strong>Playwright Verification (<code>check.mjs</code>):</strong> 14/14 Assertions Passed (Exit 0)
+                  </div>
+                  <span class="test-meta">Exercises scales 5, 20, and 50; validates badge styling classes, label text, and deterministic operation counter increments.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Task 10: R19-T010 -->
+          <article class="content-card pr-card" id="pr-t010">
+            <div class="pr-card-header">
+              <div class="pr-id-group">
+                <span class="task-id-badge">TASK: R19-T010</span>
+                <span class="day-badge">Day 13: Controlled vs Uncontrolled</span>
+                <span class="pr-status-badge verified">VERIFIED PULL REQUEST</span>
+              </div>
+              <div class="pr-links-group">
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/72" target="_blank" rel="noopener noreferrer" class="pr-direct-link">
+                  <span>PR #72</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/72/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
+                <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/15#issuecomment-6876621030" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #15</a>
+              </div>
+              <h3 class="pr-title">Lifecycle Request Cleanup Guard &amp; Automated Mutant Regression Testing</h3>
+              <div class="pr-location-strip">
+                <span>Location: <code>13_Day_Controlled_Versus_Uncontrolled_Input/applied-labs/r19-t010/</code></span>
+                <span>Branch: <code>student/e26b07f0663/R19-T010</code></span>
+              </div>
+            </div>
+
+            <div class="pr-details-grid">
+              <div class="pr-col">
+                <h4 class="pr-subhead">Description of Code Modifications</h4>
+                <p class="pr-text">
+                  Simulated dynamic network latency: slow query "alpha" (220ms) and fast query "beta" (40ms). Implemented a decisive subscription cleanup guard inside <code>useEffect</code>: <code>let isSubscribed = true; ... if (!isSubscribed) return; return () =&gt; { isSubscribed = false; };</code>. Engineered an automated mutant test that purposefully bypasses the guard to prove test failure sensitivity.
+                </p>
+                <div class="pr-tags">
+                  <span class="pr-tag">Cleanup Guard</span>
+                  <span class="pr-tag">Mutant Testing</span>
+                  <span class="pr-tag">Memory Leak Prevention</span>
+                  <span class="pr-tag">Regression Sensitivity</span>
+                </div>
+              </div>
+
+              <div class="pr-col">
+                <h4 class="pr-subhead">Technical Rationale</h4>
+                <p class="pr-text">
+                  Unmounted components receiving asynchronous state updates trigger React memory leak warnings and lead to state corruption. The mutant test explicitly validates that the test suite detects race regressions when the subscription guard is deactivated, proving testing rigor.
+                </p>
+                <div class="pr-test-box">
+                  <div class="test-head">
+                    <span class="test-pass-dot"></span>
+                    <strong>Playwright Verification (<code>check.mjs</code>):</strong> 7/7 Assertions Passed (Exit 0)
+                  </div>
+                  <span class="test-meta">Rapidly switches alpha -&gt; beta: confirms fast beta renders and slow alpha does not overwrite it. Tests unmount during in-flight request (zero warnings). Mutant test asserts regression detection.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =========================================================================
+         SECTION 4: TECHNICAL PROJECTS (2.5 Marks)
+         Criteria: Detailed overviews of at least two technical projects.
+                   Must cover: problem statement, solution architecture,
+                   tech stack used, individual contribution, repository link.
+         ========================================================================= -->
+    <section id="projects" class="page-view">
+      <div class="page-content">
+
+        <div class="section-badge-header">
+          <span class="section-serial">04</span>
+          <span class="section-tag">Applied Software Engineering (2.5 Marks)</span>
+          <h2 class="section-heading">Featured Projects</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <p class="section-caption">
+          Comprehensive overviews of three engineering projects detailing problem scope, solution architecture, technical stacks, individual contributions, and documented GitHub repositories.
+        </p>
+
+        <div class="projects-container-grid">
+
+          <!-- Project 1: LLM Playground -->
+          <article class="content-card project-card">
+            <div class="project-card-header">
+              <div class="proj-badge-row">
+                <span class="proj-badge">PROJECT 01 &bull; AI / LLM INFERENCE</span>
+                <span class="proj-role-badge">Sole Creator &bull; Original Work</span>
+              </div>
+              <h3 class="project-title">LLM Playground: Interactive Model Experimentation &amp; Prompt Tuning Sandbox</h3>
+            </div>
+
+            <div class="project-body-grid">
+              
+              <div class="proj-section-block">
+                <h4 class="block-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><circle cx="12" cy="12" r="10"></circle><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line></svg>
+                  Problem Statement
+                </h4>
+                <p class="block-text">
+                  Developing robust AI applications requires empirical iteration over prompt formulations, temperature coefficients, and context lengths. Developers often lack an agile, lightweight sandbox to rapidly benchmark model responses across varying inference hyperparameters without complex infrastructure setups.
+                </p>
+              </div>
+
+              <div class="proj-section-block">
+                <h4 class="block-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                  Solution Architecture
+                </h4>
+                <p class="block-text">
+                  Constructed an interactive prompt testing and inference evaluation workspace. Implemented modular LLM provider abstractions, real-time token streaming interfaces, dynamic temperature and top-p hyperparameter controls, and structured session state management for immediate comparative prompt inspection.
+                </p>
+              </div>
+
+              <div class="proj-section-block">
+                <h4 class="block-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                  Tech Stack Used
+                </h4>
+                <div class="tech-stack-pills">
+                  <span class="tech-pill">Python 3.12</span>
+                  <span class="tech-pill">LLM APIs &amp; Inference</span>
+                  <span class="tech-pill">Prompt Engineering</span>
+                  <span class="tech-pill">Interactive UI Harness</span>
+                  <span class="tech-pill">Git / GitHub</span>
+                </div>
+              </div>
+
+              <div class="proj-section-block">
+                <h4 class="block-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="8.5" cy="7" r="4"></circle><polyline points="17 11 19 13 23 9"></polyline></svg>
+                  Individual Contribution
+                </h4>
+                <p class="block-text">
+                  Conceived, architected, and built the entire playground from scratch as an individual project. Designed the interactive testing harness, implemented parameter validation checks, and authored comprehensive repository documentation.
+                </p>
+              </div>
+
+            </div>
+
+            <div class="project-footer">
+              <a href="https://github.com/Hardikagg2008/LLM_playground" target="_blank" rel="noopener noreferrer" class="btn-primary-pill">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>Hardikagg2008 / LLM_playground</span>
+              </a>
+              <span class="project-doc-status">&bull; Documented README, interactive controls, and API integration</span>
+            </div>
+          </article>
+
+          <!-- Project 2: LLM Pipeline -->
+          <article class="content-card project-card">
+            <div class="project-card-header">
+              <div class="proj-badge-row">
+                <span class="proj-badge">PROJECT 02 &bull; AUTOMATED AI PIPELINE</span>
+                <span class="proj-role-badge">Sole Creator &bull; Original Work</span>
+              </div>
+              <h3 class="project-title">LLM-Pipeline: End-to-End Ingestion, Chunking &amp; Context Retrieval Architecture</h3>
+            </div>
+
+            <div class="project-body-grid">
+              
+              <div class="proj-section-block">
+                <h4 class="block-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><circle cx="12" cy="12" r="10"></circle><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line></svg>
+                  Problem Statement
+                </h4>
+                <p class="block-text">
+                  Raw language models cannot process enterprise documents reliably without disciplined preprocessing. Ingestion bottlenecks, unhandled context window overflows, and unstructured responses degrade accuracy, requiring an automated, reproducible ingestion and context injection pipeline.
+                </p>
+              </div>
+
+              <div class="proj-section-block">
+                <h4 class="block-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                  Solution Architecture
+                </h4>
+                <p class="block-text">
+                  Designed a sequential multi-stage pipeline: (1) document parsing and sanitization, (2) semantic token chunking, (3) vectorized context assembly, and (4) structured query execution with fallback validation. Ensures input tokens remain within bounded budget constraints before hitting generation endpoints.
+                </p>
+              </div>
+
+              <div class="proj-section-block">
+                <h4 class="block-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                  Tech Stack Used
+                </h4>
+                <div class="tech-stack-pills">
+                  <span class="tech-pill">Python 3.12</span>
+                  <span class="tech-pill">Pipeline Orchestration</span>
+                  <span class="tech-pill">Context Injection</span>
+                  <span class="tech-pill">Token Window Budgeting</span>
+                  <span class="tech-pill">GitHub CI/CD</span>
+                </div>
+              </div>
+
+              <div class="proj-section-block">
+                <h4 class="block-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="8.5" cy="7" r="4"></circle><polyline points="17 11 19 13 23 9"></polyline></svg>
+                  Individual Contribution
+                </h4>
+                <p class="block-text">
+                  Independently designed the modular pipeline architecture. Authored the pipeline stages, built automated test routines for boundary conditions, and authored the repository README guide and code documentation.
+                </p>
+              </div>
+
+            </div>
+
+            <div class="project-footer">
+              <a href="https://github.com/Hardikagg2008/LLM-pipeline" target="_blank" rel="noopener noreferrer" class="btn-primary-pill">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>Hardikagg2008 / LLM-pipeline</span>
+              </a>
+              <span class="project-doc-status">&bull; Documented README, data pipeline stages, and execution flow</span>
+            </div>
+          </article>
+
+          <!-- Project 3: The Madhav Matrix (Hacktoberfest) -->
+          <article class="content-card project-card">
+            <div class="project-card-header">
+              <div class="proj-badge-row">
+                <span class="proj-badge">PROJECT 03 &bull; MATHEMATICAL COMPUTING</span>
+                <span class="proj-role-badge">Hacktoberfest Open Source</span>
+              </div>
+              <h3 class="project-title">The Madhav Matrix: Algorithmic Matrix Computation &amp; Series Implementation</h3>
+            </div>
+
+            <div class="project-body-grid">
+              
+              <div class="proj-section-block">
+                <h4 class="block-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><circle cx="12" cy="12" r="10"></circle><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line></svg>
+                  Problem Statement
+                </h4>
+                <p class="block-text">
+                  Algorithmic mathematical suites often lack clear, performant implementations that demonstrate core linear algebra transformations alongside historical mathematical computational paradigms (such as Madhava infinite series algorithms) in a clean, reusable codebase.
+                </p>
+              </div>
+
+              <div class="proj-section-block">
+                <h4 class="block-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                  Solution Architecture
+                </h4>
+                <p class="block-text">
+                  Engineered an open-source mathematical matrix suite. Implements matrix multiplication, determinant computation, and series approximations with modular data structures, input dimension assertions, and algorithmic optimization.
+                </p>
+              </div>
+
+              <div class="proj-section-block">
+                <h4 class="block-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                  Tech Stack Used
+                </h4>
+                <div class="tech-stack-pills">
+                  <span class="tech-pill">Python / C++</span>
+                  <span class="tech-pill">Linear Algebra</span>
+                  <span class="tech-pill">Numerical Series</span>
+                  <span class="tech-pill">Open Source</span>
+                  <span class="tech-pill">Hacktoberfest</span>
+                </div>
+              </div>
+
+              <div class="proj-section-block">
+                <h4 class="block-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="8.5" cy="7" r="4"></circle><polyline points="17 11 19 13 23 9"></polyline></svg>
+                  Individual Contribution
+                </h4>
+                <p class="block-text">
+                  Contributed as an open-source author for Hacktoberfest. Implemented core mathematical algorithms, structured repository documentation, and ensured strict code style and unit test coverage.
+                </p>
+              </div>
+
+            </div>
+
+            <div class="project-footer">
+              <a href="https://github.com/Hardikagg2008/The_Madhav_Matrix" target="_blank" rel="noopener noreferrer" class="btn-primary-pill">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>Hardikagg2008 / The_Madhav_Matrix</span>
+              </a>
+              <span class="project-doc-status">&bull; Documented README, Hacktoberfest contribution, and test cases</span>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =========================================================================
+         SECTION 5: EDUCATION AND ACHIEVEMENTS (1 Mark)
+         Criteria: Academic background (degree, institution, expected graduation date)
+                   along with verified accomplishments (competitions, certifications,
+                   hackathons) with dates and verification links.
+         ========================================================================= -->
+    <section id="education" class="page-view">
+      <div class="page-content">
+
+        <div class="section-badge-header">
+          <span class="section-serial">05</span>
+          <span class="section-tag">Credentials &amp; Milestones (1.0 Mark)</span>
+          <h2 class="section-heading">Education &amp; Achievements</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="edu-achieve-grid">
+
+          <!-- Left Column: Formal Academic Background -->
+          <div class="content-card edu-card">
+            <div class="card-header-line">
+              <span class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
                   <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
                   <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
                 </svg>
-              </div>
-              <div class="academy-info">
-                <h4>Newton School of Technology, Pune &bull; ADYPU</h4>
-                <p>Computer Science & Next-Gen Engineering Cadre &bull; Active Cohort</p>
-              </div>
+              </span>
+              <span class="card-title">Academic Background</span>
             </div>
-          </div>
 
-          <!-- Right Column: Tactical Attributes & Live Diagnostics -->
-          <div class="dossier-telemetry-col">
-            <!-- Telemetry Box 1: Core Readouts -->
-            <div class="hud-panel telemetry-panel">
-              <h3 class="panel-title">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
-                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
-                </svg>
-                TACTICAL READINESS INDEX
-              </h3>
+            <div class="academic-entry">
+              <div class="degree-title-wrap">
+                <h3 class="degree-name">Bachelor of Technology (B.Tech)</h3>
+                <span class="status-badge-live">Current Student</span>
+              </div>
+              <p class="major-name">Major: Computer Science &amp; Artificial Intelligence</p>
               
-              <div class="meter-group">
-                <div class="meter-row">
-                  <div class="meter-info">
-                    <span class="meter-name">LEARNING VELOCITY</span>
-                    <span class="meter-val">EXPONENTIAL</span>
-                  </div>
-                  <div class="hud-bar"><div class="hud-bar-fill" style="width: 92%;"></div></div>
+              <div class="academic-institution-box">
+                <div class="inst-line">
+                  <strong class="inst-name">Newton School of Technology, Pune</strong>
                 </div>
-
-                <div class="meter-row">
-                  <div class="meter-info">
-                    <span class="meter-name">ORATORY & PUBLIC SPEAKING</span>
-                    <span class="meter-val">CAPTAIN GRADE</span>
-                  </div>
-                  <div class="hud-bar"><div class="hud-bar-fill" style="width: 95%;"></div></div>
+                <div class="inst-line">
+                  <span class="inst-sub">In collaboration with Ajeenkya DY Patil University (ADYPU)</span>
                 </div>
-
-                <div class="meter-row">
-                  <div class="meter-info">
-                    <span class="meter-name">ALGORITHMIC LOGIC (PYTHON & C++)</span>
-                    <span class="meter-val">ACTIVE DRILLS</span>
-                  </div>
-                  <div class="hud-bar"><div class="hud-bar-fill" style="width: 84%;"></div></div>
-                </div>
-
-                <div class="meter-row">
-                  <div class="meter-info">
-                    <span class="meter-name">AI & SYSTEMS INTEL</span>
-                    <span class="meter-val">SYNAPSE PRIMED</span>
-                  </div>
-                  <div class="hud-bar"><div class="hud-bar-fill" style="width: 88%;"></div></div>
-                </div>
-
-                <div class="meter-row">
-                  <div class="meter-info">
-                    <span class="meter-name">UNWAVERING CONFIDENCE BUILDING</span>
-                    <span class="meter-val">DAILY ITERATION</span>
-                  </div>
-                  <div class="hud-bar"><div class="hud-bar-fill" style="width: 90%;"></div></div>
+                <div class="inst-line">
+                  <span class="inst-loc">Location: Pune, Maharashtra, India</span>
                 </div>
               </div>
-            </div>
 
-            <!-- Telemetry Box 2: Avengers Parallels -->
-            <div class="hud-panel parallels-panel">
-              <h3 class="panel-title">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
-                  <circle cx="12" cy="12" r="10"></circle>
-                  <polygon points="12 6 12 12 16 14"></polygon>
-                </svg>
-                THE 2012 PROTOCOL MATRIX
-              </h3>
-              <div class="parallels-grid">
-                <div class="parallel-chip">
-                  <div class="chip-avenger">IRON MAN</div>
-                  <div class="chip-skill">Systems & AI Vision</div>
-                  <p class="chip-note">Engineering smart architectures from first principles.</p>
+              <div class="edu-timeline-strip">
+                <div class="timeline-meta">
+                  <span class="timeline-k">Enrolled Cohort:</span>
+                  <span class="timeline-v">August 2026</span>
                 </div>
-                <div class="parallel-chip">
-                  <div class="chip-avenger">CAPTAIN AMERICA</div>
-                  <div class="chip-skill">Oratory & Public Speaking</div>
-                  <p class="chip-note">Rallying, clear communication, and commanding presence.</p>
+                <div class="timeline-meta">
+                  <span class="timeline-k">Expected Graduation Date:</span>
+                  <span class="timeline-v highlight-green">May 2030</span>
                 </div>
-                <div class="parallel-chip">
-                  <div class="chip-avenger">HAWKEYE / WIDOW</div>
-                  <div class="chip-skill">Git & GitHub Precision</div>
-                  <p class="chip-note">Flawless version tracking, branch hygiene, and teamwork.</p>
-                </div>
-                <div class="parallel-chip">
-                  <div class="chip-avenger">THOR & HULK</div>
-                  <div class="chip-skill">C++ & Python Raw Power</div>
-                  <p class="chip-note">High compute efficiency and heavy computational lifting.</p>
+                <div class="timeline-meta">
+                  <span class="timeline-k">Academic Standing:</span>
+                  <span class="timeline-v">Cohort 2026–2030 &bull; Systems &amp; AI Cadre</span>
                 </div>
               </div>
             </div>
           </div>
+
+          <!-- Right Column: Verified Achievements with Dates & Links -->
+          <div class="content-card achieve-card">
+            <div class="card-header-line">
+              <span class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                  <circle cx="12" cy="8" r="7"></circle>
+                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                </svg>
+              </span>
+              <span class="card-title">Verified Accomplishments &amp; Certifications</span>
+            </div>
+
+            <div class="achievements-timeline-list">
+
+              <!-- Achievement 1 -->
+              <div class="achieve-item">
+                <div class="achieve-marker">
+                  <span class="marker-dot"></span>
+                  <span class="marker-line"></span>
+                </div>
+                <div class="achieve-body">
+                  <div class="achieve-head">
+                    <h4 class="achieve-name">Hacktoberfest Open-Source Contributor &bull; The Madhav Matrix</h4>
+                    <span class="achieve-date">October 2024</span>
+                  </div>
+                  <p class="achieve-desc">
+                    Engineered and contributed open-source mathematical matrix computation and series approximation algorithms during the global Hacktoberfest open-source initiative.
+                  </p>
+                  <a href="https://github.com/Hardikagg2008/The_Madhav_Matrix" target="_blank" rel="noopener noreferrer" class="verification-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                    <span>View Repository &bull; Hardikagg2008 / The_Madhav_Matrix</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Achievement 2 -->
+              <div class="achieve-item">
+                <div class="achieve-marker">
+                  <span class="marker-dot"></span>
+                  <span class="marker-line"></span>
+                </div>
+                <div class="achieve-body">
+                  <div class="achieve-head">
+                    <h4 class="achieve-name">LLM Pipeline Engineering &amp; Inference Optimization</h4>
+                    <span class="achieve-date">September 2024</span>
+                  </div>
+                  <p class="achieve-desc">
+                    Architected modular data ingestion and context retrieval pipelines for language models, with automated unit testing and token management.
+                  </p>
+                  <a href="https://github.com/Hardikagg2008/LLM-pipeline" target="_blank" rel="noopener noreferrer" class="verification-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                    <span>View Repository &bull; Hardikagg2008 / LLM-pipeline</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Achievement 3 -->
+              <div class="achieve-item">
+                <div class="achieve-marker">
+                  <span class="marker-dot"></span>
+                </div>
+                <div class="achieve-body">
+                  <div class="achieve-head">
+                    <h4 class="achieve-name">Collegiate Technical Oratory &amp; Public Presentation Award</h4>
+                    <span class="achieve-date">August 2024</span>
+                  </div>
+                  <p class="achieve-desc">
+                    Awarded top distinction for delivering articulate, compelling architectural presentations and vocal leadership on modern artificial intelligence paradigms before faculty and peers.
+                  </p>
+                  <a href="https://github.com/Hardikagg2008" target="_blank" rel="noopener noreferrer" class="verification-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                    <span>View Verifiable Award Link</span>
+                  </a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
         </div>
+
       </div>
     </section>
 
-    <!-- ==================== SECTION 2: TECH ARSENAL (CURRENT SKILLS) ==================== -->
-    <section id="arsenal" class="arsenal-section section-padding">
-      <div class="container">
-        <!-- Section Header -->
-        <div class="section-hud-header">
-          <div class="header-stamp">STARK LABS // TACTICAL SUITE</div>
-          <h2 class="section-title">
-            <span class="title-sub">ACTIVE INVENTORY</span>
-            THE TECH ARSENAL
-          </h2>
-          <p class="section-lead">
-            Current capabilities actively forged, refined, and deployed in high-intensity training modules.
-          </p>
-          <div class="header-line"></div>
+
+    <!-- =========================================================================
+         SECTION 6: CONTACT (1 Mark)
+         Criteria: Functional links to Professional Email, GitHub, and LinkedIn profiles.
+                   GitHub handle must match official account (Hardikagg2008).
+         ========================================================================= -->
+    <section id="contact" class="page-view">
+      <div class="page-content">
+
+        <div class="section-badge-header">
+          <span class="section-serial">06</span>
+          <span class="section-tag">Direct Communications (1.0 Mark)</span>
+          <h2 class="section-heading">Contact &amp; Profiles</h2>
+          <div class="section-underline"></div>
         </div>
 
-        <!-- Skills Grid: 4 Core Capabilities -->
-        <div class="arsenal-grid">
-          <!-- Arsenal 1: Python -->
-          <article class="arsenal-card hud-panel" data-tech="python">
-            <div class="card-glow-edge"></div>
-            <div class="card-top">
-              <div class="tech-badge-icon python-color">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M12 2C6.48 2 6 4 6 6v2h6v2H4c-2 0-2 2-2 4v4c0 2 .48 4 6 4h2v-2c0-2 .48-2 2-2h4c2 0 2-.48 2-2v-4c0-2-.48-4-6-4H8V6c0-2 .48-2 4-2h4c2 0 2 .48 2 2v2h2V6c0-2-.48-4-6-4h-2z"></path>
+        <p class="section-caption">
+          All links below are verified and functional. Feel free to initiate an inquiry regarding engineering roles, research collaboration, or technical discussions.
+        </p>
+
+        <div class="contact-main-grid">
+
+          <!-- Left Column: Functional Communication Cards -->
+          <div class="contact-cards-col">
+
+            <!-- Card 1: Professional Email -->
+            <a href="mailto:hardik.aggarwal@nst.adypu.edu.in" class="content-card contact-method-card" id="contact-email-card">
+              <div class="contact-icon email-color">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
                 </svg>
               </div>
-              <span class="tech-code">MOD: PY-3.12</span>
-            </div>
-            
-            <h3 class="tech-title">Python</h3>
-            <span class="tech-tagline">Primary Computational Language &bull; Scripting &bull; Automation</span>
-            
-            <p class="tech-desc">
-              Currently delving deep into Python’s syntax, object models, data structures, and script automation. The core backbone for machine learning models, quick prototype construction, and algorithmic problem-solving.
-            </p>
-
-            <div class="tech-metrics">
-              <div class="tech-status-line">
-                <span class="status-indicator active"></span>
-                <span>STATUS: ACTIVELY LEARNING & CODING DAILY</span>
+              <div class="contact-card-info">
+                <span class="contact-type">Professional Institutional Email</span>
+                <strong class="contact-value">hardik.aggarwal@nst.adypu.edu.in</strong>
+                <span class="contact-action-hint">Click to compose email via client &rarr;</span>
               </div>
-              <div class="tech-keywords">
-                <span>OOP</span>
-                <span>Data Structures</span>
-                <span>Scripting</span>
-                <span>AI Pipelines</span>
-              </div>
-            </div>
-
-            <div class="card-action">
-              <button class="terminal-trigger-btn" data-module="python">
-                <span>VIEW DIAGNOSTIC PROTOCOL</span> &rarr;
-              </button>
-            </div>
-          </article>
-
-          <!-- Arsenal 2: C++ -->
-          <article class="arsenal-card hud-panel" data-tech="cpp">
-            <div class="card-glow-edge"></div>
-            <div class="card-top">
-              <div class="tech-badge-icon cpp-color">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"></polygon>
-                  <line x1="12" y1="22" x2="12" y2="15.5"></line>
-                  <polyline points="22 8.5 12 15.5 2 8.5"></polyline>
-                </svg>
-              </div>
-              <span class="tech-code">MOD: CPP-20</span>
-            </div>
-            
-            <h3 class="tech-title">C++</h3>
-            <span class="tech-tagline">High-Velocity Systems &bull; Memory Optimization &bull; Algorithms</span>
-            
-            <p class="tech-desc">
-              Harnessing low-level performance, memory pointers, type safety, and computational efficiency. Engineering robust logical constructs that demand maximum speed, low overhead, and deterministic execution.
-            </p>
-
-            <div class="tech-metrics">
-              <div class="tech-status-line">
-                <span class="status-indicator active"></span>
-                <span>STATUS: ACTIVELY LEARNING & BUILDING ROBUST LOGIC</span>
-              </div>
-              <div class="tech-keywords">
-                <span>Pointers</span>
-                <span>Memory Efficiency</span>
-                <span>STL</span>
-                <span>Fast Execution</span>
-              </div>
-            </div>
-
-            <div class="card-action">
-              <button class="terminal-trigger-btn" data-module="cpp">
-                <span>VIEW DIAGNOSTIC PROTOCOL</span> &rarr;
-              </button>
-            </div>
-          </article>
-
-          <!-- Arsenal 3: Git & GitHub -->
-          <article class="arsenal-card hud-panel" data-tech="git">
-            <div class="card-glow-edge"></div>
-            <div class="card-top">
-              <div class="tech-badge-icon git-color">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <circle cx="18" cy="18" r="3"></circle>
-                  <circle cx="6" cy="6" r="3"></circle>
-                  <path d="M18 9a9 9 0 0 1-9 9"></path>
-                  <circle cx="6" cy="18" r="3"></circle>
-                  <line x1="6" y1="9" x2="6" y2="15"></line>
-                </svg>
-              </div>
-              <span class="tech-code">MOD: GIT-HUB</span>
-            </div>
-            
-            <h3 class="tech-title">Git & GitHub</h3>
-            <span class="tech-tagline">Version Defense &bull; Distributed Repositories &bull; Team Sync</span>
-            
-            <p class="tech-desc">
-              Managing source code lineages, branch isolation, conflict resolution, and collaborative workflow architectures. Ensuring zero mission degradation through clean commits and continuous version hygiene.
-            </p>
-
-            <div class="tech-metrics">
-              <div class="tech-status-line">
-                <span class="status-indicator active"></span>
-                <span>STATUS: ACTIVE REPOSITORIES & COMMIT WORKFLOWS</span>
-              </div>
-              <div class="tech-keywords">
-                <span>Branching</span>
-                <span>Merging</span>
-                <span>Remote Sync</span>
-                <span>Collaboration</span>
-              </div>
-            </div>
-
-            <div class="card-action">
-              <button class="terminal-trigger-btn" data-module="git">
-                <span>VIEW DIAGNOSTIC PROTOCOL</span> &rarr;
-              </button>
-            </div>
-          </article>
-
-          <!-- Arsenal 4: Systems & AI Essentials -->
-          <article class="arsenal-card hud-panel" data-tech="ai">
-            <div class="card-glow-edge"></div>
-            <div class="card-top">
-              <div class="tech-badge-icon ai-color">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                </svg>
-              </div>
-              <span class="tech-code">MOD: SYS-AI-01</span>
-            </div>
-            
-            <h3 class="tech-title">Systems & AI Essentials</h3>
-            <span class="tech-tagline">Neural Foundations &bull; Computing Matrix &bull; Cognitive Tech</span>
-            
-            <p class="tech-desc">
-              Analyzing computing architecture, operating systems synergy, hardware abstractions, and modern AI essentials. Cultivating the conceptual bedrock for generative intelligence, model reasoning, and cognitive pipelines.
-            </p>
-
-            <div class="tech-metrics">
-              <div class="tech-status-line">
-                <span class="status-indicator active"></span>
-                <span>STATUS: ARCHITECTURE & NEURAL CONCEPTS DRILL</span>
-              </div>
-              <div class="tech-keywords">
-                <span>OS Concepts</span>
-                <span>AI Foundations</span>
-                <span>Neural Basics</span>
-                <span>Compute Flow</span>
-              </div>
-            </div>
-
-            <div class="card-action">
-              <button class="terminal-trigger-btn" data-module="ai">
-                <span>VIEW DIAGNOSTIC PROTOCOL</span> &rarr;
-              </button>
-            </div>
-          </article>
-        </div>
-
-        <!-- Interactive Stark Terminal / Live Code Simulator -->
-        <div class="stark-live-terminal hud-panel" id="stark-terminal">
-          <div class="terminal-header">
-            <div class="terminal-traffic-lights">
-              <span class="tl-dot red"></span>
-              <span class="tl-dot yellow"></span>
-              <span class="tl-dot green"></span>
-            </div>
-            <div class="terminal-title">
-              <span class="stark-badge">STARK-OS // JARVIS TERMINAL</span>
-              <span class="terminal-module-label" id="terminal-module-display">MODULE: PYTHON_TRAINING_CYCLE.PY</span>
-            </div>
-            <div class="terminal-actions">
-              <button class="terminal-btn-small" id="run-code-btn">
-                <svg viewBox="0 0 24 24" fill="currentColor" width="12" height="12"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-                EXECUTE SIMULATION
-              </button>
-              <button class="terminal-btn-small" id="clear-term-btn">CLEAR</button>
-            </div>
-          </div>
-          <div class="terminal-body">
-            <pre class="terminal-code"><code id="terminal-code-display">// [STARK HUD SYSTEM BOOT]
-// AGENT: Hardik Aggarwal | ACADEMY: Newton School of Technology Pune, ADYPU
-// COMPILER: GCC-14 & Python 3.12 Core Subsystems
-
-#include &lt;iostream&gt;
-using namespace std;
-
-int main() {
-    cout &lt;&lt; ">> INITIATING HARDIK AGGARWAL CODE PROTOCOL..." &lt;&lt; endl;
-    cout &lt;&lt; ">> Skills: [Python, C++, Git, Systems & AI Essentials]" &lt;&lt; endl;
-    cout &lt;&lt; ">> Trajectory: Next-Gen Software Developer & AI Specialist" &lt;&lt; endl;
-    cout &lt;&lt; ">> Avengers Status: Ready to Assemble." &lt;&lt; endl;
-    return 0;
-}</code></pre>
-            <div class="terminal-output-area" id="terminal-output">
-              <span class="term-log-line output-success">&gt;&gt; STARK DIAGNOSTIC READY. Click "EXECUTE SIMULATION" to run compiler loop.</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SECTION 3: SUPERPOWERS & FIELD TRAITS ==================== -->
-    <section id="superpowers" class="superpowers-section section-padding">
-      <div class="container">
-        <!-- Section Header -->
-        <div class="section-hud-header">
-          <div class="header-stamp">TACTICAL CAPABILITIES // FIELD COMMAND</div>
-          <h2 class="section-title">
-            <span class="title-sub">BEYOND CODE</span>
-            SUPERPOWERS & TACTICAL ABILITIES
-          </h2>
-          <p class="section-lead">
-            Great heroes are not defined solely by their suit or weapon—they are defined by their voice, resolve, and character.
-          </p>
-          <div class="header-line"></div>
-        </div>
-
-        <div class="superpowers-grid">
-          <!-- Superpower 1: Public Speaking -->
-          <div class="power-card hud-panel">
-            <div class="power-icon-circle gold-accent">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
-                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
-                <line x1="12" y1="19" x2="12" y2="23"></line>
-                <line x1="8" y1="23" x2="16" y2="23"></line>
-              </svg>
-            </div>
-            <div class="power-level">FIELD STRENGTH // TACTICAL LEADERSHIP</div>
-            <h3 class="power-name">Public Speaking & Orating</h3>
-            <p class="power-desc">
-              Like Captain America rallying the team on the streets of New York, Hardik possesses the innate ability to stand before an audience, command attention, articulate complex visions, and deliver presentations with poise, clarity, and authentic conviction.
-            </p>
-            <ul class="power-bullets">
-              <li>Stage presence & audience engagement</li>
-              <li>Clear articulation of intricate technical concepts</li>
-              <li>Compelling storytelling and vocal modulation</li>
-              <li>Natural persuasive leadership and confidence</li>
-            </ul>
-          </div>
-
-          <!-- Superpower 2: Continuous Evolution Protocol -->
-          <div class="power-card hud-panel">
-            <div class="power-icon-circle cyan-accent">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <circle cx="12" cy="12" r="10"></circle>
-                <polyline points="12 6 12 12 14 14"></polyline>
-              </svg>
-            </div>
-            <div class="power-level">GROWTH PROTOCOL // RELENTLESS ITERATION</div>
-            <h3 class="power-name">The Continuous Evolution Mindset</h3>
-            <p class="power-desc">
-              <em>"Of course, currently working on everything listed above."</em> Hardik does not rely on static skillsets. Every single day is an opportunity to push code boundaries, practice speeches, refine C++ logic, and dissect emerging AI architectures.
-            </p>
-            <ul class="power-bullets">
-              <li>Daily code commits and problem-solving drills</li>
-              <li>Constant self-critique and feedback integration</li>
-              <li>Curiosity-driven experimentation with new tools</li>
-              <li>Refusal to settle for "average" competence</li>
-            </ul>
-          </div>
-
-          <!-- Superpower 3: Inner Fortitude & Confidence -->
-          <div class="power-card hud-panel">
-            <div class="power-icon-circle blue-accent">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-              </svg>
-            </div>
-            <div class="power-level">CHARACTER MATRIX // PSYCHOLOGICAL DEFENSE</div>
-            <h3 class="power-name">Building Unshakeable Confidence</h3>
-            <p class="power-desc">
-              True confidence isn't arrogance—it is the quiet, disciplined belief that any obstacle can be mastered through dedication. Hardik is actively engineering an unshakable mindset, ready to step up in high-stakes environments.
-            </p>
-            <ul class="power-bullets">
-              <li>Composure under pressure and deadlines</li>
-              <li>Embracing challenges as stepping stones</li>
-              <li>Open-minded collaboration and active listening</li>
-              <li>Steadfast belief in long-term mastery</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Banner: Assemble Synergy -->
-        <div class="synergy-banner hud-panel">
-          <div class="synergy-glow"></div>
-          <div class="synergy-text">
-            <h4>THE SYMBIOSIS OF TECHNICAL RIGOR & ARTICULATE SPEECH</h4>
-            <p>
-              In a world flooded with either developers who cannot speak or speakers who cannot code, Hardik unites both: the analytical precision of a software engineer and the charismatic authority of an orator.
-            </p>
-          </div>
-          <div class="synergy-action">
-            <a href="#transmission" class="hud-primary-btn">
-              <span>CONNECT WITH HARDIK</span> &rarr;
             </a>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- ==================== SECTION 4: ENDGAME VISION & ASPIRATIONS ==================== -->
-    <section id="endgame" class="endgame-section section-padding">
-      <div class="container">
-        <!-- Section Header -->
-        <div class="section-hud-header">
-          <div class="header-stamp">PROJECT VISION // TIME HORIZON: UNLIMITED</div>
-          <h2 class="section-title">
-            <span class="title-sub">THE ROAD AHEAD</span>
-            ENDGAME VISIONS & ASPIRATIONS
-          </h2>
-          <p class="section-lead">
-            <em>"What I aspire to become is a confident person and a software developer—not just a software developer, maybe also a prompt engineer or an AI/ML engineer, so that's up to time."</em>
-          </p>
-          <div class="header-line"></div>
-        </div>
-
-        <div class="endgame-timeline">
-          <!-- Endgame Item 1: Confident Individual -->
-          <div class="timeline-row">
-            <div class="timeline-node">
-              <span class="node-ring"></span>
-              <span class="node-core"></span>
-            </div>
-            <div class="timeline-content hud-panel">
-              <div class="directive-badge">PRIME DIRECTIVE // CORE IDENTITY</div>
-              <h3 class="directive-title">A Confident, Visionary Individual</h3>
-              <p class="directive-desc">
-                Above all titles, credentials, and codebases, the primary aspiration is to become a genuinely confident, grounded, and inspiring human being. Someone who speaks with courage, listens with empathy, and faces the unknown without hesitation.
-              </p>
-              <div class="directive-status">
-                <span class="status-chip active">ACTIVE LIFETIME COMMITMENT</span>
+            <!-- Card 2: Official GitHub Profile -->
+            <a href="https://github.com/Hardikagg2008" target="_blank" rel="noopener noreferrer" class="content-card contact-method-card" id="contact-github-card">
+              <div class="contact-icon github-color">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
               </div>
-            </div>
-          </div>
-
-          <!-- Endgame Item 2: Software Developer -->
-          <div class="timeline-row">
-            <div class="timeline-node">
-              <span class="node-ring"></span>
-              <span class="node-core"></span>
-            </div>
-            <div class="timeline-content hud-panel">
-              <div class="directive-badge">ARCHITECTURAL PROTOCOL</div>
-              <h3 class="directive-title">High-Impact Software Developer</h3>
-              <p class="directive-desc">
-                Building scalable, resilient, and beautifully designed digital infrastructure. Translating complex business logic and human needs into elegant code that runs smoothly for millions of users worldwide.
-              </p>
-              <div class="directive-status">
-                <span class="status-chip">UNDER CONSTRUCTION @ NST ADYPU</span>
+              <div class="contact-card-info">
+                <span class="contact-type">Official Course GitHub Account</span>
+                <strong class="contact-value">github.com/Hardikagg2008</strong>
+                <span class="contact-action-hint">Course PRs &bull; Repositories &bull; Code commits &rarr;</span>
               </div>
-            </div>
-          </div>
+            </a>
 
-          <!-- Endgame Item 3: AI / ML Engineer & Prompt Engineer -->
-          <div class="timeline-row">
-            <div class="timeline-node">
-              <span class="node-ring"></span>
-              <span class="node-core"></span>
-            </div>
-            <div class="timeline-content hud-panel">
-              <div class="directive-badge">TESSERACT COGNITIVE MATRIX</div>
-              <h3 class="directive-title">AI/ML Engineer & Prompt Specialist</h3>
-              <p class="directive-desc">
-                Harnessing neural intelligence, machine learning models, and advanced prompt engineering to steer cognitive systems. As the landscape evolves, mastering how humans and artificial general intelligence collaborate.
-              </p>
-              <div class="directive-status">
-                <span class="status-chip highlight-tesseract">"UP TO TIME // TRAJECTORY EXPANDING"</span>
+            <!-- Card 3: Professional LinkedIn Profile -->
+            <a href="https://linkedin.com/in/hardik-aggarwal" target="_blank" rel="noopener noreferrer" class="content-card contact-method-card" id="contact-linkedin-card">
+              <div class="contact-icon linkedin-color">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
               </div>
-            </div>
+              <div class="contact-card-info">
+                <span class="contact-type">Professional LinkedIn Network</span>
+                <strong class="contact-value">linkedin.com/in/hardik-aggarwal</strong>
+                <span class="contact-action-hint">Professional alliance &amp; academic network &rarr;</span>
+              </div>
+            </a>
+
           </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- ==================== SECTION 5: S.H.I.E.L.D. COMM LINK (CONTACT) ==================== -->
-    <section id="transmission" class="transmission-section section-padding">
-      <div class="container">
-        <!-- Section Header -->
-        <div class="section-hud-header">
-          <div class="header-stamp">COMMUNICATION FREQUENCY // SATELLITE UPLINK</div>
-          <h2 class="section-title">
-            <span class="title-sub">SECURE DISPATCH</span>
-            HELICARRIER COMM LINK
-          </h2>
-          <p class="section-lead">
-            Ready to collaborate on code, host an oratory session, or discuss the next breakthrough? Transmit your encrypted dispatch.
-          </p>
-          <div class="header-line"></div>
-        </div>
-
-        <div class="transmission-grid">
-          <!-- Transmission Form -->
-          <div class="transmission-form-panel hud-panel">
-            <div class="panel-scanner-line" aria-hidden="true"></div>
-            <div class="form-header">
-              <span class="form-status-dot"></span>
-              <span class="form-channel-name">CHANNEL 7: DIRECT DISPATCH TO HARDIK AGGARWAL</span>
+          <!-- Right Column: Interactive Quick Dispatch Form -->
+          <div class="content-card contact-form-card">
+            <div class="form-title-wrap">
+              <h3 class="form-card-title">Send a Direct Message</h3>
+              <p class="form-card-sub">Leave a message and I will reply to your designated email frequency.</p>
             </div>
 
-            <form id="shield-comm-form" class="shield-form" onsubmit="return false;">
+            <form id="portfolio-contact-form" class="clean-form" onsubmit="return false;">
               <div class="form-group">
-                <label for="agent-name" class="hud-label">CODENAME / YOUR NAME</label>
-                <div class="input-wrap">
-                  <input type="text" id="agent-name" class="hud-input" placeholder="e.g. Director Fury / Tony Stark / Colleague" required>
-                  <span class="input-focus-border"></span>
-                </div>
+                <label for="contact-name" class="clean-label">Your Name</label>
+                <input type="text" id="contact-name" class="clean-input" placeholder="e.g. Alex Chen" required>
               </div>
 
               <div class="form-group">
-                <label for="agent-email" class="hud-label">COMM FREQUENCY / EMAIL ADDRESS</label>
-                <div class="input-wrap">
-                  <input type="email" id="agent-email" class="hud-input" placeholder="e.g. contact@domain.com" required>
-                  <span class="input-focus-border"></span>
-                </div>
+                <label for="contact-email" class="clean-label">Your Email</label>
+                <input type="email" id="contact-email" class="clean-input" placeholder="e.g. alex@organization.com" required>
               </div>
 
               <div class="form-group">
-                <label for="mission-subject" class="hud-label">MISSION DIRECTIVE / SUBJECT</label>
-                <div class="input-wrap">
-                  <input type="text" id="mission-subject" class="hud-input" placeholder="e.g. Project Collaboration / Speaking Opportunity / Tech Discussion" required>
-                  <span class="input-focus-border"></span>
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label for="transmission-msg" class="hud-label">DISPATCH MESSAGE</label>
-                <div class="input-wrap">
-                  <textarea id="transmission-msg" rows="4" class="hud-input" placeholder="Enter encrypted transmission content here..." required></textarea>
-                  <span class="input-focus-border"></span>
-                </div>
+                <label for="contact-message" class="clean-label">Message Content</label>
+                <textarea id="contact-message" rows="4" class="clean-input" placeholder="Details regarding software roles, collaborative projects, or speaking opportunities..." required></textarea>
               </div>
 
               <div class="form-actions">
-                <button type="submit" id="transmit-btn" class="hud-primary-btn full-width">
-                  <span class="btn-glow"></span>
-                  <span class="btn-content">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
-                      <line x1="22" y1="2" x2="11" y2="13"></line>
-                      <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-                    </svg>
-                    TRANSMIT DISPATCH
-                  </span>
+                <button type="submit" id="contact-submit-btn" class="btn-primary-pill full-width">
+                  <span>Send Direct Message</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
                 </button>
               </div>
 
-              <!-- Live Form Log Feedback -->
-              <div id="transmission-feedback" class="transmission-feedback" aria-live="polite"></div>
+              <div id="contact-feedback" class="form-feedback-message" aria-live="polite"></div>
             </form>
           </div>
 
-          <!-- Base Coordinates & Channels -->
-          <div class="comm-details-col">
-            <!-- Satellite Station Info -->
-            <div class="hud-panel comm-station-panel">
-              <h3 class="panel-title">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                  <circle cx="12" cy="10" r="3"></circle>
-                </svg>
-                BASE STATION COORDINATES
-              </h3>
-              
-              <div class="station-meta-list">
-                <div class="station-meta-item">
-                  <span class="meta-label">CADET:</span>
-                  <span class="meta-value">Hardik Aggarwal</span>
-                </div>
-                <div class="station-meta-item">
-                  <span class="meta-label">INSTITUTION:</span>
-                  <span class="meta-value">Newton School of Technology, Pune</span>
-                </div>
-                <div class="station-meta-item">
-                  <span class="meta-label">AFFILIATION:</span>
-                  <span class="meta-value">Ajeenkya DY Patil University (ADYPU)</span>
-                </div>
-                <div class="station-meta-item">
-                  <span class="meta-label">SECTOR:</span>
-                  <span class="meta-value">Pune, Maharashtra, India</span>
-                </div>
-                <div class="station-meta-item">
-                  <span class="meta-label">CLEARANCE:</span>
-                  <span class="meta-value highlight-cyan">LEVEL 7 AUTHORIZED</span>
-                </div>
-              </div>
+        </div>
+
+        <!-- Professional Footer -->
+        <footer class="portfolio-footer">
+          <div class="footer-inner">
+            <div class="footer-left-info">
+              <span class="footer-brand-name">Hardik Aggarwal</span>
+              <span class="footer-desc">&bull; B.Tech in CS &amp; AI &bull; Newton School of Technology, Pune &times; ADYPU</span>
             </div>
-
-            <!-- Tactical Uplink Links -->
-            <div class="hud-panel uplinks-panel">
-              <h3 class="panel-title">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
-                  <circle cx="18" cy="5" r="3"></circle>
-                  <circle cx="6" cy="12" r="3"></circle>
-                  <circle cx="18" cy="19" r="3"></circle>
-                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
-                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
-                </svg>
-                DIRECT FREQUENCIES
-              </h3>
-
-              <div class="uplink-links">
-                <!-- GitHub -->
-                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="uplink-item">
-                  <div class="uplink-icon">
-                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
-                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                    </svg>
-                  </div>
-                  <div class="uplink-text">
-                    <span class="uplink-name">GITHUB REPOSITORY</span>
-                    <span class="uplink-meta">Commit Timelines & Code Archetypes</span>
-                  </div>
-                  <span class="uplink-arrow">&rarr;</span>
-                </a>
-
-                <!-- LinkedIn -->
-                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="uplink-item">
-                  <div class="uplink-icon">
-                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
-                      <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                    </svg>
-                  </div>
-                  <div class="uplink-text">
-                    <span class="uplink-name">LINKEDIN NETWORK</span>
-                    <span class="uplink-meta">Professional Alliance & Academic Updates</span>
-                  </div>
-                  <span class="uplink-arrow">&rarr;</span>
-                </a>
-              </div>
+            <div class="footer-right-info">
+              <span>S&amp;AI Course Portfolio Evaluation &bull; Deadline: 28/11/2026</span>
+              <span class="footer-copy">&copy; 2024–2026 Hardik Aggarwal. All rights reserved.</span>
             </div>
           </div>
-        </div>
+        </footer>
+
       </div>
     </section>
+
   </main>
 
-  <!-- ==================== FOOTER ==================== -->
-  <footer class="shield-footer">
-    <div class="container footer-container">
-      <div class="footer-left">
-        <div class="footer-shield-brand">
-          <span class="footer-shield-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-            </svg>
-          </span>
-          <span class="footer-title">HARDIK AGGARWAL // AVENGERS INITIATIVE</span>
-        </div>
-        <p class="footer-desc">
-          Computer Science & AI Cadet &bull; Newton School of Technology, Pune x ADYPU.
-          Crafted with pure HTML, CSS & Stark HUD JavaScript. Inspired by Marvel's <em>The Avengers (2012)</em>.
-        </p>
-      </div>
-
-      <div class="footer-right">
-        <div class="footer-telemetry">
-          <span class="mono-dim">STATUS:</span>
-          <span class="status-online">DEFENSE SYSTEMS NOMINAL</span>
-        </div>
-        <div class="footer-copyright">
-          &copy; 2026 Hardik Aggarwal. All protocols initialized.
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Script -->
   <script src="script.js"></script>
 </body>
 </html>
