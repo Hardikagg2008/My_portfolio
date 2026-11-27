@@ -122,9 +122,10 @@
                     <div class="avatar-glow"></div>
                   </div>
                   <div class="window-identity">
-                    <span class="window-kicker">Developer Portfolio &amp; Dossier</span>
+                    <span class="window-kicker">Computer Science &amp; AI</span>
                     <h1 class="window-name">Hardik Aggarwal</h1>
-                    <p class="window-role">Software Developer &bull; AI/ML Cadet &bull; Orator</p>
+                    <p class="window-role">Software Developer</p>
+                    <p class="window-role-specialty">AI/ML Cadet <span aria-hidden="true">&bull;</span> Orator</p>
                     <div class="window-institution">
                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14">
                         <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
@@ -135,22 +136,66 @@
                   </div>
                 </div>
 
-                <div class="window-terminal-col">
-                  <div class="code-terminal-preview">
-                    <div class="terminal-meta-line">
-                      <span class="term-dim">Session initialized:</span>
-                      <span class="term-cyan">Developer Dossier &bull; Portfolio Workspace</span>
-                    </div>
-                    <div class="terminal-code-block">
-                      <span class="code-line"><span class="kw">const</span> <span class="var">candidate</span> = {</span>
-                      <span class="code-line indent"><span class="prop">name</span>: <span class="str">"Hardik Aggarwal"</span>,</span>
-                      <span class="code-line indent"><span class="prop">degree</span>: <span class="str">"B.Tech in CS &amp; AI (Cohort 2026–2030)"</span>,</span>
-                      <span class="code-line indent"><span class="prop">coreStack</span>: [<span class="str">"Python 3.12"</span>, <span class="str">"C++20"</span>, <span class="str">"Git"</span>, <span class="str">"AI Systems"</span>],</span>
-                      <span class="code-line indent"><span class="prop">focus</span>: [<span class="str">"LLM Pipelines"</span>, <span class="str">"Systems Software"</span>, <span class="str">"Applied AI"</span>],</span>
-                      <span class="code-line indent"><span class="prop">status</span>: <span class="str">"Ready for Software Eng &amp; AI Roles"</span></span>
-                      <span class="code-line">};</span>
-                    </div>
+                <div class="window-projects-col">
+                  <div class="constellation-heading" id="constellation-heading">
+                    <span>Selected work</span>
+                    <span>2026 <i aria-hidden="true"></i> Four projects</span>
                   </div>
+
+                  <div class="project-constellation" role="group" aria-labelledby="constellation-heading">
+                    <svg class="constellation-path" viewBox="0 0 600 360" preserveAspectRatio="none" aria-hidden="true">
+                      <path class="constellation-path-line" d="M150 88 C242 38 358 38 450 88 L450 272 C358 322 242 322 150 272 Z"></path>
+                      <circle class="constellation-path-point" cx="150" cy="88" r="4"></circle>
+                      <circle class="constellation-path-point" cx="450" cy="88" r="4"></circle>
+                      <circle class="constellation-path-point" cx="450" cy="272" r="4"></circle>
+                      <circle class="constellation-path-point" cx="150" cy="272" r="4"></circle>
+                    </svg>
+
+                    <a href="#project-llm-playground" class="constellation-project constellation-project--playground" aria-label="View LLM Playground project">
+                      <svg class="constellation-art" viewBox="0 0 64 40" fill="none" aria-hidden="true">
+                        <path d="M8 10h48M8 20h48M8 30h48" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                        <circle cx="23" cy="10" r="4" fill="var(--surface-porcelain)" stroke="currentColor" stroke-width="2"></circle>
+                        <circle cx="43" cy="20" r="4" fill="var(--surface-porcelain)" stroke="currentColor" stroke-width="2"></circle>
+                        <circle cx="31" cy="30" r="4" fill="var(--surface-porcelain)" stroke="currentColor" stroke-width="2"></circle>
+                      </svg>
+                      <span class="constellation-project-name">LLM Playground</span>
+                      <span class="constellation-project-type">Model tuning</span>
+                    </a>
+
+                    <a href="#project-llm-pipeline" class="constellation-project constellation-project--pipeline" aria-label="View LLM Pipeline project">
+                      <svg class="constellation-art" viewBox="0 0 64 40" fill="none" aria-hidden="true">
+                        <rect x="7" y="5" width="18" height="9" rx="3" stroke="currentColor" stroke-width="2"></rect>
+                        <rect x="23" y="16" width="18" height="9" rx="3" stroke="currentColor" stroke-width="2"></rect>
+                        <rect x="39" y="27" width="18" height="8" rx="3" stroke="currentColor" stroke-width="2"></rect>
+                        <path d="M25 10h8v10h-8M41 21h8v10h-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg>
+                      <span class="constellation-project-name">LLM Pipeline</span>
+                      <span class="constellation-project-type">Document flow</span>
+                    </a>
+
+                    <a href="#project-streetsignal" class="constellation-project constellation-project--streetsignal" aria-label="View StreetSignal project">
+                      <svg class="constellation-art" viewBox="0 0 64 40" fill="none" aria-hidden="true">
+                        <path d="M7 30c12 0 11-20 24-20s12 20 26 20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+                        <circle cx="8" cy="30" r="4" fill="var(--surface-porcelain)" stroke="currentColor" stroke-width="2"></circle>
+                        <circle cx="31" cy="10" r="4" fill="var(--surface-porcelain)" stroke="currentColor" stroke-width="2"></circle>
+                        <circle cx="57" cy="30" r="4" fill="var(--accent-citron)" stroke="currentColor" stroke-width="2"></circle>
+                      </svg>
+                      <span class="constellation-project-name">StreetSignal</span>
+                      <span class="constellation-project-type">Civic routing</span>
+                    </a>
+
+                    <a href="#project-perplexity" class="constellation-project constellation-project--perplexity" aria-label="View Perplexity Explorer project">
+                      <svg class="constellation-art" viewBox="0 0 64 40" fill="none" aria-hidden="true">
+                        <path d="M7 5v29h51" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+                        <path d="M10 29c9-1 10-18 19-18s9 14 17 14 7-6 12-16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+                        <circle cx="29" cy="11" r="3" fill="var(--accent-citron)"></circle>
+                      </svg>
+                      <span class="constellation-project-name">Perplexity Explorer</span>
+                      <span class="constellation-project-type">Model evaluation</span>
+                    </a>
+                  </div>
+
+                  <a class="constellation-extra-link" href="#project-bigram">Also exploring: Bigram language models <span aria-hidden="true">&rarr;</span></a>
 
                   <div class="window-actions-row">
                     <button class="btn-enter-portfolio" id="btn-open-portfolio" aria-label="Open Full Portfolio">
@@ -315,7 +360,7 @@
                 </div>
               </div>
 
-              <div class="skill-entry">
+              <div class="skill-entry" id="project-bigram">
                 <div class="skill-entry-head">
                   <div class="skill-name-wrap">
                     <span class="skill-badge-dot"></span>
@@ -971,13 +1016,16 @@
         <div class="projects-container-grid">
 
           <!-- Project 1: LLM Playground -->
-          <article class="content-card project-card">
+          <article id="project-llm-playground" class="content-card project-card">
             <div class="project-card-header">
               <div class="proj-badge-row">
                 <span class="proj-badge">PROJECT 01 &bull; AI / LLM INFERENCE &bull; 2026</span>
                 <span class="proj-role-badge">Sole Creator &bull; Original Work</span>
               </div>
               <h3 class="project-title">LLM Playground: Interactive Model Experimentation &amp; Prompt Tuning Sandbox</h3>
+              <div class="project-art project-art--playground" aria-hidden="true">
+                <svg viewBox="0 0 72 48" fill="none"><path d="M8 12h56M8 24h56M8 36h56" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path><circle cx="25" cy="12" r="5" fill="var(--surface-porcelain)" stroke="currentColor" stroke-width="2"></circle><circle cx="48" cy="24" r="5" fill="var(--surface-porcelain)" stroke="currentColor" stroke-width="2"></circle><circle cx="33" cy="36" r="5" fill="var(--surface-porcelain)" stroke="currentColor" stroke-width="2"></circle></svg>
+              </div>
             </div>
 
             <div class="project-body-grid">
@@ -1038,13 +1086,16 @@
           </article>
 
           <!-- Project 2: LLM Pipeline -->
-          <article class="content-card project-card">
+          <article id="project-llm-pipeline" class="content-card project-card">
             <div class="project-card-header">
               <div class="proj-badge-row">
                 <span class="proj-badge">PROJECT 02 &bull; AUTOMATED AI PIPELINE &bull; 2026</span>
                 <span class="proj-role-badge">Sole Creator &bull; Original Work</span>
               </div>
               <h3 class="project-title">LLM-Pipeline: End-to-End Ingestion, Chunking &amp; Context Retrieval Architecture</h3>
+              <div class="project-art project-art--pipeline" aria-hidden="true">
+                <svg viewBox="0 0 72 48" fill="none"><rect x="5" y="5" width="20" height="10" rx="3" stroke="currentColor" stroke-width="2"></rect><rect x="26" y="19" width="20" height="10" rx="3" stroke="currentColor" stroke-width="2"></rect><rect x="47" y="33" width="20" height="10" rx="3" stroke="currentColor" stroke-width="2"></rect><path d="M25 10h10v14h-9m20 0h10v14h-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              </div>
             </div>
 
             <div class="project-body-grid">
@@ -1105,13 +1156,16 @@
           </article>
 
           <!-- Project 3: The Madhav Matrix / StreetSignal -->
-          <article class="content-card project-card">
+          <article id="project-streetsignal" class="content-card project-card">
             <div class="project-card-header">
               <div class="proj-badge-row">
                 <span class="proj-badge">PROJECT 03 &bull; CIVIC TECH / AI &bull; 2026</span>
                 <span class="proj-role-badge">Team Hackathon Project</span>
               </div>
               <h3 class="project-title">The Madhav Matrix: StreetSignal</h3>
+              <div class="project-art project-art--streetsignal" aria-hidden="true">
+                <svg viewBox="0 0 72 48" fill="none"><path d="M6 37c13 0 13-27 30-27s16 27 30 27" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path><circle cx="7" cy="37" r="4" fill="var(--surface-paper)" stroke="currentColor" stroke-width="2"></circle><circle cx="36" cy="10" r="4" fill="var(--surface-paper)" stroke="currentColor" stroke-width="2"></circle><circle cx="66" cy="37" r="4" fill="var(--accent-citron)" stroke="currentColor" stroke-width="2"></circle></svg>
+              </div>
             </div>
 
             <div class="project-body-grid">
@@ -1172,13 +1226,16 @@
           </article>
 
           <!-- Project 4: Perplexity Explorer -->
-          <article class="content-card project-card">
+          <article id="project-perplexity" class="content-card project-card">
             <div class="project-card-header">
               <div class="proj-badge-row">
                 <span class="proj-badge">PROJECT 04 &bull; LANGUAGE MODEL EVALUATION &bull; 2026</span>
                 <span class="proj-role-badge">Original Work</span>
               </div>
               <h3 class="project-title">Perplexity Explorer</h3>
+              <div class="project-art project-art--perplexity" aria-hidden="true">
+                <svg viewBox="0 0 72 48" fill="none"><path d="M7 6v35h58" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path><path d="M11 36c9-1 11-23 21-23s10 18 19 18 8-8 15-21" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path><circle cx="32" cy="13" r="3.5" fill="var(--accent-citron)"></circle></svg>
+              </div>
             </div>
 
             <div class="project-body-grid">
