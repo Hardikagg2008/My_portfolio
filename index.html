@@ -541,6 +541,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Added a useToggle hook with stable callbacks and explicit state setters.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Stable callbacks prevent avoidable child re-renders.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">useToggle</span>
                   <span class="pr-tag">useCallback</span>
@@ -587,6 +588,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Implemented accessible dialog focus entry and restoration using React refs.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Focus restoration keeps keyboard navigation predictable when the dialog opens and closes.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">useLayoutEffect</span>
                   <span class="pr-tag">useRef</span>
@@ -633,6 +635,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Built a client-side router with route fallbacks and browser back/forward support.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Browser history synchronization keeps the URL and visible route aligned without full reloads.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">SPA Routing</span>
                   <span class="pr-tag">History pushState</span>
@@ -679,6 +682,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Added cancellable data fetching that prevents stale responses from overwriting current state.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Ignoring stale responses prevents older requests from replacing current data.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">useCancellableFetch</span>
                   <span class="pr-tag">Derived State</span>
@@ -725,6 +729,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Created repeatable focus tests with deterministic browser fixtures.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Deterministic fixtures reduce timing-related test failures.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">Deterministic Tests</span>
                   <span class="pr-tag">Zero Wall-Clock</span>
@@ -771,6 +776,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Extracted loading, empty, success, and error views into a reusable component.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Separate state views make each UI state easier to maintain and verify.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">StatusView</span>
                   <span class="pr-tag">State Machine</span>
@@ -817,6 +823,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Calculated totals with immutable array operations while keeping inputs unchanged.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Immutable calculations avoid side effects on shared input data.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">Immutability</span>
                   <span class="pr-tag">filter &amp; reduce</span>
@@ -863,6 +870,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Built a task board with validation, completion, and status filters.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Accessible validation lets users correct mistakes without losing task state.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">Error Recovery</span>
                   <span class="pr-tag">Accessible Form</span>
@@ -909,6 +917,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Added a reusable status badge and render checks at multiple list sizes.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Reusable status handling keeps badges consistent across different data sizes.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">StatusBadge</span>
                   <span class="pr-tag">Scale Harness</span>
@@ -955,6 +964,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Prevented stale fetch updates and added a regression test for the cleanup guard.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Cleanup prevents stale updates, and mutation testing verifies the guard works.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">Cleanup Guard</span>
                   <span class="pr-tag">Mutant Testing</span>
@@ -1188,10 +1198,10 @@
               <div class="proj-section-block">
                 <h4 class="block-title">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="8.5" cy="7" r="4"></circle><polyline points="17 11 19 13 23 9"></polyline></svg>
-                  Core Complaint Logic
+                  My Contribution
                 </h4>
                 <p class="block-text">
-                  The Python logic cleans complaint text, suggests departments with keyword matching, and groups similar reports using TF-IDF and cosine similarity.
+                  Handled project version control and backend complaint logic, including keyword-based department routing and TF-IDF/cosine-similarity duplicate grouping.
                 </p>
               </div>
 
@@ -1406,16 +1416,12 @@
                 </div>
                 <div class="achieve-body">
                   <div class="achieve-head">
-                    <h4 class="achieve-name">Collegiate Technical Oratory &amp; Public Presentation Award</h4>
-                    <span class="achieve-date">August 2024</span>
+                    <h4 class="achieve-name">Orators Club Member</h4>
+                    <span class="achieve-date">November 2026</span>
                   </div>
                   <p class="achieve-desc">
-                    Awarded top distinction for delivering articulate, compelling architectural presentations and vocal leadership on modern artificial intelligence paradigms before faculty and peers.
+                    Recently joined the Orators Club to develop public-speaking and presentation skills.
                   </p>
-                  <a href="https://github.com/Hardikagg2008" target="_blank" rel="noopener noreferrer" class="verification-link">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
-                    <span>View Verifiable Award Link</span>
-                  </a>
                 </div>
               </div>
 
