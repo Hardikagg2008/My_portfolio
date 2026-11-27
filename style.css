@@ -2499,3 +2499,21 @@ h1, h2, h3, h4, h5, h6 { line-height: 1.4; word-spacing: 0.08em; }
 }
 .skills-category-grid .skill-entry:hover { background: linear-gradient(145deg, rgba(68, 64, 61, 0.94), rgba(45, 43, 41, 0.94)); border-color: rgba(221, 208, 200, 0.26); }
 .skills-category-grid .skill-level { border-color: rgba(221, 208, 200, 0.2); color: #d3bfb3; }
+
+/* Keep the last legacy accents in the beige and charcoal palette. */
+.badge-count {
+  background: rgba(221, 208, 200, 0.13);
+  border: 1px solid rgba(221, 208, 200, 0.2);
+  color: var(--text-main);
+}
+.about-kicker-dot { box-shadow: 0 0 12px rgba(221, 208, 200, 0.38); }
+.btn-enter-portfolio:hover, .btn-primary-pill:hover { box-shadow: 0 8px 22px rgba(221, 208, 200, 0.18); }
+.task-id-badge {
+  background: rgba(221, 208, 200, 0.11);
+  color: var(--text-main);
+  border-color: rgba(221, 208, 200, 0.27);
+}
+.marker-dot { box-shadow: 0 0 8px rgba(221, 208, 200, 0.38); }
+.marker-line { background: rgba(221, 208, 200, 0.2); }
+.contact-method-card:hover { border-color: var(--border-medium); }
+.clean-input:focus { box-shadow: 0 0 0 3px rgba(221, 208, 200, 0.15); }
