@@ -217,46 +217,32 @@
         </div>
 
         <div class="about-grid">
-          
-          <!-- Primary Compliant 3-5 Sentence Overview Card -->
-          <div class="content-card primary-bio-card">
-            <div class="card-header-line">
-              <span class="card-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
-                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-                  <circle cx="12" cy="7" r="4"></circle>
-                </svg>
-              </span>
-              <span class="card-title">Professional Background &amp; Objectives</span>
-            </div>
-
-            <div class="bio-text-wrap">
-              <!-- Compliant 4-Sentence Academic Statement -->
-              <p class="bio-lead-paragraph">
-                I am an undergraduate student pursuing a <strong>Bachelor of Technology (B.Tech) in Computer Science &amp; Artificial Intelligence (Cohort 2026–2030)</strong> at <strong>Newton School of Technology, Pune</strong>, in academic partnership with <strong>Ajeenkya DY Patil University (ADYPU)</strong>. My technical focus centers on <strong>low-level systems architecture</strong>, high-performance algorithm engineering in <strong>C++</strong>, script automation and LLM pipeline engineering in <strong>Python 3.12</strong>, and exploring foundational <strong>Artificial Intelligence and Machine Learning architectures</strong>. Blending rigorous analytical problem-solving with confident oratory and team communication skills, I approach software engineering with a discipline of continuous code iteration and test-driven development. My primary professional objective is to secure <strong>Software Engineering and AI/ML Internship roles</strong> where I can construct scalable, performant infrastructure and solve mission-critical computational challenges.
-              </p>
-            </div>
-
-            <div class="bio-highlights-row">
-              <div class="highlight-chip">
-                <span class="chip-k">Degree Program</span>
-                <span class="chip-v">B.Tech in CS &amp; AI</span>
-              </div>
-              <div class="highlight-chip">
-                <span class="chip-k">Academic Cohort</span>
-                <span class="chip-v">Cohort 2026–2030</span>
-              </div>
-              <div class="highlight-chip">
-                <span class="chip-k">Core Focus</span>
-                <span class="chip-v">LLMs, Systems, Python, C++</span>
-              </div>
-              <div class="highlight-chip">
-                <span class="chip-k">Target Roles</span>
-                <span class="chip-v">Software Eng &amp; AI Intern</span>
-              </div>
-            </div>
+          <div class="about-main">
+            <div class="about-kicker"><span class="about-kicker-dot"></span>Computer Science &amp; AI Undergraduate</div>
+            <h3 class="about-statement">Building a foundation in software and AI.</h3>
+            <p class="bio-lead-paragraph">
+              I’m studying Computer Science and Artificial Intelligence at Newton School of Technology, Pune, in academic partnership with Ajeenkya DY Patil University. I’m developing my skills in C++, Python, AI/ML, and systems fundamentals through hands-on projects. I value clear problem solving, collaboration, and testing my work as I build. I’m seeking software engineering or AI/ML internship opportunities where I can contribute to useful, dependable products.
+            </p>
           </div>
 
+          <div class="about-facts" aria-label="About Hardik">
+            <div class="about-fact">
+              <span class="about-fact-label">Degree</span>
+              <span class="about-fact-value">B.Tech, Computer Science &amp; AI</span>
+            </div>
+            <div class="about-fact">
+              <span class="about-fact-label">Cohort</span>
+              <span class="about-fact-value">2026–2030</span>
+            </div>
+            <div class="about-fact">
+              <span class="about-fact-label">Current Focus</span>
+              <span class="about-fact-value">LLMs, systems, Python, and C++</span>
+            </div>
+            <div class="about-fact">
+              <span class="about-fact-label">Looking For</span>
+              <span class="about-fact-value">Software engineering and AI/ML internships</span>
+            </div>
+          </div>
         </div>
 
       </div>
@@ -339,9 +325,14 @@
                 </div>
                 <p class="skill-desc">Handwrote the core bigram-model logic to estimate next-token probabilities from neighboring token pairs, then presented it in an interactive demo.</p>
                 <div class="skill-link-row">
-                  <span class="proof-label">Live Demo:</span>
+                  <span class="proof-label">Demo:</span>
                   <a href="https://bigram-kappa.vercel.app" target="_blank" rel="noopener noreferrer" class="code-proof-link">
                     <span>bigram-kappa.vercel.app</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                  <span class="proof-label">Repo:</span>
+                  <a href="https://github.com/Hardikagg2008/bigram" target="_blank" rel="noopener noreferrer" class="code-proof-link">
+                    <span>Hardikagg2008 / bigram</span>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
                   </a>
                 </div>
@@ -505,7 +496,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Added a useToggle hook with stable callbacks and explicit state setters.</p>
-                <p class="pr-text pr-rationale"><strong>Why:</strong> Stable callbacks prevent avoidable child re-renders.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Stable setter references work with memoized consumers, while explicit setters keep the hook useful for both toggles and forced values.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">useToggle</span>
                   <span class="pr-tag">useCallback</span>
@@ -552,7 +543,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Implemented accessible dialog focus entry and restoration using React refs.</p>
-                <p class="pr-text pr-rationale"><strong>Why:</strong> Focus restoration keeps keyboard navigation predictable when the dialog opens and closes.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Keeping the trigger in a ref lets the dialog restore focus on close without an extra render, preserving a predictable keyboard path.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">useLayoutEffect</span>
                   <span class="pr-tag">useRef</span>
@@ -599,7 +590,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Built a client-side router with route fallbacks and browser back/forward support.</p>
-                <p class="pr-text pr-rationale"><strong>Why:</strong> Browser history synchronization keeps the URL and visible route aligned without full reloads.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Syncing route state with the URL and <code>popstate</code> keeps direct links and back/forward navigation on the same view.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">SPA Routing</span>
                   <span class="pr-tag">History pushState</span>
@@ -646,7 +637,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Added cancellable data fetching that prevents stale responses from overwriting current state.</p>
-                <p class="pr-text pr-rationale"><strong>Why:</strong> Ignoring stale responses prevents older requests from replacing current data.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Marking obsolete requests inactive prevents slow responses from replacing newer results or updating state after cleanup.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">useCancellableFetch</span>
                   <span class="pr-tag">Derived State</span>
@@ -693,7 +684,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Created repeatable focus tests with deterministic browser fixtures.</p>
-                <p class="pr-text pr-rationale"><strong>Why:</strong> Deterministic fixtures reduce timing-related test failures.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Fixed fixtures remove wall-clock timing from the focus checks, so repeated runs expose behavior changes instead of flaky setup.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">Deterministic Tests</span>
                   <span class="pr-tag">Zero Wall-Clock</span>
@@ -740,7 +731,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Extracted loading, empty, success, and error views into a reusable component.</p>
-                <p class="pr-text pr-rationale"><strong>Why:</strong> Separate state views make each UI state easier to maintain and verify.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Mapping each fetch state to one view prevents loading, empty, error, and success messages from appearing in conflicting combinations.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">StatusView</span>
                   <span class="pr-tag">State Machine</span>
@@ -787,7 +778,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Calculated totals with immutable array operations while keeping inputs unchanged.</p>
-                <p class="pr-text pr-rationale"><strong>Why:</strong> Immutable calculations avoid side effects on shared input data.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Deriving totals from a copy keeps caller-owned rows unchanged, making repeated calculations safe and predictable.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">Immutability</span>
                   <span class="pr-tag">filter &amp; reduce</span>
@@ -834,7 +825,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Built a task board with validation, completion, and status filters.</p>
-                <p class="pr-text pr-rationale"><strong>Why:</strong> Accessible validation lets users correct mistakes without losing task state.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Rejecting invalid tasks before the state update preserves the board’s data rules and leaves the form recoverable after an error.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">Error Recovery</span>
                   <span class="pr-tag">Accessible Form</span>
@@ -881,7 +872,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Added a reusable status badge and render checks at multiple list sizes.</p>
-                <p class="pr-text pr-rationale"><strong>Why:</strong> Reusable status handling keeps badges consistent across different data sizes.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> One badge component centralizes status labels and fallback behavior, preventing visual or semantic drift between list items.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">StatusBadge</span>
                   <span class="pr-tag">Scale Harness</span>
@@ -928,7 +919,7 @@
               <div class="pr-col">
                 <h4 class="pr-subhead">Summary</h4>
                 <p class="pr-text">Prevented stale fetch updates and added a regression test for the cleanup guard.</p>
-                <p class="pr-text pr-rationale"><strong>Why:</strong> Cleanup prevents stale updates, and mutation testing verifies the guard works.</p>
+                <p class="pr-text pr-rationale"><strong>Why:</strong> Effect cleanup detaches obsolete requests before the next subscription; the mutation check proves the regression test catches missing cleanup.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">Cleanup Guard</span>
                   <span class="pr-tag">Mutant Testing</span>

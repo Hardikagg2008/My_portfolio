@@ -840,53 +840,76 @@ button {
 
 /* -------------------- 9. SECTION 1: ABOUT ME STYLES -------------------- */
 .about-grid {
-  display: block;
-  max-width: 1020px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(230px, 0.75fr);
+  align-items: center;
+  gap: clamp(2.5rem, 6vw, 5.5rem);
+  max-width: 1100px;
   margin: 0 auto;
 }
 
-.primary-bio-card .bio-lead-paragraph {
-  font-size: 1.05rem;
-  line-height: 1.75;
+.about-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.about-kicker-dot {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border-radius: 50%;
+  background: var(--accent-cyan);
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.55);
+}
+
+.about-statement {
+  max-width: 18ch;
+  margin: 1.3rem 0 1.45rem;
   color: var(--text-main);
+  font-size: clamp(2.15rem, 4vw, 3.5rem);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: 1.12;
 }
 
-.primary-bio-card .bio-lead-paragraph strong {
-  color: #ffffff;
-  font-weight: 600;
+.bio-lead-paragraph {
+  max-width: 65ch;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.9;
 }
 
-.bio-highlights-row {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 0.85rem;
-  margin-top: 1.75rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--border-subtle);
+.about-facts {
+  border-top: 1px solid var(--border-medium);
 }
 
-.highlight-chip {
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid var(--border-subtle);
-  border-radius: 8px;
-  padding: 0.75rem 1rem;
+.about-fact {
   display: flex;
   flex-direction: column;
+  gap: 0.3rem;
+  padding: 1.05rem 0;
+  border-bottom: 1px solid var(--border-subtle);
 }
 
-.chip-k {
-  font-size: 0.72rem;
-  font-family: var(--font-mono);
+.about-fact-label {
   color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  letter-spacing: 0.5px;
 }
 
-.chip-v {
-  font-size: 0.92rem;
-  font-weight: 600;
+.about-fact-value {
   color: var(--text-main);
-  margin-top: 0.2rem;
+  font-size: 0.94rem;
+  font-weight: 600;
+  line-height: 1.55;
 }
 
 /* -------------------- 10. SECTION 2: SKILLS STYLES -------------------- */
@@ -2002,10 +2025,6 @@ button {
     gap: 1rem;
   }
 
-  .bio-highlights-row {
-    grid-template-columns: 1fr;
-  }
-
   .footer-inner {
     flex-direction: column;
     align-items: flex-start;
@@ -2336,8 +2355,9 @@ html { scroll-padding-top: 88px; }
   gap: .3rem;
   margin: 0;
 }
-.skills-category-grid .skill-name-wrap { align-items: flex-start; }
-.skills-category-grid .skill-name { font-size: .92rem; line-height: 1.45; }
+.skills-category-grid .skill-name-wrap { align-items: center; }
+.skills-category-grid .skill-badge-dot { flex: 0 0 6px; align-self: center; }
+.skills-category-grid .skill-name { display: inline-block; font-size: .92rem; line-height: 1.45; }
 .skills-category-grid .skill-level { padding: 0; border: 0; font-size: .64rem; color: #aebeff; }
 .skills-category-grid .skill-desc { margin: 0; line-height: 1.65; }
 .skills-category-grid .skill-link-row {
@@ -2356,7 +2376,9 @@ html { scroll-padding-top: 88px; }
 .secondary-education-box { margin-top: 1.25rem; border-top: 1px solid var(--border-subtle); }
 
 /* Give section titles and nested headings room to breathe. */
-h1, h2, h3, h4, h5, h6 { line-height: 1.4; }
+h1, h2, h3, h4, h5, h6 { line-height: 1.4; word-spacing: 0.08em; }
+.card-title, .skill-cat-title, .project-title, .proj-section-block .block-title,
+.pr-title, .pr-subhead, .achieve-name, .form-card-title, .about-statement { word-spacing: 0.08em; }
 .section-badge-header { margin-bottom: 3.1rem; }
 .section-heading { margin-top: 0.7rem; line-height: 1.25; }
 .section-underline { margin-top: 0.9rem; }
@@ -2365,7 +2387,15 @@ h1, h2, h3, h4, h5, h6 { line-height: 1.4; }
 .card-title, .form-card-title { line-height: 1.45; }
 .skills-category-grid .skill-category-top { margin: 1.7rem 0 1rem; padding-bottom: 0.9rem; }
 .skills-category-grid .skill-cat-title { line-height: 1.45; }
-.proj-badge-row { margin-bottom: 1rem; }
+.proj-badge-row {
+  align-items: flex-start;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 0.5rem 0.85rem;
+  margin-bottom: 1rem;
+}
+.proj-badge, .proj-role-badge { flex: 0 0 auto; line-height: 1.5; white-space: normal; }
+.proj-badge { max-width: 100%; overflow-wrap: anywhere; }
 .project-title { margin-top: 0.35rem; margin-bottom: 1.6rem; line-height: 1.4; }
 .project-body-grid { gap: 1.6rem; }
 .proj-section-block .block-title { margin-bottom: 0.75rem; line-height: 1.45; }
@@ -2384,4 +2414,15 @@ h1, h2, h3, h4, h5, h6 { line-height: 1.4; }
   .section-badge-header { margin-bottom: 2.35rem; }
   .card-header-line { margin-bottom: 1.3rem; }
   .project-body-grid, .pr-details-grid, .achievements-timeline-list { gap: 1.25rem; }
+}
+
+@media (max-width: 900px) {
+  .about-grid { grid-template-columns: minmax(0, 1fr); gap: 2.25rem; }
+  .about-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2rem; }
+}
+
+@media (max-width: 620px) {
+  .about-grid { gap: 1.8rem; }
+  .about-facts { grid-template-columns: minmax(0, 1fr); }
+  .about-statement { font-size: clamp(2rem, 9vw, 2.7rem); }
 }
