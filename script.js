@@ -13,7 +13,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initGatewayWindow();
   initPagePagerObserver();
   initSmoothPagingNav();
-  initKeyboardPaging();
   initContactForm();
   initMobileNav();
 });
@@ -98,7 +97,7 @@ function initPagePagerObserver() {
   if (!sections.length) return;
 
   const observerOptions = {
-    root: (window.innerWidth > 768) ? pagesContainer : null,
+    root: null,
     rootMargin: '0px',
     threshold: 0.45 // Activate when 45% of section is visible
   };
@@ -148,21 +147,10 @@ function scrollToSection(sectionId) {
   const container = document.getElementById('pages-container');
   if (!target) return;
 
-  if (window.innerWidth > 768 && container) {
-    const containerTop = container.getBoundingClientRect().top;
-    const targetTop = target.getBoundingClientRect().top;
-    const scrollPos = container.scrollTop + (targetTop - containerTop);
-
-    container.scrollTo({
-      top: scrollPos,
-      behavior: 'smooth'
-    });
-  } else {
-    target.scrollIntoView({
-      behavior: 'smooth',
-      block: 'start'
-    });
-  }
+  target.scrollIntoView({
+    behavior: 'smooth',
+    block: 'start'
+  });
 
   // Close mobile nav drawer if open
   const navMenu = document.getElementById('nav-menu');
