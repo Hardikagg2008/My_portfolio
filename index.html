@@ -59,7 +59,7 @@
         </a>
 
         <!-- Mobile Menu Toggle Button -->
-        <button id="mobile-nav-toggle" class="mobile-toggle-btn" aria-label="Toggle Navigation">
+        <button id="mobile-nav-toggle" class="mobile-toggle-btn" aria-label="Open navigation menu" aria-controls="nav-menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -195,7 +195,6 @@
                     </a>
                   </div>
 
-                  <a class="constellation-extra-link" href="#project-bigram">Also exploring: Bigram language models <span aria-hidden="true">&rarr;</span></a>
 
                   <div class="window-actions-row">
                     <button class="btn-enter-portfolio" id="btn-open-portfolio" aria-label="Open Full Portfolio">
@@ -247,7 +246,7 @@
 
 
     <!-- =========================================================================
-         SECTION 1: ABOUT ME (1 Mark)
+         SECTION 1: ABOUT ME
          Criteria: 3–5 sentences detailing degree program, academic year, 
                    technical focus, and professional objectives.
          ========================================================================= -->
@@ -295,7 +294,7 @@
 
 
     <!-- =========================================================================
-         SECTION 2: TECHNICAL SKILLS (1.5 Marks)
+         SECTION 2: TECHNICAL SKILLS
          Criteria: Categorized technical skills, each linking directly to 
                    relevant project code or pull requests demonstrating applied experience.
          ========================================================================= -->
@@ -304,14 +303,27 @@
 
         <div class="section-badge-header">
           <span class="section-serial">02</span>
-          <span class="section-tag">Applied Competencies (1.5 Marks)</span>
+          <span class="section-tag">Skills &amp; Tools</span>
           <h2 class="section-heading">Technical Skills</h2>
           <div class="section-underline"></div>
         </div>
 
         <p class="section-caption">
-          A clear list of applied skills linked to project work, with tools in progress shown separately.
+          Project skills, programming languages, developer tools, and technologies currently being learned.
         </p>
+
+        <section class="skill-foundations" aria-labelledby="foundation-skills-title">
+          <div class="foundation-heading">
+            <span class="foundation-kicker">Languages &amp; tools</span>
+            <h3 id="foundation-skills-title" class="skill-cat-title">Programming &amp; Developer Tools</h3>
+          </div>
+          <ul class="foundation-skill-list" aria-label="Programming languages and developer tools">
+            <li><span class="skill-badge-dot" aria-hidden="true"></span>Python</li>
+            <li><span class="skill-badge-dot" aria-hidden="true"></span>C++</li>
+            <li><span class="skill-badge-dot" aria-hidden="true"></span>Git <span class="foundation-skill-detail">Version control</span></li>
+            <li><span class="skill-badge-dot" aria-hidden="true"></span>GitHub</li>
+          </ul>
+        </section>
 
         <div class="skills-category-grid">
 
@@ -443,7 +455,7 @@
 
 
     <!-- =========================================================================
-         SECTION 3: S&AI OPEN-SOURCE CONTRIBUTIONS (3 Marks - Highest Weight)
+         SECTION 3: S&AI OPEN-SOURCE CONTRIBUTIONS
          Criteria: Name of S&AI-Projects repository alongside direct hyperlinks
                    to all submitted PRs. Each entry gives a brief summary and
                    verification details.
@@ -453,7 +465,7 @@
 
         <div class="section-badge-header">
           <span class="section-serial">03</span>
-          <span class="section-tag">Core Evaluated Coursework (3.0 Marks)</span>
+          <span class="section-tag">Verified Pull Requests</span>
           <h2 class="section-heading">S&amp;AI Open-Source Contributions</h2>
           <div class="section-underline"></div>
         </div>
@@ -994,7 +1006,7 @@
 
 
     <!-- =========================================================================
-         SECTION 4: TECHNICAL PROJECTS (2.5 Marks)
+         SECTION 4: TECHNICAL PROJECTS
          Criteria: Detailed overviews of at least two technical projects.
                    Must cover: problem statement, solution architecture,
                    tech stack used, individual contribution, repository link.
@@ -1004,7 +1016,7 @@
 
         <div class="section-badge-header">
           <span class="section-serial">04</span>
-          <span class="section-tag">Applied Software Engineering (2.5 Marks)</span>
+          <span class="section-tag">Selected Engineering Work</span>
           <h2 class="section-heading">Featured Projects</h2>
           <div class="section-underline"></div>
         </div>
@@ -1301,18 +1313,15 @@
 
 
     <!-- =========================================================================
-         SECTION 5: EDUCATION AND ACHIEVEMENTS (1 Mark)
-         Criteria: Academic background (degree, institution, expected graduation date)
-                   along with verified accomplishments (competitions, certifications,
-                   hackathons) with dates and verification links.
+         SECTION 5: EDUCATION AND ACTIVITIES
          ========================================================================= -->
     <section id="education" class="page-view">
       <div class="page-content">
 
         <div class="section-badge-header">
           <span class="section-serial">05</span>
-          <span class="section-tag">Credentials &amp; Milestones (1.0 Mark)</span>
-          <h2 class="section-heading">Education &amp; Achievements</h2>
+          <span class="section-tag">Academic Background</span>
+          <h2 class="section-heading">Education &amp; Activities</h2>
           <div class="section-underline"></div>
         </div>
 
@@ -1378,21 +1387,21 @@
             </div>
           </div>
 
-          <!-- Right Column: Achievements and Activities -->
+          <!-- Right Column: Projects and Activities -->
           <div class="content-card achieve-card">
             <div class="card-header-line">
               <span class="card-icon">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
-                  <circle cx="12" cy="8" r="7"></circle>
-                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                  <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                  <path d="M8 10h8M8 14h5"></path>
                 </svg>
               </span>
-              <span class="card-title">Achievements &amp; Activities</span>
+              <span class="card-title">Projects &amp; Activities</span>
             </div>
 
             <div class="achievements-timeline-list">
 
-              <h3 class="activities-heading">Projects &amp; Achievements</h3>
+              <h3 class="activities-heading">Projects</h3>
 
               <!-- Achievement 1 -->
               <div class="achieve-item">
@@ -1463,7 +1472,7 @@
 
 
     <!-- =========================================================================
-         SECTION 6: CONTACT (1 Mark)
+         SECTION 6: CONTACT
          Criteria: Functional links to Professional Email, GitHub, and LinkedIn profiles.
                    GitHub handle must match official account (Hardikagg2008).
          ========================================================================= -->
@@ -1472,7 +1481,7 @@
 
         <div class="section-badge-header">
           <span class="section-serial">06</span>
-          <span class="section-tag">Direct Communications (1.0 Mark)</span>
+          <span class="section-tag">Get in Touch</span>
           <h2 class="section-heading">Contact &amp; Profiles</h2>
           <div class="section-underline"></div>
         </div>

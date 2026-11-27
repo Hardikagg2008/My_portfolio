@@ -1586,7 +1586,7 @@ button {
 .degree-name {
   font-size: 1.25rem;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--text-main);
 }
 
 .status-badge-live {
@@ -2537,8 +2537,8 @@ h1, h2, h3, h4, h5, h6 { line-height: 1.4; word-spacing: 0.08em; }
   --border-focus: rgba(116, 135, 122, 0.68);
   --text-main: #191C1A;
   --text-secondary: #4C544E;
-  --text-muted: #707A72;
-  --text-dim: #8C958E;
+  --text-muted: #626C64;
+  --text-dim: #626C64;
   --accent-indigo: #74877A;
   --accent-indigo-hover: #5E7365;
   --accent-cyan: #526B5C;
@@ -2627,6 +2627,64 @@ body.portfolio-body { line-height: 1.72; }
 .section-underline { background: linear-gradient(90deg, var(--accent-sage), var(--accent-citron)); }
 .section-caption, .block-text, .pr-text, .skill-desc, .bio-lead-paragraph { color: var(--text-secondary); }
 .section-caption { max-width: 70ch; }
+
+.skill-foundations {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.9fr) minmax(0, 1.6fr);
+  align-items: center;
+  gap: 1.25rem 2rem;
+  margin: 2rem 0 1.7rem;
+  padding: 1.2rem 1.35rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 18px;
+  background: linear-gradient(115deg, rgba(252, 253, 249, 0.9), rgba(236, 239, 233, 0.78));
+}
+.foundation-kicker {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.foundation-heading .skill-cat-title {
+  margin: 0.2rem 0 0;
+  color: var(--text-main);
+  font-size: 1.02rem;
+  line-height: 1.4;
+}
+.foundation-skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.55rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.foundation-skill-list li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.52rem;
+  padding: 0.52rem 0.78rem;
+  border: 1px solid rgba(25, 28, 26, 0.1);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.76);
+  color: var(--text-main);
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.foundation-skill-list .skill-badge-dot {
+  width: 6px;
+  height: 6px;
+  flex: 0 0 6px;
+  margin: 0;
+}
+.foundation-skill-detail {
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 500;
+}
 
 /* Hero identity and the project constellation */
 .gateway-page {
@@ -2846,6 +2904,8 @@ body.portfolio-body { line-height: 1.72; }
 }
 .skills-category-grid .skill-name { color: var(--text-main); }
 .skills-category-grid .skill-level { color: var(--accent-cyan); }
+.term-dim,
+.window-footer-strip .stat-label { color: #AAB4AC; }
 .skill-badge-dot { background: var(--accent-sage); box-shadow: 0 0 0 4px rgba(116, 135, 122, 0.1); }
 .code-proof-link {
   color: var(--accent-cyan);
@@ -2853,6 +2913,15 @@ body.portfolio-body { line-height: 1.72; }
   border-color: rgba(116, 135, 122, 0.18);
 }
 .code-proof-link:hover { background: rgba(116, 135, 122, 0.14); border-color: var(--accent-sage); }
+
+@media (max-width: 760px) {
+  .skill-foundations {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    padding: 1.1rem;
+  }
+  .foundation-skill-list { justify-content: flex-start; }
+}
 
 .pr-cards-list { gap: 1rem; }
 .pr-card {

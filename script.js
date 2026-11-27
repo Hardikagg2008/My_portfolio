@@ -154,6 +154,11 @@ function scrollToSection(sectionId) {
   const navMenu = document.getElementById('nav-menu');
   if (navMenu && navMenu.classList.contains('open')) {
     navMenu.classList.remove('open');
+    const toggleBtn = document.getElementById('mobile-nav-toggle');
+    if (toggleBtn) {
+      toggleBtn.setAttribute('aria-expanded', 'false');
+      toggleBtn.setAttribute('aria-label', 'Open navigation menu');
+    }
   }
 }
 
@@ -264,14 +269,27 @@ function initMobileNav() {
 
   if (!toggleBtn || !navMenu) return;
 
+  const setMenuOpen = (isOpen) => {
+    navMenu.classList.toggle('open', isOpen);
+    toggleBtn.setAttribute('aria-expanded', String(isOpen));
+    toggleBtn.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+  };
+
   toggleBtn.addEventListener('click', () => {
-    navMenu.classList.toggle('open');
+    setMenuOpen(!navMenu.classList.contains('open'));
   });
 
   // Close when clicking outside on mobile
   document.addEventListener('click', (e) => {
     if (!toggleBtn.contains(e.target) && !navMenu.contains(e.target) && navMenu.classList.contains('open')) {
-      navMenu.classList.remove('open');
+      setMenuOpen(false);
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && navMenu.classList.contains('open')) {
+      setMenuOpen(false);
+      toggleBtn.focus();
     }
   });
 }
