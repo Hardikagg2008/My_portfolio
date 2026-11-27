@@ -2986,3 +2986,7 @@ body.portfolio-body { line-height: 1.72; }
   .constellation-path-line { animation: none; }
   .constellation-project, .content-card { transition: none; }
 }
+
+/* The fixed header offset belongs to scroll-padding; avoid adding it twice. */
+.page-view, .page-view.contributions-view { scroll-margin-top: 0; }
+.project-card[id], #project-bigram { scroll-margin-top: 0; }
