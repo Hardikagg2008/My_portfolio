@@ -2219,48 +2219,55 @@ body.portfolio-body {
   .gateway-content::before { right: -45%; top: 20%; }
 }
 
-/* Side navigation: readable labels, clear spacing, and no numeric prefixes */
+/* Restore the original dot-only side pager; section names appear on hover. */
 html { scroll-padding-top: 88px; }
 .side-pager {
-  right: clamp(1rem, 2.4vw, 2.5rem);
+  right: 1.5rem;
   top: 50%;
   transform: translateY(-50%);
-  padding: .8rem .7rem;
-  background: rgba(10, 11, 14, .78);
-  border: 1px solid rgba(225, 231, 239, .1);
-  border-radius: 4px;
-  backdrop-filter: blur(14px);
-}
-.pager-track { gap: .3rem; align-items: stretch; }
-.pager-dot {
-  position: static;
-  gap: .75rem;
-  min-height: 38px;
-  padding: .45rem .55rem;
-  border-radius: 3px;
-  transition: background-color .2s ease, color .2s ease;
-}
-.dot-inner { flex: 0 0 7px; width: 7px; height: 7px; }
-.dot-label {
-  position: static;
-  display: block;
-  opacity: 1;
-  transform: none;
   padding: 0;
-  background: none;
+  background: transparent;
   border: 0;
   border-radius: 0;
-  color: #9298a2;
-  font-family: var(--font-sans);
-  font-size: .76rem;
-  letter-spacing: .01em;
-  transition: color .2s ease;
+  backdrop-filter: none;
 }
-.pager-dot:hover { background: rgba(255,255,255,.055); }
-.pager-dot:hover .dot-inner { transform: scale(1.15); }
-.pager-dot:hover .dot-label, .pager-dot.active .dot-label { color: #f0f2f7; }
-.pager-dot.active .dot-inner { width: 7px; height: 7px; box-shadow: 0 0 9px rgba(170,186,255,.7); }
-.pager-dot.active { background: rgba(170,186,255,.08); }
+.pager-track { gap: 1rem; align-items: flex-end; }
+.pager-dot {
+  position: relative;
+  gap: .6rem;
+  min-height: 0;
+  padding: .35rem;
+  border-radius: 0;
+  transition: none;
+}
+.dot-inner { flex: 0 0 8px; width: 8px; height: 8px; }
+.dot-label {
+  position: absolute;
+  display: block;
+  right: 22px;
+  opacity: 0;
+  transform: translateX(8px);
+  padding: .2rem .5rem;
+  background: rgba(15,17,21,.94);
+  border: 1px solid var(--border-subtle);
+  border-radius: 3px;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: .7rem;
+  letter-spacing: .04em;
+  transition: opacity .2s ease, transform .2s ease;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.pager-dot:hover .dot-inner { background: var(--text-secondary); transform: scale(1.25); }
+.pager-dot:hover .dot-label { opacity: 1; transform: translateX(0); }
+.pager-dot.active .dot-inner { width: 10px; height: 10px; background: var(--accent-cyan); box-shadow: 0 0 10px rgba(170,186,255,.6); }
+.pager-dot.active .dot-label { opacity: 1; transform: translateX(0); color: var(--accent-cyan); border-color: rgba(170,186,255,.25); }
+
+/* Separate the headline and role line so they read as two distinct elements. */
+.window-identity { display: flex; flex-direction: column; align-items: flex-start; }
+.window-name { margin: 0; line-height: 1.08; }
+.window-role { display: block; max-width: 32ch; margin-top: 1rem; line-height: 1.65; }
 
 /* Give text and cards a calmer reading rhythm. */
 .page-view, .page-view.contributions-view { line-height: 1.75; }
