@@ -387,11 +387,11 @@
                 <div class="skill-entry-head">
                   <div class="skill-name-wrap">
                     <span class="skill-badge-dot"></span>
-                    <strong class="skill-name">Mathematical Matrix Algorithms</strong>
+                    <strong class="skill-name">Civic Complaint Matching</strong>
                   </div>
-                  <span class="skill-level">Algorithms &bull; Math</span>
+                  <span class="skill-level">Python &bull; NLP</span>
                 </div>
-                <p class="skill-desc">Linear algebra transformations, series approximations (Madhava series), and numerical optimization.</p>
+                <p class="skill-desc">Complaint text processing, keyword-based department suggestions, and TF-IDF/cosine-similarity duplicate grouping.</p>
                 <div class="skill-link-row">
                   <span class="proof-label">Verified Repo:</span>
                   <a href="https://github.com/Hardikagg2008/The_Madhav_Matrix" target="_blank" rel="noopener noreferrer" class="code-proof-link">
@@ -445,8 +445,8 @@
     <!-- =========================================================================
          SECTION 3: S&AI OPEN-SOURCE CONTRIBUTIONS (3 Marks - Highest Weight)
          Criteria: Name of S&AI-Projects repository alongside direct hyperlinks
-                   to all submitted PRs. Each entry specifies Task ID, description
-                   of code modifications, and technical rationale.
+                   to all submitted PRs. Each entry gives a brief summary and
+                   verification details.
          ========================================================================= -->
     <section id="contributions" class="page-view contributions-view">
       <div class="page-content">
@@ -533,19 +533,14 @@
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/63/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/1#issuecomment-6875704179" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #1</a>
               </div>
-              <h3 class="pr-title">Custom Hooks Architecture: <code>useToggle</code> with Stable Callback References</h3>
-              <div class="pr-location-strip">
-                <span>Location: <code>25_Custom_Hooks/applied-labs/r19-t001/</code></span>
-                <span>Branch: <code>student/e26b07f0663/R19-T001</code></span>
-              </div>
+              <h3 class="pr-title">Toggle hook</h3>
+
             </div>
 
             <div class="pr-details-grid">
               <div class="pr-col">
-                <h4 class="pr-subhead">Description of Code Modifications</h4>
-                <p class="pr-text">
-                  Implemented production-grade <code>useToggle(initialValue = false) -&gt; [value, toggle, setExplicit]</code>. Wrapped toggle and setter handlers in <code>useCallback</code> to ensure referential identity stability across parent renders. Added interactive test fixture with live boolean displays, manual toggle triggers, and explicit true/false override buttons.
-                </p>
+                <h4 class="pr-subhead">Summary</h4>
+                <p class="pr-text">Added a useToggle hook with stable callbacks and explicit state setters.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">useToggle</span>
                   <span class="pr-tag">useCallback</span>
@@ -555,16 +550,14 @@
               </div>
 
               <div class="pr-col">
-                <h4 class="pr-subhead">Technical Rationale</h4>
-                <p class="pr-text">
-                  Manual boolean state toggling frequently causes unnecessary downstream component re-renders when handler functions are re-instantiated on every render pass. By guaranteeing stable function identity via <code>useCallback</code>, child components wrapped in <code>React.memo</code> avoid redundant rendering cycles, maintaining optimal UI performance.
-                </p>
+                <h4 class="pr-subhead">Test Coverage</h4>
+
                 <div class="pr-test-box">
                   <div class="test-head">
                     <span class="test-pass-dot"></span>
                     <strong>Playwright Verification (<code>check.mjs</code>):</strong> 6/6 Assertions Passed (Exit 0)
                   </div>
-                  <span class="test-meta">Mounts component, verifies initial state false, triggers toggle button, asserts synchronized DOM update to true, tests sequential overrides. Zero console errors.</span>
+                  <span class="test-meta">Checks default state, toggles, overrides, and console output.</span>
                 </div>
               </div>
             </div>
@@ -586,19 +579,14 @@
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/64/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/7#issuecomment-6875841793" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #7</a>
               </div>
-              <h3 class="pr-title">Accessible Dialog Ref Focus Management &amp; Focus Restoration Boundary</h3>
-              <div class="pr-location-strip">
-                <span>Location: <code>27_Ref/applied-labs/r19-t002/</code></span>
-                <span>Branch: <code>student/e26b07f0663/R19-T002</code></span>
-              </div>
+              <h3 class="pr-title">Dialog focus management</h3>
+
             </div>
 
             <div class="pr-details-grid">
               <div class="pr-col">
-                <h4 class="pr-subhead">Description of Code Modifications</h4>
-                <p class="pr-text">
-                  Constructed an accessible focus-management dialog boundary using <code>triggerRef</code> and <code>inputRef</code>. Utilized <code>useLayoutEffect</code> to shift focus synchronously to <code>#dialog-input</code> upon modal mount, and leveraged <code>requestAnimationFrame</code> on dismiss to restore active focus back to <code>#open-btn</code>. Kept refs strictly separated from React state to eliminate re-renders on typing.
-                </p>
+                <h4 class="pr-subhead">Summary</h4>
+                <p class="pr-text">Implemented accessible dialog focus entry and restoration using React refs.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">useLayoutEffect</span>
                   <span class="pr-tag">useRef</span>
@@ -608,16 +596,14 @@
               </div>
 
               <div class="pr-col">
-                <h4 class="pr-subhead">Technical Rationale</h4>
-                <p class="pr-text">
-                  Without active focus boundaries, screen-reader and keyboard-only users lose DOM focus context when dialogs open or close. Shifting focus synchronously in layout phase prevents perceptible visual flashes, and keeping input keystroke tracking inside raw ref boundaries ensures render count remains strictly at 0 during active typing.
-                </p>
+                <h4 class="pr-subhead">Test Coverage</h4>
+
                 <div class="pr-test-box">
                   <div class="test-head">
                     <span class="test-pass-dot"></span>
                     <strong>Playwright Verification (<code>check.mjs</code>):</strong> 8/8 Assertions Passed (Exit 0)
                   </div>
-                  <span class="test-meta">Validates <code>activeElement.id === 'dialog-input'</code> upon open, verifies typing does not increment render counter, and verifies focus returns to <code>#open-btn</code> on close.</span>
+                  <span class="test-meta">Checks focus on open, typing, and focus restoration on close.</span>
                 </div>
               </div>
             </div>
@@ -639,19 +625,14 @@
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/65/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/8#issuecomment-6875936780" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #8</a>
               </div>
-              <h3 class="pr-title">Client-Side SPA Routing Engine with Browser History Synchronization</h3>
-              <div class="pr-location-strip">
-                <span>Location: <code>17_React_Router/applied-labs/r19-t003/</code></span>
-                <span>Branch: <code>student/e26b07f0663/R19-T003</code></span>
-              </div>
+              <h3 class="pr-title">Client-side routing</h3>
+
             </div>
 
             <div class="pr-details-grid">
               <div class="pr-col">
-                <h4 class="pr-subhead">Description of Code Modifications</h4>
-                <p class="pr-text">
-                  Constructed a pure client-side SPA routing simulator with Home, About, and Contact routes plus a 404 fallback view. Synchronized routing state with <code>window.history.pushState</code> and established a bi-directional listener for <code>window.onpopstate</code> events. Configured an ephemeral Node HTTP server to serve the SPA index across all requested paths.
-                </p>
+                <h4 class="pr-subhead">Summary</h4>
+                <p class="pr-text">Built a client-side router with route fallbacks and browser back/forward support.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">SPA Routing</span>
                   <span class="pr-tag">History pushState</span>
@@ -661,16 +642,14 @@
               </div>
 
               <div class="pr-col">
-                <h4 class="pr-subhead">Technical Rationale</h4>
-                <p class="pr-text">
-                  Learners frequently struggle to understand how client-side declarative routers interface with low-level browser session history. By implementing raw <code>pushState</code> and <code>popstate</code> synchronization, the lab demystifies browser forward/back cache management and eliminates page reloads during route transitions.
-                </p>
+                <h4 class="pr-subhead">Test Coverage</h4>
+
                 <div class="pr-test-box">
                   <div class="test-head">
                     <span class="test-pass-dot"></span>
                     <strong>Playwright Verification (<code>check.mjs</code>):</strong> 9/9 Assertions Passed (Exit 0)
                   </div>
-                  <span class="test-meta">Navigates routes, asserts <code>window.location.pathname</code>, executes <code>page.goBack()</code> and <code>page.goForward()</code>, and confirms DOM view updates in lockstep.</span>
+                  <span class="test-meta">Checks routes and browser back/forward behavior.</span>
                 </div>
               </div>
             </div>
@@ -692,19 +671,14 @@
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/66/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/9#issuecomment-6876045681" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #9</a>
               </div>
-              <h3 class="pr-title">Asynchronous Fetch Cancellation Invariant &amp; Derived State Pattern</h3>
-              <div class="pr-location-strip">
-                <span>Location: <code>23_Fetching_Data_Using_Hooks/applied-labs/r19-t004/</code></span>
-                <span>Branch: <code>student/e26b07f0663/R19-T004</code></span>
-              </div>
+              <h3 class="pr-title">Cancellable data fetching</h3>
+
             </div>
 
             <div class="pr-details-grid">
               <div class="pr-col">
-                <h4 class="pr-subhead">Description of Code Modifications</h4>
-                <p class="pr-text">
-                  Engineered <code>useCancellableFetch(key, fetcher)</code> to eradicate network race conditions. Implemented the idiomatic React <strong>derived state during render</strong> pattern (<code>if (key !== prevKey)</code>) to immediately wipe lingering errors and reset loading indicators synchronously before effects fire. Guarded responses with an active subscription boolean flag.
-                </p>
+                <h4 class="pr-subhead">Summary</h4>
+                <p class="pr-text">Added cancellable data fetching that prevents stale responses from overwriting current state.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">useCancellableFetch</span>
                   <span class="pr-tag">Derived State</span>
@@ -714,16 +688,14 @@
               </div>
 
               <div class="pr-col">
-                <h4 class="pr-subhead">Technical Rationale</h4>
-                <p class="pr-text">
-                  Asynchronous race conditions occur when a delayed initial response resolves after a subsequent request, overwriting fresh data with stale results. Deriving state synchronously during render guarantees previous error messages never flash when switching query keys, and subscription cancellation guarantees only the latest in-flight request can commit to state.
-                </p>
+                <h4 class="pr-subhead">Test Coverage</h4>
+
                 <div class="pr-test-box">
                   <div class="test-head">
                     <span class="test-pass-dot"></span>
                     <strong>Playwright Verification (<code>check.mjs</code>):</strong> 10/10 Assertions Passed (Exit 0)
                   </div>
-                  <span class="test-meta">Fires slow failing request, asserts immediate error display. Switches to fast valid query: confirms error clears synchronously during render and slow response never overwrites fresh view.</span>
+                  <span class="test-meta">Checks error reset and protection from stale fetch results.</span>
                 </div>
               </div>
             </div>
@@ -745,19 +717,14 @@
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/67/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/10#issuecomment-6876110493" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #10</a>
               </div>
-              <h3 class="pr-title">Ref Focus Deterministic Fixture Lab &amp; Byte-for-Byte Metric Assertion</h3>
-              <div class="pr-location-strip">
-                <span>Location: <code>27_Ref/applied-labs/r19-t005/</code></span>
-                <span>Branch: <code>student/e26b07f0663/R19-T005</code></span>
-              </div>
+              <h3 class="pr-title">Deterministic focus fixture</h3>
+
             </div>
 
             <div class="pr-details-grid">
               <div class="pr-col">
-                <h4 class="pr-subhead">Description of Code Modifications</h4>
-                <p class="pr-text">
-                  Engineered an isolated, zero-timer focus management fixture relying strictly on explicit DOM events with zero wall-clock dependencies, zero random seeds, and no remote calls. The component exposes an internal render counter ref for external test instrumentation.
-                </p>
+                <h4 class="pr-subhead">Summary</h4>
+                <p class="pr-text">Created repeatable focus tests with deterministic browser fixtures.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">Deterministic Tests</span>
                   <span class="pr-tag">Zero Wall-Clock</span>
@@ -767,16 +734,14 @@
               </div>
 
               <div class="pr-col">
-                <h4 class="pr-subhead">Technical Rationale</h4>
-                <p class="pr-text">
-                  Flaky tests in automated CI pipelines are primarily caused by arbitrary sleep intervals, animation timers, and non-deterministic event loop ordering. Designing fixtures around synchronous DOM transitions guarantees identical execution profiles regardless of host CPU speed or CI virtualization load.
-                </p>
+                <h4 class="pr-subhead">Test Coverage</h4>
+
                 <div class="pr-test-box">
                   <div class="test-head">
                     <span class="test-pass-dot"></span>
                     <strong>Playwright Verification (<code>check.mjs</code>):</strong> 19/19 Assertions Passed (Exit 0)
                   </div>
-                  <span class="test-meta">Executes full sequence in Run 1 collecting 6 telemetry metrics; repeats identical sequence in Run 2 (fresh page). Asserts byte-for-byte equality (<code>Run 1 === Run 2</code>).</span>
+                  <span class="test-meta">Repeats the same flow and compares results.</span>
                 </div>
               </div>
             </div>
@@ -798,19 +763,14 @@
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/68/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/11#issuecomment-6876274719" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #11</a>
               </div>
-              <h3 class="pr-title">Conditional Rendering Refactor: Multi-Branch StatusView Sub-Component</h3>
-              <div class="pr-location-strip">
-                <span>Location: <code>09_Day_Conditional_Rendering/applied-labs/r19-t006/</code></span>
-                <span>Branch: <code>student/e26b07f0663/R19-T006</code></span>
-              </div>
+              <h3 class="pr-title">Conditional status rendering</h3>
+
             </div>
 
             <div class="pr-details-grid">
               <div class="pr-col">
-                <h4 class="pr-subhead">Description of Code Modifications</h4>
-                <p class="pr-text">
-                  Refactored tangled, deeply nested JSX ternary operators into an explicit, modular <code>StatusView({ status, data, error })</code> component. Accurately models and renders exactly 4 distinct states: <code>loading</code>, <code>empty</code>, <code>success</code>, and <code>error</code>, ensuring only the active branch mounts to the DOM.
-                </p>
+                <h4 class="pr-subhead">Summary</h4>
+                <p class="pr-text">Extracted loading, empty, success, and error views into a reusable component.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">StatusView</span>
                   <span class="pr-tag">State Machine</span>
@@ -820,16 +780,14 @@
               </div>
 
               <div class="pr-col">
-                <h4 class="pr-subhead">Technical Rationale</h4>
-                <p class="pr-text">
-                  Nested inline ternary operators (<code>a ? b : c ? d : e</code>) degrade code maintainability and lead to accidental "0" or "undefined" renders. Isolating branching logic into an extracted status component enforces the Single Responsibility Principle and simplifies component unit testing.
-                </p>
+                <h4 class="pr-subhead">Test Coverage</h4>
+
                 <div class="pr-test-box">
                   <div class="test-head">
                     <span class="test-pass-dot"></span>
                     <strong>Playwright Verification (<code>check.mjs</code>):</strong> 12/12 Assertions Passed (Exit 0)
                   </div>
-                  <span class="test-meta">Exercises all 4 state transitions sequentially; asserts that only the targeted state branch mounts to the DOM with zero console warnings.</span>
+                  <span class="test-meta">Checks all four status views render correctly.</span>
                 </div>
               </div>
             </div>
@@ -851,19 +809,14 @@
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/69/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/12#issuecomment-6876356784" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #12</a>
               </div>
-              <h3 class="pr-title">Pure JavaScript Data Derivation &amp; Immutability Invariant Verification</h3>
-              <div class="pr-location-strip">
-                <span>Location: <code>02_Day_Introduction_to_React/applied-labs/r19-t007/</code></span>
-                <span>Branch: <code>student/e26b07f0663/R19-T007</code></span>
-              </div>
+              <h3 class="pr-title">Immutable data derivation</h3>
+
             </div>
 
             <div class="pr-details-grid">
               <div class="pr-col">
-                <h4 class="pr-subhead">Description of Code Modifications</h4>
-                <p class="pr-text">
-                  Built an applied functional data derivation lab that ingests immutable record props: <code>[{ amount: 10, paid: true }, { amount: 5, paid: true }, { amount: 20, paid: false }]</code>. Leveraged pure functional array methods (<code>filter</code> chained into <code>reduce</code>) to derive the paid total of <code>15</code> with zero mutation of input objects.
-                </p>
+                <h4 class="pr-subhead">Summary</h4>
+                <p class="pr-text">Calculated totals with immutable array operations while keeping inputs unchanged.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">Immutability</span>
                   <span class="pr-tag">filter &amp; reduce</span>
@@ -873,16 +826,14 @@
               </div>
 
               <div class="pr-col">
-                <h4 class="pr-subhead">Technical Rationale</h4>
-                <p class="pr-text">
-                  Mutating props or component state in-place leads to elusive bugs where React reconciliation fails to detect state changes. Enforcing functional derivations through immutable array operations preserves referential transparency and guarantees predictable re-renders.
-                </p>
+                <h4 class="pr-subhead">Test Coverage</h4>
+
                 <div class="pr-test-box">
                   <div class="test-head">
                     <span class="test-pass-dot"></span>
                     <strong>Playwright Verification (<code>check.mjs</code>):</strong> 8/8 Assertions Passed (Exit 0)
                   </div>
-                  <span class="test-meta">Asserts displayed total equals 15 (excludes unpaid 20), asserts input array length remains 3, and verifies underlying record object references are completely untouched.</span>
+                  <span class="test-meta">Checks the paid total and confirms input data is unchanged.</span>
                 </div>
               </div>
             </div>
@@ -904,19 +855,14 @@
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/70/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/13#issuecomment-6876467555" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #13</a>
               </div>
-              <h3 class="pr-title">Capstone Task Board: Accessible Input Validation &amp; Error Recovery Lab</h3>
-              <div class="pr-location-strip">
-                <span>Location: <code>30_conclusions/applied-labs/r19-t008/</code></span>
-                <span>Branch: <code>student/e26b07f0663/R19-T008</code></span>
-              </div>
+              <h3 class="pr-title">Accessible task board</h3>
+
             </div>
 
             <div class="pr-details-grid">
               <div class="pr-col">
-                <h4 class="pr-subhead">Description of Code Modifications</h4>
-                <p class="pr-text">
-                  Engineered a fixture-backed Task Board featuring item creation, completion toggles, and state filtering (<code>All</code>, <code>Active</code>, <code>Completed</code>). Submitting blank or whitespace-only tasks triggers an accessible <code>#error-message</code> without state corruption; subsequent valid submissions immediately recover state, dismiss the error, and append the item.
-                </p>
+                <h4 class="pr-subhead">Summary</h4>
+                <p class="pr-text">Built a task board with validation, completion, and status filters.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">Error Recovery</span>
                   <span class="pr-tag">Accessible Form</span>
@@ -926,16 +872,14 @@
               </div>
 
               <div class="pr-col">
-                <h4 class="pr-subhead">Technical Rationale</h4>
-                <p class="pr-text">
-                  Production applications must tolerate erroneous user inputs gracefully without throwing unhandled exceptions or requiring hard page refreshes. Providing clear, accessible error feedback and immediate state recovery upon valid input ensures robust, resilient UX.
-                </p>
+                <h4 class="pr-subhead">Test Coverage</h4>
+
                 <div class="pr-test-box">
                   <div class="test-head">
                     <span class="test-pass-dot"></span>
                     <strong>Playwright Verification (<code>check.mjs</code>):</strong> 11/11 Assertions Passed (Exit 0)
                   </div>
-                  <span class="test-meta">Submits empty string: asserts error appears and item count remains 2. Submits valid task: asserts error clears and count increments to 3. Tests completion toggles and filters.</span>
+                  <span class="test-meta">Checks invalid and valid input, task toggles, and filters.</span>
                 </div>
               </div>
             </div>
@@ -957,19 +901,14 @@
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/71/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/14#issuecomment-6876568415" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #14</a>
               </div>
-              <h3 class="pr-title">Parameterized Component Reuse &amp; Deterministic Input-Scale Harness</h3>
-              <div class="pr-location-strip">
-                <span>Location: <code>04_Day_Components/applied-labs/r19-t009/</code></span>
-                <span>Branch: <code>student/e26b07f0663/R19-T009</code></span>
-              </div>
+              <h3 class="pr-title">Reusable status badge</h3>
+
             </div>
 
             <div class="pr-details-grid">
               <div class="pr-col">
-                <h4 class="pr-subhead">Description of Code Modifications</h4>
-                <p class="pr-text">
-                  Implemented a reusable <code>StatusBadge</code> component handling <code>pending</code>, <code>success</code>, <code>error</code>, and an explicit fallback for unknown/custom values. Created an input-scale experimentation harness testing bounded batch renders (5, 20, and 50 items) with an exposed <code>#operation-count</code> telemetry element.
-                </p>
+                <h4 class="pr-subhead">Summary</h4>
+                <p class="pr-text">Added a reusable status badge and render checks at multiple list sizes.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">StatusBadge</span>
                   <span class="pr-tag">Scale Harness</span>
@@ -979,16 +918,14 @@
               </div>
 
               <div class="pr-col">
-                <h4 class="pr-subhead">Technical Rationale</h4>
-                <p class="pr-text">
-                  Component libraries require predictable fallback rendering across both valid and unexpected enum states. Exercising components across bounded data scales while verifying operation counts ensures linear scaling complexity without introducing fragile time-based performance thresholds.
-                </p>
+                <h4 class="pr-subhead">Test Coverage</h4>
+
                 <div class="pr-test-box">
                   <div class="test-head">
                     <span class="test-pass-dot"></span>
                     <strong>Playwright Verification (<code>check.mjs</code>):</strong> 14/14 Assertions Passed (Exit 0)
                   </div>
-                  <span class="test-meta">Exercises scales 5, 20, and 50; validates badge styling classes, label text, and deterministic operation counter increments.</span>
+                  <span class="test-meta">Checks badge states at 5, 20, and 50 items.</span>
                 </div>
               </div>
             </div>
@@ -1010,19 +947,14 @@
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/pull/72/files" target="_blank" rel="noopener noreferrer" class="pr-diff-link">Diff</a>
                 <a href="https://github.com/S-AI-Projects/30-Days-Of-React/issues/15#issuecomment-6876621030" target="_blank" rel="noopener noreferrer" class="pr-issue-link">Fixes #15</a>
               </div>
-              <h3 class="pr-title">Lifecycle Request Cleanup Guard &amp; Automated Mutant Regression Testing</h3>
-              <div class="pr-location-strip">
-                <span>Location: <code>13_Day_Controlled_Versus_Uncontrolled_Input/applied-labs/r19-t010/</code></span>
-                <span>Branch: <code>student/e26b07f0663/R19-T010</code></span>
-              </div>
+              <h3 class="pr-title">Request cleanup and regression test</h3>
+
             </div>
 
             <div class="pr-details-grid">
               <div class="pr-col">
-                <h4 class="pr-subhead">Description of Code Modifications</h4>
-                <p class="pr-text">
-                  Simulated dynamic network latency: slow query "alpha" (220ms) and fast query "beta" (40ms). Implemented a decisive subscription cleanup guard inside <code>useEffect</code>: <code>let isSubscribed = true; ... if (!isSubscribed) return; return () =&gt; { isSubscribed = false; };</code>. Engineered an automated mutant test that purposefully bypasses the guard to prove test failure sensitivity.
-                </p>
+                <h4 class="pr-subhead">Summary</h4>
+                <p class="pr-text">Prevented stale fetch updates and added a regression test for the cleanup guard.</p>
                 <div class="pr-tags">
                   <span class="pr-tag">Cleanup Guard</span>
                   <span class="pr-tag">Mutant Testing</span>
@@ -1032,16 +964,14 @@
               </div>
 
               <div class="pr-col">
-                <h4 class="pr-subhead">Technical Rationale</h4>
-                <p class="pr-text">
-                  Unmounted components receiving asynchronous state updates trigger React memory leak warnings and lead to state corruption. The mutant test explicitly validates that the test suite detects race regressions when the subscription guard is deactivated, proving testing rigor.
-                </p>
+                <h4 class="pr-subhead">Test Coverage</h4>
+
                 <div class="pr-test-box">
                   <div class="test-head">
                     <span class="test-pass-dot"></span>
                     <strong>Playwright Verification (<code>check.mjs</code>):</strong> 7/7 Assertions Passed (Exit 0)
                   </div>
-                  <span class="test-meta">Rapidly switches alpha -&gt; beta: confirms fast beta renders and slow alpha does not overwrite it. Tests unmount during in-flight request (zero warnings). Mutant test asserts regression detection.</span>
+                  <span class="test-meta">Checks request cleanup and verifies the mutant triggers test failure.</span>
                 </div>
               </div>
             </div>
@@ -1209,14 +1139,14 @@
             </div>
           </article>
 
-          <!-- Project 3: The Madhav Matrix (Hacktoberfest) -->
+          <!-- Project 3: The Madhav Matrix / StreetSignal -->
           <article class="content-card project-card">
             <div class="project-card-header">
               <div class="proj-badge-row">
-                <span class="proj-badge">PROJECT 03 &bull; MATHEMATICAL COMPUTING</span>
-                <span class="proj-role-badge">Hacktoberfest Open Source</span>
+                <span class="proj-badge">PROJECT 03 &bull; CIVIC TECH / AI</span>
+                <span class="proj-role-badge">Team Hackathon Project</span>
               </div>
-              <h3 class="project-title">The Madhav Matrix: Algorithmic Matrix Computation &amp; Series Implementation</h3>
+              <h3 class="project-title">The Madhav Matrix: StreetSignal</h3>
             </div>
 
             <div class="project-body-grid">
@@ -1227,7 +1157,7 @@
                   Problem Statement
                 </h4>
                 <p class="block-text">
-                  Algorithmic mathematical suites often lack clear, performant implementations that demonstrate core linear algebra transformations alongside historical mathematical computational paradigms (such as Madhava infinite series algorithms) in a clean, reusable codebase.
+                  Cities receive duplicate and multilingual reports that can be difficult to route and track. StreetSignal gives residents and municipal teams a shared way to report issues and follow them through resolution.
                 </p>
               </div>
 
@@ -1237,7 +1167,7 @@
                   Solution Architecture
                 </h4>
                 <p class="block-text">
-                  Engineered an open-source mathematical matrix suite. Implements matrix multiplication, determinant computation, and series approximations with modular data structures, input dimension assertions, and algorithmic optimization.
+                  Citizen and municipal portals collect issue reports with text, photo evidence, and location. The platform groups similar reports, routes them to departments, and escalates unresolved complaints after 72 hours.
                 </p>
               </div>
 
@@ -1247,21 +1177,21 @@
                   Tech Stack Used
                 </h4>
                 <div class="tech-stack-pills">
-                  <span class="tech-pill">Python / C++</span>
-                  <span class="tech-pill">Linear Algebra</span>
-                  <span class="tech-pill">Numerical Series</span>
-                  <span class="tech-pill">Open Source</span>
-                  <span class="tech-pill">Hacktoberfest</span>
+                  <span class="tech-pill">Python</span>
+                  <span class="tech-pill">Flask</span>
+                  <span class="tech-pill">SQLite</span>
+                  <span class="tech-pill">scikit-learn</span>
+                  <span class="tech-pill">Vanilla JavaScript</span>
                 </div>
               </div>
 
               <div class="proj-section-block">
                 <h4 class="block-title">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="8.5" cy="7" r="4"></circle><polyline points="17 11 19 13 23 9"></polyline></svg>
-                  Individual Contribution
+                  Core Complaint Logic
                 </h4>
                 <p class="block-text">
-                  Contributed as an open-source author for Hacktoberfest. Implemented core mathematical algorithms, structured repository documentation, and ensured strict code style and unit test coverage.
+                  The Python logic cleans complaint text, suggests departments with keyword matching, and groups similar reports using TF-IDF and cosine similarity.
                 </p>
               </div>
 
@@ -1272,7 +1202,7 @@
                 <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
                 <span>Hardikagg2008 / The_Madhav_Matrix</span>
               </a>
-              <span class="project-doc-status">&bull; Documented README, Hacktoberfest contribution, and test cases</span>
+              <span class="project-doc-status">&bull; Civic complaint routing, duplicate grouping, and SLA escalation</span>
             </div>
           </article>
 
@@ -1436,11 +1366,10 @@
                 </div>
                 <div class="achieve-body">
                   <div class="achieve-head">
-                    <h4 class="achieve-name">Hacktoberfest Open-Source Contributor &bull; The Madhav Matrix</h4>
-                    <span class="achieve-date">October 2024</span>
+                    <h4 class="achieve-name">Team Hackathon Project &bull; StreetSignal</h4>
                   </div>
                   <p class="achieve-desc">
-                    Engineered and contributed open-source mathematical matrix computation and series approximation algorithms during the global Hacktoberfest open-source initiative.
+                    Team project: a civic platform for reporting, grouping, routing, and tracking municipal complaints.
                   </p>
                   <a href="https://github.com/Hardikagg2008/The_Madhav_Matrix" target="_blank" rel="noopener noreferrer" class="verification-link">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
