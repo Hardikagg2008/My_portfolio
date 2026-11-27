@@ -240,21 +240,18 @@ function initContactForm() {
     }
 
     feedback.className = 'form-feedback-message show-success';
-    feedback.textContent = `Thank you, ${name}! Generating direct transmission to hardik.aggarwal@nst.adypu.edu.in...`;
+    feedback.textContent = `Opening an email draft to e26b07f0663@adypu.edu.in...`;
 
-    // Construct mailto link as fallback so user's client opens if desired
+    // Open a pre-addressed draft; the visitor reviews and sends it in their email app.
     const mailtoSubject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
     const mailtoBody = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
-    const mailtoUrl = `mailto:hardik.aggarwal@nst.adypu.edu.in?subject=${mailtoSubject}&body=${mailtoBody}`;
-
-    setTimeout(() => {
-      feedback.innerHTML = `Message recorded! <a href="${mailtoUrl}" style="color: #38bdf8; text-decoration: underline;">Click here to confirm &amp; dispatch via your email client</a>.`;
-      form.reset();
-      if (submitBtn) {
-        submitBtn.disabled = false;
-        submitBtn.style.opacity = '1';
-      }
-    }, 1000);
+    const mailtoUrl = `mailto:e26b07f0663@adypu.edu.in?subject=${mailtoSubject}&body=${mailtoBody}`;
+    window.location.href = mailtoUrl;
+    feedback.textContent = 'Review the draft in your email app, then send it.';
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.style.opacity = '1';
+    }
   });
 }
 

@@ -1675,6 +1675,16 @@ button {
   gap: 1.25rem;
 }
 
+.activities-heading {
+  margin: 0.15rem 0 -0.35rem 1.9rem;
+  color: var(--accent-cyan);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .achieve-item {
   display: flex;
   gap: 1rem;
@@ -2336,3 +2346,56 @@ html { scroll-padding-top: 88px; }
   .skills-category-grid .skill-entry { min-height: 0; }
   .skills-category-grid .skill-category-top { margin-top: 1rem; }
 }
+
+/* Skills use a simple, scannable list rather than project-style tiles. */
+.skills-category-grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+}
+.skills-category-grid .skill-category-top {
+  margin: 1.4rem 0 .35rem;
+  padding: 0 0 .8rem;
+  border-bottom: 1px solid var(--border-medium);
+  align-items: center;
+}
+.skills-category-grid .skill-cat-title {
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+.skills-category-grid .skill-entry {
+  display: grid;
+  grid-template-columns: minmax(180px, .85fr) minmax(240px, 1.5fr) minmax(180px, auto);
+  align-items: center;
+  gap: .8rem 1.4rem;
+  min-height: 0;
+  padding: .9rem .25rem;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid rgba(225,231,239,.09);
+  border-radius: 0;
+}
+.skills-category-grid .skill-entry:hover { background: rgba(255,255,255,.025); border-color: rgba(225,231,239,.16); }
+.skills-category-grid .skill-entry-head {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .3rem;
+  margin: 0;
+}
+.skills-category-grid .skill-name-wrap { align-items: flex-start; }
+.skills-category-grid .skill-name { font-size: .92rem; line-height: 1.45; }
+.skills-category-grid .skill-level { padding: 0; border: 0; font-size: .64rem; color: #aebeff; }
+.skills-category-grid .skill-desc { margin: 0; line-height: 1.65; }
+.skills-category-grid .skill-link-row {
+  justify-content: flex-start;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.skills-category-grid .code-proof-link { font-size: .66rem; }
+@media (max-width: 760px) {
+  .skills-category-grid .skill-entry { grid-template-columns: minmax(0, 1fr); gap: .35rem; }
+  .skills-category-grid .skill-link-row { margin-top: .25rem; }
+}
+
+.secondary-education-box { margin-top: 1.25rem; border-top: 1px solid var(--border-subtle); }
