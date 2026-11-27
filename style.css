@@ -2218,3 +2218,61 @@ body.portfolio-body {
   .nav-menu { padding: 1rem 1.2rem; }
   .gateway-content::before { right: -45%; top: 20%; }
 }
+
+/* Side navigation: readable labels, clear spacing, and no numeric prefixes */
+html { scroll-padding-top: 88px; }
+.side-pager {
+  right: clamp(1rem, 2.4vw, 2.5rem);
+  top: 50%;
+  transform: translateY(-50%);
+  padding: .8rem .7rem;
+  background: rgba(10, 11, 14, .78);
+  border: 1px solid rgba(225, 231, 239, .1);
+  border-radius: 4px;
+  backdrop-filter: blur(14px);
+}
+.pager-track { gap: .3rem; align-items: stretch; }
+.pager-dot {
+  position: static;
+  gap: .75rem;
+  min-height: 38px;
+  padding: .45rem .55rem;
+  border-radius: 3px;
+  transition: background-color .2s ease, color .2s ease;
+}
+.dot-inner { flex: 0 0 7px; width: 7px; height: 7px; }
+.dot-label {
+  position: static;
+  display: block;
+  opacity: 1;
+  transform: none;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  color: #9298a2;
+  font-family: var(--font-sans);
+  font-size: .76rem;
+  letter-spacing: .01em;
+  transition: color .2s ease;
+}
+.pager-dot:hover { background: rgba(255,255,255,.055); }
+.pager-dot:hover .dot-inner { transform: scale(1.15); }
+.pager-dot:hover .dot-label, .pager-dot.active .dot-label { color: #f0f2f7; }
+.pager-dot.active .dot-inner { width: 7px; height: 7px; box-shadow: 0 0 9px rgba(170,186,255,.7); }
+.pager-dot.active { background: rgba(170,186,255,.08); }
+
+/* Give text and cards a calmer reading rhythm. */
+.page-view, .page-view.contributions-view { line-height: 1.75; }
+.section-badge-header { margin-bottom: 2.8rem; }
+.section-caption { line-height: 1.8; margin-bottom: 2.6rem; }
+.content-card { padding: clamp(1.35rem, 2.3vw, 2rem); }
+.block-text, .skill-desc, .pr-text, .bio-lead-paragraph, .section-caption { line-height: 1.8; }
+.project-body-grid, .skills-list, .pr-details-grid { gap: 1.45rem; }
+.skill-entry { padding: 1.25rem; }
+.proj-section-block .block-title { margin-bottom: .55rem; }
+.project-footer { gap: .8rem; }
+.project-doc-status { line-height: 1.6; }
+@media (max-width: 1100px) {
+  .side-pager { display: none; }
+}

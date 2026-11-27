@@ -89,7 +89,6 @@ function initGatewayWindow() {
    Tracks the active page view and synchronizes top nav and side dots
    ========================================================================== */
 function initPagePagerObserver() {
-  const pagesContainer = document.getElementById('pages-container');
   const sections = document.querySelectorAll('.page-view');
   const navLinks = document.querySelectorAll('.nav-link');
   const pagerDots = document.querySelectorAll('.pager-dot');
@@ -98,8 +97,8 @@ function initPagePagerObserver() {
 
   const observerOptions = {
     root: null,
-    rootMargin: '0px',
-    threshold: 0.45 // Activate when 45% of section is visible
+    rootMargin: '-42% 0px -48% 0px',
+    threshold: 0
   };
 
   const observer = new IntersectionObserver((entries) => {
@@ -144,11 +143,10 @@ function initPagePagerObserver() {
    ========================================================================== */
 function scrollToSection(sectionId) {
   const target = document.getElementById(sectionId);
-  const container = document.getElementById('pages-container');
   if (!target) return;
 
   target.scrollIntoView({
-    behavior: 'smooth',
+    behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
     block: 'start'
   });
 
