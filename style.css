@@ -840,9 +840,9 @@ button {
 
 /* -------------------- 9. SECTION 1: ABOUT ME STYLES -------------------- */
 .about-grid {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  gap: 1.75rem;
+  display: block;
+  max-width: 1020px;
+  margin: 0 auto;
 }
 
 .primary-bio-card .bio-lead-paragraph {
@@ -887,50 +887,6 @@ button {
   font-weight: 600;
   color: var(--text-main);
   margin-top: 0.2rem;
-}
-
-.academy-name {
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--text-main);
-}
-
-.academy-sub {
-  font-size: 0.85rem;
-  color: var(--text-secondary);
-  margin: 0.25rem 0 1.25rem;
-}
-
-.academy-checklist {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 0.85rem;
-  margin-bottom: 1.5rem;
-}
-
-.academy-checklist li {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.65rem;
-  font-size: 0.88rem;
-  color: var(--text-secondary);
-}
-
-.academy-checklist li svg {
-  color: var(--accent-emerald);
-  flex-shrink: 0;
-  margin-top: 3px;
-}
-
-.quote-pill {
-  background: rgba(99, 102, 241, 0.08);
-  border-left: 3px solid var(--accent-indigo);
-  padding: 0.75rem 1rem;
-  border-radius: 0 8px 8px 0;
-  font-size: 0.82rem;
-  font-style: italic;
-  color: var(--text-secondary);
 }
 
 /* -------------------- 10. SECTION 2: SKILLS STYLES -------------------- */
@@ -1964,7 +1920,6 @@ button {
     grid-template-columns: 1fr;
   }
 
-  .about-grid,
   .edu-achieve-grid,
   .contact-main-grid {
     grid-template-columns: 1fr;
@@ -2399,3 +2354,34 @@ html { scroll-padding-top: 88px; }
 }
 
 .secondary-education-box { margin-top: 1.25rem; border-top: 1px solid var(--border-subtle); }
+
+/* Give section titles and nested headings room to breathe. */
+h1, h2, h3, h4, h5, h6 { line-height: 1.4; }
+.section-badge-header { margin-bottom: 3.1rem; }
+.section-heading { margin-top: 0.7rem; line-height: 1.25; }
+.section-underline { margin-top: 0.9rem; }
+.section-caption { margin-top: -0.25rem; margin-bottom: 2.8rem; }
+.card-header-line { gap: 0.9rem; margin-bottom: 1.6rem; }
+.card-title, .form-card-title { line-height: 1.45; }
+.skills-category-grid .skill-category-top { margin: 1.7rem 0 1rem; padding-bottom: 0.9rem; }
+.skills-category-grid .skill-cat-title { line-height: 1.45; }
+.proj-badge-row { margin-bottom: 1rem; }
+.project-title { margin-top: 0.35rem; margin-bottom: 1.6rem; line-height: 1.4; }
+.project-body-grid { gap: 1.6rem; }
+.proj-section-block .block-title { margin-bottom: 0.75rem; line-height: 1.45; }
+.pr-card-header { row-gap: 0.85rem; margin-bottom: 1.25rem; }
+.pr-title { margin-top: 0.45rem; line-height: 1.45; }
+.pr-details-grid { row-gap: 1.8rem; }
+.pr-subhead { margin-bottom: 0.75rem; line-height: 1.45; }
+.achievements-timeline-list { gap: 1.5rem; }
+.activities-heading { margin: 0.3rem 0 0.25rem 1.9rem; }
+.achieve-head { gap: 0.75rem; margin-bottom: 0.65rem; }
+.achieve-name, .inst-name { line-height: 1.45; }
+.form-title-wrap { margin-bottom: 1.5rem; }
+.form-card-sub { margin-top: 0.45rem; line-height: 1.65; }
+
+@media (max-width: 620px) {
+  .section-badge-header { margin-bottom: 2.35rem; }
+  .card-header-line { margin-bottom: 1.3rem; }
+  .project-body-grid, .pr-details-grid, .achievements-timeline-list { gap: 1.25rem; }
+}
